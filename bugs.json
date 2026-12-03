@@ -1,7 +1,128 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-03T06:20:04.730Z",
+  "generated_at": "2026-12-03T12:20:05.591Z",
   "bugs": [
+    {
+      "id": "1577977821433692240",
+      "title": "App crashes after resetting filters inside an actor's full filmography page",
+      "body": "After removing all filters from an actor's full filmography page, tapping \"Reset filters\" causes the app to crash. A black screen appears, and I'm unable to do anything else.\n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 3.0.336.0\nApp Version: v1.7.769-01a227df",
+      "author_key": "Golden Heron",
+      "posted_at": "2026-12-03T09:20:30.040Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "⏳ Waiting on us",
+        "🤖 Android",
+        "💥 Crash"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": []
+    },
+    {
+      "id": "1577974841838010429",
+      "title": "\"Rewatch from here\" incorrectly marks unwatched & unreleased episodes for rewatch",
+      "body": "Usually, I'd separate this into three bug reports, but in this case, one bug led to another, eventually causing a third. So I believe it makes more sense to keep it all together.\n\n**1. Selecting to rewatch a series with the feature \"Rewatch from here\"**\nI used this feature for the first time on the tv series **Signal**, starting from S01E01. I believe I selected the option to rewatch the entire series, which currently has only 1 released season (16 episodes). Everything seemed fine until I noticed that all unreleased episodes from Season 2, which I've never watched, were also marked for rewatch, with the rewatch symbol and pink colour.\n\n**2. Trying to fix the incorrect rewatch status**\nI tried to remove those episodes from the rewatch view by tapping the rewatch button on both seasons, but both indicated that the series only had 1 season, which is correct. Since that didn't fix the issue, I stopped the rewatch at E03 and started a new one at E04. The same problem persisted, and I now had another problem, a second rewatch date on my Overview page.\n\n**3. Trying to remove the second rewatch date on my Overview page.**\nI selected the most recent rewatch date, which should have only included E04, selected \"Today\" and then \"Unmarked as watched\", expecting it to remove only that episode's watch record and leaving everything intact. The result was all my rewatch dates were now removed, and Refract could no longer recognize my original watch dates either, indicating only they are imports.\n\n**4. Incorrect states appearing in Journal and Heatmap**\nI was able to notice that incorrect states appear in here. Watches that should say rewatch, appear as a regular watch and vise versa. Attempting to fix leads me two an Error 409 and other.\n\nPlease, help me restore and fix things. I think I was able to manually add my 1st watch date correctly, but I'm unsure.\n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 3.0.336.0\nApp Version: v1.7.769-01a227df",
+      "author_key": "Lilac Lynx",
+      "posted_at": "2026-12-03T09:08:39.649Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "🎨 UI",
+        "⏳ Waiting on us",
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": [
+        {
+          "url": "./assets/bugs/1577974841838010429/1577974842677010472.webp"
+        }
+      ]
+    },
+    {
+      "id": "1577971304886181988",
+      "title": "Holographic card",
+      "body": "Hi! Is there a setting to turn on holographic on my favorite media cards? I have the setting turned on in “Earned Finishes” but my profile is only showing favorite games as holographic, though all 3 listed are also rated 10 just like the tv and movies",
+      "author_key": "Silver Wren",
+      "posted_at": "2026-12-03T08:54:36.374Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "🎨 UI",
+        "⏳ Waiting on us",
+        "📱 iOS",
+        "👤 Profile"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 1,
+      "comments": [
+        {
+          "text": "[mention removed] \n\niPhone 16 Pro Max iOS 27.3\n\nRefract v1.7.773-01a237f5 | native 1.7.0 (33) | runtime 1.7.0 | state ota-applied",
+          "date": "2026-12-03T12:12:52.539Z",
+          "is_team": false,
+          "author_key": "Silver Wren",
+          "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1577971304886181988/1577971305230110751.webp"
+        }
+      ]
+    },
+    {
+      "id": "1577961638923870288",
+      "title": "rated but not watched",
+      "body": "Noticed a strange bug with certain films from my Letterboxd import being marked as rated but not marked as watched - I’ve spotted this in a few of my imported lists and the films aren’t clickable and have to be removed and readded to the lists to work and also in the challenges when I’ve spotted a film I know I’ve seen listed as not seen and then when marking it as watched my rating from Letterboxd was already there.",
+      "author_key": "Teal Finch",
+      "posted_at": "2026-12-03T08:16:11.829Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "🔗 Import",
+        "📊 Stats"
+      ],
+      "status_tags": [
+        {
+          "tag": "💬 Waiting on user",
+          "applied_at": "2026-12-03T08:17:10.905Z"
+        }
+      ],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 1,
+      "comments": [
+        {
+          "text": "Is there a way to filter rated films but not watched so I can manually rectify other ones that are affected by this strange bug?",
+          "date": "2026-12-03T08:16:54.239Z",
+          "is_team": false,
+          "author_key": "Teal Finch",
+          "reactions": []
+        }
+      ],
+      "images": []
+    },
     {
       "id": "1577841537625366608",
       "title": "Film tile dates do not match film detail page dates",
@@ -83,16 +204,16 @@
         "⏳ Waiting on us"
       ],
       "status_tags": [],
-      "reactors_unique": 1,
-      "score": 0.5564984273018392,
+      "reactors_unique": 2,
+      "score": 1.0857814986980638,
       "reactions": [
         {
           "emoji": "🛠️",
-          "count": 1
+          "count": 2
         }
       ],
       "comments_count": 0,
-      "activity_7d": 1,
+      "activity_7d": 2,
       "comments": [],
       "images": []
     },
@@ -109,12 +230,12 @@
         "⏳ Waiting on us"
       ],
       "status_tags": [],
-      "reactors_unique": 2,
-      "score": 8.629378005221515,
+      "reactors_unique": 3,
+      "score": 9.019681808288963,
       "reactions": [
         {
           "emoji": "🛠️",
-          "count": 2
+          "count": 3
         }
       ],
       "comments_count": 6,
@@ -541,7 +662,7 @@
       "score": 0,
       "reactions": [],
       "comments_count": 8,
-      "activity_7d": 2,
+      "activity_7d": 1,
       "comments": [
         {
           "text": "[identity removed]",
@@ -666,7 +787,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.8001381304734972,
+      "score": 0.780572896390025,
       "reactions": [
         {
           "emoji": {
@@ -701,7 +822,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.4273331228382616,
+      "score": 0.41688383631944,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -887,7 +1008,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.5355346803497474,
+      "score": 1.4979872940671388,
       "reactions": [],
       "comments_count": 5,
       "activity_7d": 5,
@@ -1131,7 +1252,7 @@
       "score": 0,
       "reactions": [],
       "comments_count": 30,
-      "activity_7d": 31,
+      "activity_7d": 15,
       "comments": [
         {
           "text": "These items have missing font assigment which all fall back on devices's default font, clashing with Refract's intentional design language.\n\nThere's also a missing translation for the error message.",
@@ -1514,7 +1635,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.5382559173832957,
+      "score": 1.5006419905403388,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 4,
@@ -1708,7 +1829,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.8452928604015773,
+      "score": 0.8246234883857007,
       "reactions": [
         {
           "emoji": "💜",
@@ -1776,7 +1897,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.8251493009757781,
+      "score": 0.8049724857328263,
       "reactions": [
         {
           "emoji": "💜",
@@ -1869,7 +1990,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 3.36482798259057,
+      "score": 3.282550130026483,
       "reactions": [
         {
           "emoji": {
@@ -2143,7 +2264,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.13372850238419876,
+      "score": 0.13045853017173745,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -2235,7 +2356,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.800098397915268,
+      "score": 0.7805341353850476,
       "reactions": [
         {
           "emoji": "👍",
@@ -2271,7 +2392,7 @@
         }
       ],
       "reactors_unique": 1,
-      "score": 2.831322908936982,
+      "score": 2.762090493470832,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -2599,7 +2720,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.534275604832284,
+      "score": 0.5212113264589404,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -2704,7 +2825,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.12742084843895748,
+      "score": 0.1243051130029428,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -2743,7 +2864,7 @@
         }
       ],
       "reactors_unique": 6,
-      "score": 1.8292060730583688,
+      "score": 1.7844777397328249,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -2846,7 +2967,7 @@
         }
       ],
       "reactors_unique": 1,
-      "score": 8.626074601923133,
+      "score": 8.415147060314476,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3067,7 +3188,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.8917665185072159,
+      "score": 0.8699607577043008,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3151,7 +3272,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 1.8969239267404705,
+      "score": 1.850539734746953,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3492,7 +3613,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.41833119482694264,
+      "score": 0.4081020263377917,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3552,7 +3673,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.1955155150524562,
+      "score": 0.19073470699786668,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3786,7 +3907,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.8239728083014213,
+      "score": 0.8038247610345158,
       "reactions": [
         {
           "emoji": "👍",
@@ -4658,7 +4779,7 @@
         }
       ],
       "reactors_unique": 4,
-      "score": 0.3678743479466537,
+      "score": 0.35887896645343376,
       "reactions": [
         {
           "emoji": "😂",
@@ -4818,7 +4939,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.02704068798098931,
+      "score": 0.026379480409475232,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -4853,7 +4974,7 @@
         }
       ],
       "reactors_unique": 0,
-      "score": 0.2391572150012649,
+      "score": 0.23330926610838812,
       "reactions": [],
       "comments_count": 19,
       "activity_7d": 0,
@@ -5260,7 +5381,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.007425460877344852,
+      "score": 0.007243891127435609,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5299,7 +5420,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.007023236622003993,
+      "score": 0.006851502188535855,
       "reactions": [],
       "comments_count": 6,
       "activity_7d": 0,
