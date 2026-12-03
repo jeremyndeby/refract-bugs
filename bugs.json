@@ -1,213 +1,7 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-03T15:20:06.230Z",
+  "generated_at": "2026-12-03T17:30:06.755Z",
   "bugs": [
-    {
-      "id": "1577977821433692240",
-      "title": "App crashes after resetting filters inside an actor's full filmography page",
-      "body": "After removing all filters from an actor's full filmography page, tapping \"Reset filters\" causes the app to crash. A black screen appears, and I'm unable to do anything else.\n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 3.0.336.0\nApp Version: v1.7.769-01a227df",
-      "author_key": "Golden Heron",
-      "posted_at": "2026-12-03T09:20:30.040Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "⏳ Waiting on us",
-        "🤖 Android",
-        "💥 Crash"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": []
-    },
-    {
-      "id": "1577974841838010429",
-      "title": "\"Rewatch from here\" incorrectly marks unwatched & unreleased episodes for rewatch",
-      "body": "Usually, I'd separate this into three bug reports, but in this case, one bug led to another, eventually causing a third. So I believe it makes more sense to keep it all together.\n\n**1. Selecting to rewatch a series with the feature \"Rewatch from here\"**\nI used this feature for the first time on the tv series **Signal**, starting from S01E01. I believe I selected the option to rewatch the entire series, which currently has only 1 released season (16 episodes). Everything seemed fine until I noticed that all unreleased episodes from Season 2, which I've never watched, were also marked for rewatch, with the rewatch symbol and pink colour.\n\n**2. Trying to fix the incorrect rewatch status**\nI tried to remove those episodes from the rewatch view by tapping the rewatch button on both seasons, but both indicated that the series only had 1 season, which is correct. Since that didn't fix the issue, I stopped the rewatch at E03 and started a new one at E04. The same problem persisted, and I now had another problem, a second rewatch date on my Overview page.\n\n**3. Trying to remove the second rewatch date on my Overview page.**\nI selected the most recent rewatch date, which should have only included E04, selected \"Today\" and then \"Unmarked as watched\", expecting it to remove only that episode's watch record and leaving everything intact. The result was all my rewatch dates were now removed, and Refract could no longer recognize my original watch dates either, indicating only they are imports.\n\n**4. Incorrect states appearing in Journal and Heatmap**\nI was able to notice that incorrect states appear in here. Watches that should say rewatch, appear as a regular watch and vise versa. Attempting to fix leads me two an Error 409 and other.\n\nPlease, help me restore and fix things. I think I was able to manually add my 1st watch date correctly, but I'm unsure.\n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 3.0.336.0\nApp Version: v1.7.769-01a227df",
-      "author_key": "Lilac Lynx",
-      "posted_at": "2026-12-03T09:08:39.649Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "🎨 UI",
-        "⏳ Waiting on us",
-        "🤖 Android"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": [
-        {
-          "url": "./assets/bugs/1577974841838010429/1577974842677010472.webp"
-        }
-      ]
-    },
-    {
-      "id": "1577971304886181988",
-      "title": "Holographic card",
-      "body": "Hi! Is there a setting to turn on holographic on my favorite media cards? I have the setting turned on in “Earned Finishes” but my profile is only showing favorite games as holographic, though all 3 listed are also rated 10 just like the tv and movies",
-      "author_key": "Silver Wren",
-      "posted_at": "2026-12-03T08:54:36.374Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "🎨 UI",
-        "⏳ Waiting on us",
-        "📱 iOS",
-        "👤 Profile"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 1,
-      "activity_7d": 1,
-      "comments": [
-        {
-          "text": "[mention removed] \n\niPhone 16 Pro Max iOS 27.3\n\nRefract v1.7.773-01a237f5 | native 1.7.0 (33) | runtime 1.7.0 | state ota-applied",
-          "date": "2026-12-03T12:12:52.539Z",
-          "is_team": false,
-          "author_key": "Silver Wren",
-          "reactions": []
-        }
-      ],
-      "images": [
-        {
-          "url": "./assets/bugs/1577971304886181988/1577971305230110751.webp"
-        }
-      ]
-    },
-    {
-      "id": "1577961638923870288",
-      "title": "rated but not watched",
-      "body": "Noticed a strange bug with certain films from my Letterboxd import being marked as rated but not marked as watched - I’ve spotted this in a few of my imported lists and the films aren’t clickable and have to be removed and readded to the lists to work and also in the challenges when I’ve spotted a film I know I’ve seen listed as not seen and then when marking it as watched my rating from Letterboxd was already there.",
-      "author_key": "Teal Finch",
-      "posted_at": "2026-12-03T08:16:11.829Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "🔗 Import",
-        "📊 Stats",
-        "⏳ Waiting on us"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 4,
-      "activity_7d": 4,
-      "comments": [
-        {
-          "text": "Is there a way to filter rated films but not watched so I can manually rectify other ones that are affected by this strange bug?",
-          "date": "2026-12-03T08:16:54.239Z",
-          "is_team": false,
-          "author_key": "Teal Finch",
-          "reactions": []
-        },
-        {
-          "text": "[name removed]",
-          "date": "2026-12-03T12:28:50.173Z",
-          "is_team": false,
-          "author_key": "Teal Finch",
-          "reactions": []
-        },
-        {
-          "text": "iPhone 13 Pro Max\niOS 27.2.1",
-          "date": "2026-12-03T12:29:22.098Z",
-          "is_team": false,
-          "author_key": "Teal Finch",
-          "reactions": []
-        },
-        {
-          "text": "Refract v1.7.773-01a237f5 | native 1.7.0 (33) | runtime 1.7.0 | state ota-applied",
-          "date": "2026-12-03T12:29:37.982Z",
-          "is_team": false,
-          "author_key": "Teal Finch",
-          "reactions": []
-        }
-      ],
-      "images": []
-    },
-    {
-      "id": "1577841537625366608",
-      "title": "Film tile dates do not match film detail page dates",
-      "body": "The dates displayed under film tiles do not correspond with the dates shown on the film detail pages.\n\n📱 via app · iPhone 15 Pro · iOS 27.2.1 · v1.7.773-01a237f5\n[identity removed]",
-      "author_key": "Misty Fox",
-      "posted_at": "2026-12-03T00:18:57.448Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "⏳ Waiting on us"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": []
-    },
-    {
-      "id": "1577745823368744981",
-      "title": "Many old One Piece films have release countdowns",
-      "body": "No written description was provided.",
-      "author_key": "Sage Panda",
-      "posted_at": "2026-12-02T17:58:37.391Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "🎨 UI"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 2,
-      "activity_7d": 2,
-      "comments": [
-        {
-          "text": "[name removed]\nandroid 15 moto g54\nRefract v1.7.772-01a23216 | native 1.7.0 (84) | runtime 1.7.0 | state ota-applied",
-          "date": "2026-12-02T18:10:18.432Z",
-          "is_team": false,
-          "author_key": "Sage Panda",
-          "reactions": []
-        },
-        {
-          "text": "interesting",
-          "date": "2026-12-02T18:13:47.328Z",
-          "is_team": true,
-          "team_role": "mod",
-          "author_key": "Ochre Otter",
-          "team_name": "Eli",
-          "reactions": [
-            {
-              "emoji": "😮",
-              "count": 1
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "./assets/bugs/1577745823368744981/1577745823716868106.webp"
-        }
-      ]
-    },
     {
       "id": "1575787496145682434",
       "title": "Widget not syncing with in-app data and not refreshing on updates",
@@ -222,7 +16,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 1.0724241454323076,
+      "score": 1.0628794023024508,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -248,7 +42,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 8.908721107261645,
+      "score": 8.829432091859935,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -481,6 +275,220 @@
       "images": [
         {
           "url": "./assets/bugs/1567251509186527324/1567251509517754530.webp"
+        }
+      ]
+    },
+    {
+      "id": "1577841537625366608",
+      "title": "Film tile dates do not match film detail page dates",
+      "body": "The dates displayed under film tiles do not correspond with the dates shown on the film detail pages.\n\n📱 via app · iPhone 15 Pro · iOS 27.2.1 · v1.7.773-01a237f5\n[identity removed]",
+      "author_key": "Misty Fox",
+      "posted_at": "2026-12-03T00:18:57.448Z",
+      "status": "off_topic",
+      "resolved_at": "2026-12-03T17:28:46.434Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-03T17:28:46.434Z"
+      },
+      "tags": [
+        "General"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": []
+    },
+    {
+      "id": "1577977821433692240",
+      "title": "App crashes after resetting filters inside an actor's full filmography page",
+      "body": "After removing all filters from an actor's full filmography page, tapping \"Reset filters\" causes the app to crash. A black screen appears, and I'm unable to do anything else.\n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 3.0.336.0\nApp Version: v1.7.769-01a227df",
+      "author_key": "Golden Heron",
+      "posted_at": "2026-12-03T09:20:30.040Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-03T17:27:33.758Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-03T17:27:33.758Z"
+      },
+      "tags": [
+        "🤖 Android",
+        "💥 Crash"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": []
+    },
+    {
+      "id": "1577974841838010429",
+      "title": "\"Rewatch from here\" incorrectly marks unwatched & unreleased episodes for rewatch",
+      "body": "Usually, I'd separate this into three bug reports, but in this case, one bug led to another, eventually causing a third. So I believe it makes more sense to keep it all together.\n\n**1. Selecting to rewatch a series with the feature \"Rewatch from here\"**\nI used this feature for the first time on the tv series **Signal**, starting from S01E01. I believe I selected the option to rewatch the entire series, which currently has only 1 released season (16 episodes). Everything seemed fine until I noticed that all unreleased episodes from Season 2, which I've never watched, were also marked for rewatch, with the rewatch symbol and pink colour.\n\n**2. Trying to fix the incorrect rewatch status**\nI tried to remove those episodes from the rewatch view by tapping the rewatch button on both seasons, but both indicated that the series only had 1 season, which is correct. Since that didn't fix the issue, I stopped the rewatch at E03 and started a new one at E04. The same problem persisted, and I now had another problem, a second rewatch date on my Overview page.\n\n**3. Trying to remove the second rewatch date on my Overview page.**\nI selected the most recent rewatch date, which should have only included E04, selected \"Today\" and then \"Unmarked as watched\", expecting it to remove only that episode's watch record and leaving everything intact. The result was all my rewatch dates were now removed, and Refract could no longer recognize my original watch dates either, indicating only they are imports.\n\n**4. Incorrect states appearing in Journal and Heatmap**\nI was able to notice that incorrect states appear in here. Watches that should say rewatch, appear as a regular watch and vise versa. Attempting to fix leads me two an Error 409 and other.\n\nPlease, help me restore and fix things. I think I was able to manually add my 1st watch date correctly, but I'm unsure.\n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 3.0.336.0\nApp Version: v1.7.769-01a227df",
+      "author_key": "Lilac Lynx",
+      "posted_at": "2026-12-03T09:08:39.649Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-03T17:27:30.559Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-03T17:27:30.559Z"
+      },
+      "tags": [
+        "🎨 UI",
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": [
+        {
+          "url": "./assets/bugs/1577974841838010429/1577974842677010472.webp"
+        }
+      ]
+    },
+    {
+      "id": "1577971304886181988",
+      "title": "Holographic card",
+      "body": "Hi! Is there a setting to turn on holographic on my favorite media cards? I have the setting turned on in “Earned Finishes” but my profile is only showing favorite games as holographic, though all 3 listed are also rated 10 just like the tv and movies",
+      "author_key": "Silver Wren",
+      "posted_at": "2026-12-03T08:54:36.374Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-03T17:27:29.760Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-03T17:27:29.760Z"
+      },
+      "tags": [
+        "🎨 UI",
+        "📱 iOS",
+        "👤 Profile"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 1,
+      "comments": [
+        {
+          "text": "[mention removed] \n\niPhone 16 Pro Max iOS 27.3\n\nRefract v1.7.773-01a237f5 | native 1.7.0 (33) | runtime 1.7.0 | state ota-applied",
+          "date": "2026-12-03T12:12:52.539Z",
+          "is_team": false,
+          "author_key": "Silver Wren",
+          "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1577971304886181988/1577971305230110751.webp"
+        }
+      ]
+    },
+    {
+      "id": "1577961638923870288",
+      "title": "rated but not watched",
+      "body": "Noticed a strange bug with certain films from my Letterboxd import being marked as rated but not marked as watched - I’ve spotted this in a few of my imported lists and the films aren’t clickable and have to be removed and readded to the lists to work and also in the challenges when I’ve spotted a film I know I’ve seen listed as not seen and then when marking it as watched my rating from Letterboxd was already there.",
+      "author_key": "Teal Finch",
+      "posted_at": "2026-12-03T08:16:11.829Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-03T17:27:28.774Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-03T17:27:28.774Z"
+      },
+      "tags": [
+        "🔗 Import",
+        "📊 Stats"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 4,
+      "activity_7d": 4,
+      "comments": [
+        {
+          "text": "Is there a way to filter rated films but not watched so I can manually rectify other ones that are affected by this strange bug?",
+          "date": "2026-12-03T08:16:54.239Z",
+          "is_team": false,
+          "author_key": "Teal Finch",
+          "reactions": []
+        },
+        {
+          "text": "[name removed]",
+          "date": "2026-12-03T12:28:50.173Z",
+          "is_team": false,
+          "author_key": "Teal Finch",
+          "reactions": []
+        },
+        {
+          "text": "iPhone 13 Pro Max\niOS 27.2.1",
+          "date": "2026-12-03T12:29:22.098Z",
+          "is_team": false,
+          "author_key": "Teal Finch",
+          "reactions": []
+        },
+        {
+          "text": "Refract v1.7.773-01a237f5 | native 1.7.0 (33) | runtime 1.7.0 | state ota-applied",
+          "date": "2026-12-03T12:29:37.982Z",
+          "is_team": false,
+          "author_key": "Teal Finch",
+          "reactions": []
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "1577745823368744981",
+      "title": "Many old One Piece films have release countdowns",
+      "body": "No written description was provided.",
+      "author_key": "Sage Panda",
+      "posted_at": "2026-12-02T17:58:37.391Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-03T17:27:27.138Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-03T17:27:27.138Z"
+      },
+      "tags": [
+        "🎨 UI"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 2,
+      "activity_7d": 2,
+      "comments": [
+        {
+          "text": "[name removed]\nandroid 15 moto g54\nRefract v1.7.772-01a23216 | native 1.7.0 (84) | runtime 1.7.0 | state ota-applied",
+          "date": "2026-12-02T18:10:18.432Z",
+          "is_team": false,
+          "author_key": "Sage Panda",
+          "reactions": []
+        },
+        {
+          "text": "interesting",
+          "date": "2026-12-02T18:13:47.328Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Ochre Otter",
+          "team_name": "Eli",
+          "reactions": [
+            {
+              "emoji": "😮",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1577745823368744981/1577745823716868106.webp"
         }
       ]
     },
@@ -828,7 +836,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.7709702388210223,
+      "score": 0.7641084827502983,
       "reactions": [
         {
           "emoji": {
@@ -863,7 +871,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.4117553047694187,
+      "score": 0.40809061796325236,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1049,7 +1057,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.479558958809574,
+      "score": 1.4663906519717762,
       "reactions": [],
       "comments_count": 5,
       "activity_7d": 5,
@@ -1676,7 +1684,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.482180997037401,
+      "score": 1.4689893536480456,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 4,
@@ -1870,7 +1878,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.8144789176237052,
+      "score": 0.8072299274862551,
       "reactions": [
         {
           "emoji": "💜",
@@ -1938,7 +1946,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.7950696628591265,
+      "score": 0.7879934181338895,
       "reactions": [
         {
           "emoji": "💜",
@@ -2031,7 +2039,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 3.242167988912555,
+      "score": 3.2133121851992392,
       "reactions": [
         {
           "emoji": {
@@ -2305,7 +2313,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.1288536210108016,
+      "score": 0.1277068035700172,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -2397,7 +2405,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.7709319546564009,
+      "score": 0.7640705393207478,
       "reactions": [
         {
           "emoji": "👍",
@@ -2433,7 +2441,7 @@
         }
       ],
       "reactors_unique": 1,
-      "score": 2.728111080009178,
+      "score": 2.7038304634272867,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -2761,7 +2769,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.5147993514695218,
+      "score": 0.5102175564827885,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -2866,7 +2874,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.12277590357258232,
+      "score": 0.12168317877043416,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -2905,7 +2913,7 @@
         }
       ],
       "reactors_unique": 6,
-      "score": 1.7625249807356689,
+      "score": 1.7468382319127054,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3008,7 +3016,7 @@
         }
       ],
       "reactors_unique": 1,
-      "score": 8.31162338432378,
+      "score": 8.237648632325353,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3229,7 +3237,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.8592584449628007,
+      "score": 0.8516109100072875,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3313,7 +3321,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 1.8277742768726264,
+      "score": 1.8115067990781235,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3654,7 +3662,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.4030815291744109,
+      "score": 0.3994940403317303,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3714,7 +3722,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.18838827646422251,
+      "score": 0.18671159125046077,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3948,7 +3956,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.7939360575432752,
+      "score": 0.7868699020831824,
       "reactions": [
         {
           "emoji": "👍",
@@ -4820,7 +4828,7 @@
         }
       ],
       "reactors_unique": 4,
-      "score": 0.3544640145129963,
+      "score": 0.35130922917762814,
       "reactions": [
         {
           "emoji": "😂",
@@ -4980,7 +4988,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.02605495835856632,
+      "score": 0.025823065141828465,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -5015,7 +5023,7 @@
         }
       ],
       "reactors_unique": 0,
-      "score": 0.23043908063246968,
+      "score": 0.22838813666493096,
       "reactions": [],
       "comments_count": 19,
       "activity_7d": 0,
@@ -5246,11 +5254,7 @@
       "comments_count": 0,
       "activity_7d": 0,
       "comments": [],
-      "images": [
-        {
-          "url": "./assets/bugs/1561251257249697892/1561251257463742574.webp"
-        }
-      ]
+      "images": []
     },
     {
       "id": "1556288040333221928",
@@ -5295,11 +5299,7 @@
           "reactions": []
         }
       ],
-      "images": [
-        {
-          "url": "./assets/bugs/1556288040333221928/1556288040664567888.webp"
-        }
-      ]
+      "images": []
     },
     {
       "id": "1557440592672202772",
@@ -5331,11 +5331,7 @@
           "reactions": []
         }
       ],
-      "images": [
-        {
-          "url": "./assets/bugs/1557440592672202772/1557440592882049054.webp"
-        }
-      ]
+      "images": []
     },
     {
       "id": "1555573131920547941",
@@ -5376,10 +5372,10 @@
           "text": "all media types are currently hidden, go to display settings and enable the movies to see all the movies you added, then let me know if the issue persists",
           "date": "2026-10-02T19:05:36.701Z",
           "is_team": true,
-          "team_role": "mod",
           "author_key": "Lilac Finch",
-          "team_name": "Eli",
-          "reactions": []
+          "reactions": [],
+          "team_role": "mod",
+          "team_name": "Eli"
         },
         {
           "text": "I cannot find enable the movies unfortunately",
@@ -5392,15 +5388,15 @@
           "text": "profile > settings > content & tracking",
           "date": "2026-10-02T19:27:36.278Z",
           "is_team": true,
-          "team_role": "mod",
           "author_key": "Lilac Finch",
-          "team_name": "Eli",
           "reactions": [
             {
               "emoji": "👍",
               "count": 1
             }
-          ]
+          ],
+          "team_role": "mod",
+          "team_name": "Eli"
         }
       ],
       "images": []
@@ -5484,10 +5480,10 @@
           "text": "can you please share the full app version for each device? profile > settings > scroll all the way down (you can tap to copy)",
           "date": "2026-10-05T09:23:44.081Z",
           "is_team": true,
-          "team_role": "mod",
           "author_key": "Lilac Badger",
-          "team_name": "Eli",
-          "reactions": []
+          "reactions": [],
+          "team_role": "mod",
+          "team_name": "Eli"
         },
         {
           "text": "Both Samsung & Realme have Refract v1.6.740-01a104a6 | native 1.6.4 (72) | runtime 1.6.4 | state ota-applied",
@@ -5500,10 +5496,10 @@
           "text": "On the Samsung, after adding a title to Plan to Watch, does it appear in the right day's square but only later (after closing and reopening the app), or in the next day's square? Could you send, for the same addition, a screenshot of the heatmap on the Samsung and one on the Realme, with the local time you added it?",
           "date": "2026-10-06T18:10:50.616Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Panda",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "It appear in right day's square but only later in Samsung. I will take screenshot for both devices and share those soon here.",
@@ -5518,11 +5514,7 @@
           ]
         }
       ],
-      "images": [
-        {
-          "url": "./assets/bugs/1546569885067251903/1546569885465972776.webp"
-        }
-      ]
+      "images": []
     },
     {
       "id": "1558875817600360538",
