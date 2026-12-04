@@ -1,7 +1,87 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-03T18:20:04.648Z",
+  "generated_at": "2026-12-04T00:20:04.462Z",
   "bugs": [
+    {
+      "id": "1578156377216647289",
+      "title": "Notification text misaligned with reactions",
+      "body": "In the notifications page, there is some misalignment between the reactions we received and the text about it. Sometimes it's right (smiling face + \"reacted\") some others not (heart + reacted or other faces + liked)\nTwo options now:\n- keep the \"like\" only for heart reaction and for all the others \"reacted\"\n- use \"reacted\" for every reaction, heart included",
+      "author_key": "Golden Finch",
+      "posted_at": "2026-12-03T21:10:01.056Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "🎨 UI",
+        "⏳ Waiting on us",
+        "🔔 Notifications"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 1,
+      "comments": [
+        {
+          "text": "And I should know these things...\n- Ago\n- Moto g84, Android 15\n- Refract v1.7.773-01a237ee | native 1.7.0 (84) | runtime 1.7.0 | state ota-applied",
+          "date": "2026-12-03T21:13:51.963Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Golden Finch",
+          "team_name": "Ago",
+          "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1578156377216647289/1578156377480765611.webp"
+        }
+      ]
+    },
+    {
+      "id": "1578119962705268776",
+      "title": "Good Company Challenge Buck",
+      "body": "The Challenge good Company doesnt Count the real number of movies or Shows watched with other people.",
+      "author_key": "Lilac Sparrow",
+      "posted_at": "2026-12-03T18:45:19.160Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "⏳ Waiting on us",
+        "📊 Stats"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 2,
+      "activity_7d": 2,
+      "comments": [
+        {
+          "text": "as mentioned earlier already, both are not counted the same. for the badge, every episode counts. for the challenge, only one episode per show counts. if you watch 10 episodes of show abc and 20 episodes of show xyz with someone, 30 will be counted for the badge, and only 2 will be counted for the challenge",
+          "date": "2026-12-03T18:48:43.141Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Amber Lynx",
+          "team_name": "Eli",
+          "reactions": []
+        },
+        {
+          "text": "Greater than I think, both counters are wrong, because after I joined, I watched a whole series with someone and that didn't count at all. 🤔",
+          "date": "2026-12-03T18:54:51.099Z",
+          "is_team": false,
+          "author_key": "Lilac Sparrow",
+          "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1578119962705268776/1578119963145928714.webp"
+        }
+      ]
+    },
     {
       "id": "1578113483399241808",
       "title": "Ghost Episodes",
@@ -12,20 +92,24 @@
       "resolved_at": null,
       "terminal_attribution": null,
       "tags": [
-        "🔔 Notifications"
+        "🔔 Notifications",
+        "⏳ Waiting on us"
       ],
-      "status_tags": [
-        {
-          "tag": "💬 Waiting on user",
-          "applied_at": "2026-12-03T18:20:32.586Z"
-        }
-      ],
+      "status_tags": [],
       "reactors_unique": 0,
       "score": 0,
       "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
+      "comments_count": 1,
+      "activity_7d": 1,
+      "comments": [
+        {
+          "text": "[name removed]/@[name removed]\nMoto G Pure\nAndroid 12\nRefract v1.7.773-01a237ee | native 1.7.0 (84) | runtime 1.7.0 | state ota-applied",
+          "date": "2026-12-03T18:29:39.150Z",
+          "is_team": false,
+          "author_key": "Velvet Wren",
+          "reactions": []
+        }
+      ],
       "images": [
         {
           "url": "./assets/bugs/1578113483399241808/1578113483877384202.webp"
@@ -46,7 +130,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 1.0592338113873618,
+      "score": 1.03333432659124,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -72,7 +156,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 8.79914784949928,
+      "score": 8.583998565651886,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -231,42 +315,6 @@
       ]
     },
     {
-      "id": "1567268555001561170",
-      "title": "moving media in list causes screen to jump",
-      "body": "when moving around titles/media in one of my lists, the screen started to suddenly jump around/up and down. i backed out of the list and then re-entered, which stopped it. after moving just one more title, it happened again. so i managed to get the screen to jump around twice in a short amount of time.\n\nto be fair! i was trying to manually sort my list and had been moving a lot of titles around in a short amount of time. i heard this is an old bug that has already been fixed, but i guess i really pushed that fix to its limits 😭\n\ni've attached a video of the screen jumping around.\n\n[identity removed]\ndevice: iphone 13 pro\nos: ios 26.6.2\nrefract version: Refract v1.6.754-01a1a280 | native 1.6.5 (28) | runtime 1.6.5 | state ota-applied",
-      "author_key": "Golden Badger",
-      "posted_at": "2026-11-03T20:05:41.954Z",
-      "status": "fixed",
-      "resolved_at": "2026-11-07T14:19:23.667Z",
-      "terminal_attribution": {
-        "applied_at": "2026-11-07T14:19:23.667Z"
-      },
-      "tags": [
-        "📱 iOS"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 1,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "omg octo, my own bug report? :f_blush: i'm having a different issue this time, but thank you anyway",
-          "date": "2026-11-03T20:08:40.310Z",
-          "is_team": false,
-          "author_key": "Golden Badger",
-          "reactions": [
-            {
-              "emoji": "😂",
-              "count": 1
-            }
-          ]
-        }
-      ],
-      "images": []
-    },
-    {
       "id": "1567251509186527324",
       "title": "Seasonal Weeb is still at 0",
       "body": "[identity removed]\nPhone : Xiaomi Redmi Note 13 5G\nAndroid 45 HyperOs 3.0.5.0\nRefract v1.6.754-01a1a27a | native 1.6.5 (74) | runtime 1.6.5 | state ota-applied\n\nI started an anime while it was airing, but the \"Seasonal Weeb\" badge is still at 0. I began watching it last night, and I am now caught up. (It's not an import) And since I hadn't noticed that badge, there might be other anime I started while they were airing 🥲 and which may well have finished by now.\n\nThank you in advance 🥰",
@@ -307,6 +355,42 @@
           "url": "./assets/bugs/1567251509186527324/1567251509517754530.webp"
         }
       ]
+    },
+    {
+      "id": "1567268555001561170",
+      "title": "moving media in list causes screen to jump",
+      "body": "when moving around titles/media in one of my lists, the screen started to suddenly jump around/up and down. i backed out of the list and then re-entered, which stopped it. after moving just one more title, it happened again. so i managed to get the screen to jump around twice in a short amount of time.\n\nto be fair! i was trying to manually sort my list and had been moving a lot of titles around in a short amount of time. i heard this is an old bug that has already been fixed, but i guess i really pushed that fix to its limits 😭\n\ni've attached a video of the screen jumping around.\n\n[identity removed]\ndevice: iphone 13 pro\nos: ios 26.6.2\nrefract version: Refract v1.6.754-01a1a280 | native 1.6.5 (28) | runtime 1.6.5 | state ota-applied",
+      "author_key": "Golden Badger",
+      "posted_at": "2026-11-03T20:05:41.954Z",
+      "status": "fixed",
+      "resolved_at": "2026-11-07T14:19:23.667Z",
+      "terminal_attribution": {
+        "applied_at": "2026-11-07T14:19:23.667Z"
+      },
+      "tags": [
+        "📱 iOS"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 0,
+      "comments": [
+        {
+          "text": "omg octo, my own bug report? :f_blush: i'm having a different issue this time, but thank you anyway",
+          "date": "2026-11-03T20:08:40.310Z",
+          "is_team": false,
+          "author_key": "Golden Badger",
+          "reactions": [
+            {
+              "emoji": "😂",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "images": []
     },
     {
       "id": "1577841537625366608",
@@ -824,7 +908,7 @@
       "score": 0,
       "reactions": [],
       "comments_count": 3,
-      "activity_7d": 3,
+      "activity_7d": 1,
       "comments": [
         {
           "text": "Refract ver 1.7.769",
@@ -866,7 +950,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.7614876520739089,
+      "score": 0.7428684032779408,
       "reactions": [
         {
           "emoji": {
@@ -901,7 +985,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.40669089994617813,
+      "score": 0.39674683975225244,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1004,7 +1088,7 @@
       "score": 0,
       "reactions": [],
       "comments_count": 2,
-      "activity_7d": 2,
+      "activity_7d": 0,
       "comments": [
         {
           "text": "I’m Eqiron on Refract, I use Ipad air m3 iPadOS 26.6.1, app ver is v1.7.769-01a21929",
@@ -1087,7 +1171,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.4613610499047693,
+      "score": 1.4256290916848178,
       "reactions": [],
       "comments_count": 5,
       "activity_7d": 5,
@@ -1331,7 +1415,7 @@
       "score": 0,
       "reactions": [],
       "comments_count": 30,
-      "activity_7d": 14,
+      "activity_7d": 9,
       "comments": [
         {
           "text": "These items have missing font assigment which all fall back on devices's default font, clashing with Refract's intentional design language.\n\nThere's also a missing translation for the error message.",
@@ -1714,7 +1798,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.4639508382431743,
+      "score": 1.4281555567201194,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 4,
@@ -1908,7 +1992,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.8044611937205459,
+      "score": 0.7847911924121983,
       "reactions": [
         {
           "emoji": "💜",
@@ -1976,7 +2060,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.785290664049018,
+      "score": 0.7660894042370461,
       "reactions": [
         {
           "emoji": "💜",
@@ -2069,7 +2153,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 3.2022907826917395,
+      "score": 3.123991090454332,
       "reactions": [
         {
           "emoji": {
@@ -2343,7 +2427,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.12726877949891247,
+      "score": 0.12415691148241124,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -2435,7 +2519,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.7614498387872717,
+      "score": 0.7428315145696469,
       "reactions": [
         {
           "emoji": "👍",
@@ -2471,7 +2555,7 @@
         }
       ],
       "reactors_unique": 1,
-      "score": 2.6945565422730535,
+      "score": 2.6286715361028996,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -2799,7 +2883,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.5084675512756097,
+      "score": 0.49603493491460476,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -2904,7 +2988,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.12126581524820984,
+      "score": 0.11830072661098377,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -2943,7 +3027,7 @@
         }
       ],
       "reactors_unique": 6,
-      "score": 1.7408467171890263,
+      "score": 1.6982810129984072,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3046,7 +3130,7 @@
         }
       ],
       "reactors_unique": 1,
-      "score": 8.209394159663033,
+      "score": 8.008665031742652,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3267,7 +3351,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.8486899530388978,
+      "score": 0.8279385077026102,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3351,7 +3435,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 1.8052934763671602,
+      "score": 1.7611519748015432,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3692,7 +3776,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.39812380788493484,
+      "score": 0.3883892229439721,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3752,7 +3836,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.18607118550044816,
+      "score": 0.18152153103506322,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3986,7 +4070,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.7841710015680562,
+      "score": 0.7649971187913438,
       "reactions": [
         {
           "emoji": "👍",
@@ -4858,7 +4942,7 @@
         }
       ],
       "reactors_unique": 4,
-      "score": 0.35010426675997053,
+      "score": 0.3415438148214787,
       "reactions": [
         {
           "emoji": "😂",
@@ -5018,7 +5102,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.025734494104063626,
+      "score": 0.025105256128822744,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -5053,7 +5137,7 @@
         }
       ],
       "reactors_unique": 0,
-      "score": 0.22760478371412932,
+      "score": 0.22203958500922055,
       "reactions": [],
       "comments_count": 19,
       "activity_7d": 0,
@@ -5256,11 +5340,7 @@
       "comments_count": 0,
       "activity_7d": 0,
       "comments": [],
-      "images": [
-        {
-          "url": "./assets/bugs/1556974745629630494/1556974745910644806.webp"
-        }
-      ]
+      "images": []
     },
     {
       "id": "1561251257249697892",
