@@ -1,85 +1,7 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-07T18:40:05.815Z",
+  "generated_at": "2026-12-07T20:40:05.447Z",
   "bugs": [
-    {
-      "id": "1579567131094417490",
-      "title": "Cannot click on Profile when displaying your own Collection on browser bc of a down button overlap",
-      "body": "[identity removed]\nDevice: iPhone 17, iOS27.2.1\nWeb version?",
-      "author_key": "Azure Heron",
-      "posted_at": "2026-12-07T18:35:50.991Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "🎨 UI"
-      ],
-      "status_tags": [
-        {
-          "tag": "💬 Waiting on user",
-          "applied_at": "2026-12-07T18:37:00.619Z"
-        }
-      ],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 2,
-      "activity_7d": 2,
-      "comments": [
-        {
-          "text": "Cannot click on Profile when displaying your own Collection on browser bc of a down button overlap",
-          "date": "2026-12-07T18:36:26.169Z",
-          "is_team": false,
-          "author_key": "Azure Heron",
-          "reactions": []
-        },
-        {
-          "text": "Exooo hahahaha i told you it would be fast 😂",
-          "date": "2026-12-07T18:36:56.839Z",
-          "is_team": true,
-          "team_role": "mod",
-          "author_key": "Teal Sparrow",
-          "team_name": "Eli",
-          "reactions": [
-            {
-              "emoji": "😂",
-              "count": 1
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "./assets/bugs/1579567131094417490/1579567131295752202.webp"
-        }
-      ]
-    },
-    {
-      "id": "1579470572398837770",
-      "title": "“Refract” Home title when the kids app icon is selected is slightly cut off at the end",
-      "body": "[identity removed]\nDevice: iPhone 17 iOS27.2.1\nRefract v1.7.773-01a237f5 | native 1.7.0 (33) | runtime 1.7.0 | state ota-applied",
-      "author_key": "Ochre Panda",
-      "posted_at": "2026-12-07T12:12:09.604Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "🎨 UI",
-        "⏳ Waiting on us"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": [
-        {
-          "url": "./assets/bugs/1579470572398837770/1579470572553900073.webp"
-        }
-      ]
-    },
     {
       "id": "1579234319870984322",
       "title": "Rewatch issue",
@@ -227,7 +149,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.7438859399761654,
+      "score": 0.7377731453367388,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -287,6 +209,89 @@
       "images": [
         {
           "url": "./assets/bugs/1578119962705268776/1578119963145928714.webp"
+        }
+      ]
+    },
+    {
+      "id": "1579470572398837770",
+      "title": "“Refract” Home title when the kids app icon is selected is slightly cut off at the end",
+      "body": "[identity removed]\nDevice: iPhone 17 iOS27.2.1\nRefract v1.7.773-01a237f5 | native 1.7.0 (33) | runtime 1.7.0 | state ota-applied",
+      "author_key": "Ochre Panda",
+      "posted_at": "2026-12-07T12:12:09.604Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-07T20:34:54.331Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-07T20:34:54.331Z"
+      },
+      "tags": [
+        "🎨 UI"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": [
+        {
+          "url": "./assets/bugs/1579470572398837770/1579470572553900073.webp"
+        }
+      ]
+    },
+    {
+      "id": "1579580105867530280",
+      "title": "Time and rating alignment for rewatch titles doesn't align with watched titles",
+      "body": "It's a small detail, but the rating and time information for rewatched titles doesn't align with watched titles because a \"Rewatch\" label is added at the end of every line item.\n\nI understand this label helps distinguish rewatches from regular watches when both are grouped together. However, this group label only says \"Watched\" or \"Watched & Rated\", which doesn't accurately describe the contents and the easy group identification for rewatches is lost.\n\nI think there are two possible solutions to fix this problem:\n1. When grouping watches and rewatches keep them separate. This removes the need of a \"Rewatch\" label for every item.\n2. If grouping them together is what everyone prefers, add the \"Rewatch\" label before the rating and time information of each item, this way they are all beautifully aligned. Also, if this is the solution consider adding \"Rewatch\" to the group label alongside \"Watched\", it makes it easier to identify the content inside.\n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 3.0.336.0\nApp Version: v1.7.769-01a227df",
+      "author_key": "Velvet Seal",
+      "posted_at": "2026-12-07T19:27:24.418Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-07T20:34:53.901Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-07T20:34:53.901Z"
+      },
+      "tags": [
+        "🎨 UI",
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": [
+        {
+          "url": "./assets/bugs/1579580105867530280/1579580106169389217.webp"
+        }
+      ]
+    },
+    {
+      "id": "1579568581308579850",
+      "title": "Variety show character votes display as \"Self\" in the feed",
+      "body": "When viewing character votes for variety shows in the feed, everyone is displayed as \"Self\" instead of their actual name. Without their names, it's hard to identify who others voted for.\n\nWhat you did right before it happened: Nothing special, I'm watching a variety show and after voting for my favorite cast member, I happen to notice how this was displayed in the feed.\n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 3.0.336.0\nApp Version: v1.7.769-01a227df",
+      "author_key": "Velvet Otter",
+      "posted_at": "2026-12-07T18:41:36.749Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-07T20:34:53.192Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-07T20:34:53.192Z"
+      },
+      "tags": [
+        "🎨 UI",
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": [
+        {
+          "url": "./assets/bugs/1579568581308579850/1579568581522362448.webp"
         }
       ]
     },
@@ -627,7 +632,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 1.6737969597078721,
+      "score": 1.6600427313605548,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -683,7 +688,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.7561889332392528,
+      "score": 0.7499750402092988,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1128,7 +1133,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.7118308931823611,
+      "score": 0.7059815070948074,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1156,7 +1161,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 5.913241444538971,
+      "score": 5.864650083066309,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1722,7 +1727,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.5117382297428209,
+      "score": 0.5075330814271237,
       "reactions": [
         {
           "emoji": {
@@ -1757,7 +1762,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.2733061798496138,
+      "score": 0.271060318674767,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1856,7 +1861,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.9820701815146347,
+      "score": 0.9740001360701737,
       "reactions": [],
       "comments_count": 5,
       "activity_7d": 0,
@@ -2483,7 +2488,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.9838105822894793,
+      "score": 0.9757262353077053,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -2677,7 +2682,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.540617495306926,
+      "score": 0.5361750350456147,
       "reactions": [
         {
           "emoji": "💜",
@@ -2745,7 +2750,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.5277344329347109,
+      "score": 0.5233978377131537,
       "reactions": [
         {
           "emoji": "💜",
@@ -2838,7 +2843,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 2.152017320035768,
+      "score": 2.134333372496325,
       "reactions": [
         {
           "emoji": {
@@ -3018,7 +3023,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.08552771636536219,
+      "score": 0.08482490248217825,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -3110,7 +3115,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.5117128182941759,
+      "score": 0.5075078787940495,
       "reactions": [
         {
           "emoji": "👍",
@@ -3146,7 +3151,7 @@
         }
       ],
       "reactors_unique": 1,
-      "score": 1.8108075569305673,
+      "score": 1.7959274602219335,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3474,7 +3479,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.3417025658430409,
+      "score": 0.3388946654640787,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -3579,7 +3584,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.08149357833239797,
+      "score": 0.0808239145008784,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -3618,7 +3623,7 @@
         }
       ],
       "reactors_unique": 6,
-      "score": 1.1698913500194854,
+      "score": 1.1602779063599105,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3721,7 +3726,7 @@
         }
       ],
       "reactors_unique": 1,
-      "score": 5.516912615832231,
+      "score": 5.471578039586139,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3942,7 +3947,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.5703402976867838,
+      "score": 0.5656535938159453,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4026,7 +4031,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 1.213201140223778,
+      "score": 1.2032318034908587,
       "reactions": [
         {
           "emoji": "🛠️",
