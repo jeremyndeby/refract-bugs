@@ -1,7 +1,104 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-08T15:50:06.381Z",
+  "generated_at": "2026-12-08T17:10:06.184Z",
   "bugs": [
+    {
+      "id": "1579903144719028425",
+      "title": "Title disappearing after mentioning episodes as marked on continue page",
+      "body": "When i mention any episode as marked from the continue page, only the first episode is marked well, and when I continue to mark more episodes, the title keeps disappearing everytime for some milliseconds. Small bug but yea.",
+      "author_key": "Lilac Fox",
+      "posted_at": "2026-12-08T16:51:02.882Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "🎨 UI",
+        "📱 iOS",
+        "🐌 Performance"
+      ],
+      "status_tags": [
+        {
+          "tag": "💬 Waiting on user",
+          "applied_at": "2026-12-08T16:51:59.253Z"
+        }
+      ],
+      "reactors_unique": 1,
+      "score": 0.9986905463147429,
+      "reactions": [
+        {
+          "emoji": "💜",
+          "count": 1
+        }
+      ],
+      "comments_count": 0,
+      "activity_7d": 1,
+      "comments": [],
+      "images": []
+    },
+    {
+      "id": "1579892564528726108",
+      "title": "Goal Crusher badge not working",
+      "body": "I reached the goal on 08/11, but I still haven't got the badge. Other people seem to be getting it, because it was 2.5% that day, and now it's 2.7% of members who have it.\n\n[name removed]\nandroid 15 moto g54\nRefract v1.7.774-01a25109 | native 1.7.1 (86) | runtime 1.7.1 | state ota-applied",
+      "author_key": "Ochre Badger",
+      "posted_at": "2026-12-08T16:09:00.368Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "⏳ Waiting on us",
+        "👤 Profile"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 1,
+      "comments": [
+        {
+          "text": "achieved the goal.",
+          "date": "2026-12-08T16:16:43.805Z",
+          "is_team": false,
+          "author_key": "Ochre Badger",
+          "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1579892564528726108/1579892564717477939.webp"
+        }
+      ]
+    },
+    {
+      "id": "1579892312413048832",
+      "title": "Caught Up Badge issue",
+      "body": "As described here, the badge doesn’t appear to be counting valid watches. \n\nhttps://discord.com/channels/1490347491151970366/1491221394644668469/1579866318356873279\n\n@[name removed]\niPhone 16 Pro \niOS 27.2.1 (24B156)\nRefract v1.7.774-01a25114 | native 1.7.1 (35) | runtime 1.7.1 | state ota-applied",
+      "author_key": "Lilac Finch",
+      "posted_at": "2026-12-08T16:08:00.259Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "📱 iOS",
+        "📊 Stats"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 2,
+      "comments": [
+        {
+          "text": "🥴 marking episodes and checking badge count",
+          "date": "2026-12-08T16:10:19.722Z",
+          "is_team": false,
+          "author_key": "Lilac Finch",
+          "reactions": []
+        }
+      ],
+      "images": []
+    },
     {
       "id": "1579868856858579124",
       "title": "Tapping episode activity in the feed doesn't open the respective episode",
@@ -228,41 +325,6 @@
       "images": []
     },
     {
-      "id": "1579616819726127205",
-      "title": "Selected posters are not applied to all activity in the feed",
-      "body": "I've noticed that the title poster I select doesn't always appear reflected throughout my feed.\n\nThe poster I selected appears to be only applied to my own activity, but for my friend's activity it seems to be using the default poster.\n\nI'd expect, that by selecting a poster it gets applied everywhere, since that is the poster that I can easily identify the title with.\n\nThe attached image shows 1 example of this, but it happens far too often. It's also happening with the title Signal for example.\n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 3.0.341.0\nApp Version: v1.7.773-01a237ee",
-      "author_key": "Azure Seal",
-      "posted_at": "2026-12-07T21:53:17.684Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "🎨 UI",
-        "⏳ Waiting on us",
-        "🤖 Android"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 1,
-      "activity_7d": 1,
-      "comments": [
-        {
-          "text": "I was able to get two screenshots of Signal. It's not exclusive to these titles, but it's two examples.",
-          "date": "2026-12-08T01:29:37.439Z",
-          "is_team": false,
-          "author_key": "Azure Seal",
-          "reactions": []
-        }
-      ],
-      "images": [
-        {
-          "url": "./assets/bugs/1579616819726127205/1579616820011470981.webp"
-        }
-      ]
-    },
-    {
       "id": "1579109369679978496",
       "title": "Streak count changes unexpectedly when traveling across time zones",
       "body": "User traveled to Europe and their streak count jumped from 60-something to 90-something due to time zone difference. They report that items watched should retain the time zone in which they were originally watched rather than updating based on current location.\n\n📱 via app · iPhone 15 · iOS 18.6.2 · v1.7.773-01a237f5\n[identity removed]",
@@ -326,10 +388,14 @@
       "resolved_at": null,
       "terminal_attribution": null,
       "tags": [
-        "⏳ Waiting on us",
         "📊 Stats"
       ],
-      "status_tags": [],
+      "status_tags": [
+        {
+          "tag": "💬 Waiting on user",
+          "applied_at": "2026-12-08T17:06:35.443Z"
+        }
+      ],
       "reactors_unique": 0,
       "score": 0,
       "reactions": [],
@@ -360,6 +426,42 @@
       ]
     },
     {
+      "id": "1579616819726127205",
+      "title": "Selected posters are not applied to all activity in the feed",
+      "body": "I've noticed that the title poster I select doesn't always appear reflected throughout my feed.\n\nThe poster I selected appears to be only applied to my own activity, but for my friend's activity it seems to be using the default poster.\n\nI'd expect, that by selecting a poster it gets applied everywhere, since that is the poster that I can easily identify the title with.\n\nThe attached image shows 1 example of this, but it happens far too often. It's also happening with the title Signal for example.\n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 3.0.341.0\nApp Version: v1.7.773-01a237ee",
+      "author_key": "Azure Seal",
+      "posted_at": "2026-12-07T21:53:17.684Z",
+      "status": "off_topic",
+      "resolved_at": "2026-12-08T17:06:26.313Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-08T17:06:26.313Z"
+      },
+      "tags": [
+        "🎨 UI",
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 1,
+      "comments": [
+        {
+          "text": "I was able to get two screenshots of Signal. It's not exclusive to these titles, but it's two examples.",
+          "date": "2026-12-08T01:29:37.439Z",
+          "is_team": false,
+          "author_key": "Azure Seal",
+          "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1579616819726127205/1579616820011470981.webp"
+        }
+      ]
+    },
+    {
       "id": "1578485040697057322",
       "title": "Text box/area doesn't show in Deep",
       "body": "Ey, so in Deep tab, when I want to write, the text box/area doesn't show while I type so I cannot know what I am typing, even trying to scroll down.\n\nI add video here.",
@@ -377,7 +479,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.6816770584312022,
+      "score": 0.6779374872628653,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -951,7 +1053,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 1.5338224942674812,
+      "score": 1.5254081897137828,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1007,7 +1109,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.6929511904006128,
+      "score": 0.6891497711499041,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1452,7 +1554,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.6523026761072466,
+      "score": 0.6487242480958749,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1480,7 +1582,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 5.418735342458485,
+      "score": 5.389009028209124,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -2046,7 +2148,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.4689431435537738,
+      "score": 0.4663705965719834,
       "reactions": [
         {
           "emoji": {
@@ -2081,7 +2183,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.25045042891511465,
+      "score": 0.24907649797305828,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -2180,7 +2282,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.8999426881617668,
+      "score": 0.8950057467051329,
       "reactions": [],
       "comments_count": 5,
       "activity_7d": 0,
@@ -2807,7 +2909,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.9015375446000071,
+      "score": 0.8965918540163778,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -3001,7 +3103,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.4954073254148042,
+      "score": 0.49268960016970403,
       "reactions": [
         {
           "emoji": "💜",
@@ -3069,7 +3171,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.48360163372266285,
+      "score": 0.48094867261144125,
       "reactions": [
         {
           "emoji": "💜",
@@ -3162,7 +3264,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 1.97205076420988,
+      "score": 1.961232409551872,
       "reactions": [
         {
           "emoji": {
@@ -3305,7 +3407,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.0783752978422288,
+      "score": 0.0779453435104883,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -3397,7 +3499,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.4689198571860233,
+      "score": 0.46634743794951683,
       "reactions": [
         {
           "emoji": "👍",
@@ -3433,7 +3535,7 @@
         }
       ],
       "reactors_unique": 1,
-      "score": 1.659375318792787,
+      "score": 1.6502722515516968,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3761,7 +3863,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.3131270365853958,
+      "score": 0.31140927181165334,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -3866,7 +3968,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.07467852230201004,
+      "score": 0.07426884788882487,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -3905,7 +4007,7 @@
         }
       ],
       "reactors_unique": 6,
-      "score": 1.0720569529663955,
+      "score": 1.0661758202180605,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4008,7 +4110,7 @@
         }
       ],
       "reactors_unique": 1,
-      "score": 5.055550268503531,
+      "score": 5.0278163294038585,
       "reactions": [
         {
           "emoji": "🛠️",
