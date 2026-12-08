@@ -1,7 +1,141 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-08T12:20:06.008Z",
+  "generated_at": "2026-12-08T15:50:06.381Z",
   "bugs": [
+    {
+      "id": "1579868856858579124",
+      "title": "Tapping episode activity in the feed doesn't open the respective episode",
+      "body": "When someone watches, rates or comments on an episode, the feed displays an entry showing the exact episode and type of activity. However, tapping that activity only redirects me to the series overview if it's an unwatched series or to the seasons page if I've already started watching it.\n\nI understand redirecting to the overview page to avoid spoilers, although a warning could be displayed instead, allowing users to decide whether they want to open the episode anyway or not. But, for those episodes I've already watched, tapping the activity should take me directly to its page instead of making me remember which episode it was in order to look for it manually.\n\nWhat you did right before it happened: Nothing, this happens all the time.\n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 3.0.341.0\nApp Version: v1.7.773-01a237ee",
+      "author_key": "Amber Fox",
+      "posted_at": "2026-12-08T14:34:48.019Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "🎨 UI",
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 3,
+      "activity_7d": 3,
+      "comments": [
+        {
+          "text": "Octo, this is one bug. I'm simply describing the current behavior to the best of my abilities. 💜",
+          "date": "2026-12-08T14:37:49.956Z",
+          "is_team": false,
+          "author_key": "Amber Fox",
+          "reactions": []
+        },
+        {
+          "text": "it's not a bug. there's a suggestion to improve the behaviour though\nhttps://discord.com/channels/1490347491151970366/1530755515561414696",
+          "date": "2026-12-08T14:39:42.135Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Ochre Lynx",
+          "team_name": "Eli",
+          "reactions": []
+        },
+        {
+          "text": "I'll move it. But wasn't this logical suggestion from 6 months ago taken into consideration in the latest huge revamp? If I'm tapping an episode activity, I should be opening that respective activity, not the series page.",
+          "date": "2026-12-08T14:53:28.502Z",
+          "is_team": false,
+          "author_key": "Amber Fox",
+          "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1579868856858579124/1579868857332539392.webp"
+        }
+      ]
+    },
+    {
+      "id": "1579860368841515141",
+      "title": "'Big Screen' badge miscounted (and some data is missing on the backup?)",
+      "body": "1. Not sure if this is a bug, because when I undo it, it immediately go down and redo it goes back up, it looks normal, so I have been redoing it for 4 times making sure it is registered Watched On 'Cinema' but it always missing 20 out of 100. It's really bothering me since it's not easy to have watched a 100 film *(maybe even more if rewatch also counted)* in the Cinema🥹\n\nIt means a lot if you guys can fix it😫🤞\nI'm assuming it might has something with early Refract, I remember doing it for some title before there was a badge for it. Maybe some data are stuck in there?\n\n2. So I thought I can check which one are not being registered from my data, but only to found ONE that are being collected under *'watched_context Cinema'*\nWhich explains why when I restored my data *(after I reimport letterboxd data that was only messing up my profile)* I noticed some films Ratings, Reviews & Context are gone **(most of them are First Watch & Rewatch/Revisiting data)** it only restored the latest Ratings, Reviews & Context of a title\n\n[identity removed]\nDevice: Xiaomi\nOS: Android 16\nVersion: Refract v1.7.774-01a25109 | native 1.7.1 (86) | runtime 1.7.1 | state ota-applied",
+      "author_key": "Lilac Otter",
+      "posted_at": "2026-12-08T14:01:04.318Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "⏳ Waiting on us",
+        "📊 Stats",
+        "👤 Profile"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": [
+        {
+          "url": "./assets/bugs/1579860368841515141/1579860369185185873.webp"
+        }
+      ]
+    },
+    {
+      "id": "1579859896629858334",
+      "title": "Feed comments with \"See more\" can't be opened to view full content",
+      "body": "In the feed, shorter comments can be tapped to open and view their full content. However, when a longer comment displays the \"See more\" option, tapping it only expands the text instead of opening the comment to view its full content.\n\nWhat you did right before it happened: Nothing, this happens all the time.\n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 3.0.341.0\nApp Version: v1.7.773-01a237ee",
+      "author_key": "Misty Heron",
+      "posted_at": "2026-12-08T13:59:11.734Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "🎨 UI",
+        "⏳ Waiting on us",
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": []
+    },
+    {
+      "id": "1579848762069745716",
+      "title": "Progress bar for games not showing up on Continue tab",
+      "body": "No written description was provided.",
+      "author_key": "Silver Lynx",
+      "posted_at": "2026-12-08T13:14:57.048Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "🎨 UI",
+        "⏳ Waiting on us"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 1,
+      "comments": [
+        {
+          "text": "[name removed]\nandroid 15 moto g54\nRefract v1.7.774-01a25109 | native 1.7.1 (86) | runtime 1.7.1 | state ota-applied",
+          "date": "2026-12-08T13:23:59.280Z",
+          "is_team": false,
+          "author_key": "Silver Lynx",
+          "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1579848762069745716/1579848762447364166.webp"
+        }
+      ]
+    },
     {
       "id": "1579810476773351494",
       "title": "Widget not responding",
@@ -129,61 +263,6 @@
       ]
     },
     {
-      "id": "1579234319870984322",
-      "title": "Rewatch issue",
-      "body": "Thanks for pointing out my first issue which wasn't an issue.\n\nI have a new one.\nIve imported 3 or four times from fresh from trakt. Import directly and from a download.\n\nThe rewatch is counting but the date never comes through. Any ideas. On trakt the dates exist\n\nName [mention removed] \n\nAndroid",
-      "author_key": "Sage Wren",
-      "posted_at": "2026-12-06T20:33:22.612Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "🔗 Import",
-        "⏳ Waiting on us"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 1,
-      "activity_7d": 1,
-      "comments": [
-        {
-          "text": "Refract v1.7.773-01a237ee\nAndroid v17\n\nSo I had a look and one of the trakt files is called watched movies JSON this doesn't include rewatch stamps. Where's the files called history movies JSON does. . . So does refract use those history files when it uploads the zip ?",
-          "date": "2026-12-07T09:14:35.713Z",
-          "is_team": false,
-          "author_key": "Sage Wren",
-          "reactions": []
-        }
-      ],
-      "images": [
-        {
-          "url": "./assets/bugs/1579234319870984322/1579234320147550259.webp"
-        }
-      ]
-    },
-    {
-      "id": "1579230164309516460",
-      "title": "Adding 'played with' incorrectly marks game as played and prevents session creation",
-      "body": "When adding someone as 'played with' on a game, the system marks the game as 'played' for that person without creating a session or allowing them to set session time. Additionally, if they have an overlapping session, the person who tagged them is not added to that session.\n\n📱 via app · SM-S918B · Android 17 · v1.7.773-01a237ee\n[identity removed]",
-      "author_key": "Ochre Heron",
-      "posted_at": "2026-12-06T20:16:51.849Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "⏳ Waiting on us"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": []
-    },
-    {
       "id": "1579109369679978496",
       "title": "Streak count changes unexpectedly when traveling across time zones",
       "body": "User traveled to Europe and their streak count jumped from 60-something to 90-something due to time zone difference. They report that items watched should retain the time zone in which they were originally watched rather than updating based on current location.\n\n📱 via app · iPhone 15 · iOS 18.6.2 · v1.7.773-01a237f5\n[identity removed]",
@@ -238,64 +317,6 @@
       "images": []
     },
     {
-      "id": "1578565651595796513",
-      "title": "Pro supporters still receiving full-page support ads",
-      "body": "User reports receiving full-page ads requesting support despite already being a pro supporter. This creates a negative experience for paying users.\n\n📱 via app · Pixel 9 Pro · Android 17 · v1.7.773-01a237ee\n[identity removed]",
-      "author_key": "Velvet Sparrow",
-      "posted_at": "2026-12-05T00:16:19.672Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "⏳ Waiting on us"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": []
-    },
-    {
-      "id": "1578485040697057322",
-      "title": "Text box/area doesn't show in Deep",
-      "body": "Ey, so in Deep tab, when I want to write, the text box/area doesn't show while I type so I cannot know what I am typing, even trying to scroll down.\n\nI add video here.",
-      "author_key": "Ochre Tern",
-      "posted_at": "2026-12-04T18:56:00.536Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "🎨 UI",
-        "⏳ Waiting on us",
-        "🔍 Search",
-        "🤖 Android"
-      ],
-      "status_tags": [],
-      "reactors_unique": 1,
-      "score": 0.6915925752118083,
-      "reactions": [
-        {
-          "emoji": "🛠️",
-          "count": 1
-        }
-      ],
-      "comments_count": 1,
-      "activity_7d": 2,
-      "comments": [
-        {
-          "text": "[identity removed]\nDevice: Google Pixel 9A, Android 17\nVersion: Refract v1.7.773-01a237ee | native 1.7.0 (84) | runtime 1.7.0 | state ota-applied",
-          "date": "2026-12-04T18:57:28.952Z",
-          "is_team": false,
-          "author_key": "Ochre Tern",
-          "reactions": []
-        }
-      ],
-      "images": []
-    },
-    {
       "id": "1578119962705268776",
       "title": "Good Company Challenge Buck",
       "body": "The Challenge good Company doesnt Count the real number of movies or Shows watched with other people.",
@@ -337,6 +358,125 @@
           "url": "./assets/bugs/1578119962705268776/1578119963145928714.webp"
         }
       ]
+    },
+    {
+      "id": "1578485040697057322",
+      "title": "Text box/area doesn't show in Deep",
+      "body": "Ey, so in Deep tab, when I want to write, the text box/area doesn't show while I type so I cannot know what I am typing, even trying to scroll down.\n\nI add video here.",
+      "author_key": "Ochre Tern",
+      "posted_at": "2026-12-04T18:56:00.536Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-08T15:41:01.985Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-08T15:41:01.985Z"
+      },
+      "tags": [
+        "🎨 UI",
+        "🔍 Search",
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 1,
+      "score": 0.6816770584312022,
+      "reactions": [
+        {
+          "emoji": "🛠️",
+          "count": 1
+        }
+      ],
+      "comments_count": 1,
+      "activity_7d": 2,
+      "comments": [
+        {
+          "text": "[identity removed]\nDevice: Google Pixel 9A, Android 17\nVersion: Refract v1.7.773-01a237ee | native 1.7.0 (84) | runtime 1.7.0 | state ota-applied",
+          "date": "2026-12-04T18:57:28.952Z",
+          "is_team": false,
+          "author_key": "Ochre Tern",
+          "reactions": []
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "1579234319870984322",
+      "title": "Rewatch issue",
+      "body": "Thanks for pointing out my first issue which wasn't an issue.\n\nI have a new one.\nIve imported 3 or four times from fresh from trakt. Import directly and from a download.\n\nThe rewatch is counting but the date never comes through. Any ideas. On trakt the dates exist\n\nName [mention removed] \n\nAndroid",
+      "author_key": "Sage Wren",
+      "posted_at": "2026-12-06T20:33:22.612Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-08T15:41:00.479Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-08T15:41:00.479Z"
+      },
+      "tags": [
+        "🔗 Import"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 1,
+      "comments": [
+        {
+          "text": "Refract v1.7.773-01a237ee\nAndroid v17\n\nSo I had a look and one of the trakt files is called watched movies JSON this doesn't include rewatch stamps. Where's the files called history movies JSON does. . . So does refract use those history files when it uploads the zip ?",
+          "date": "2026-12-07T09:14:35.713Z",
+          "is_team": false,
+          "author_key": "Sage Wren",
+          "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1579234319870984322/1579234320147550259.webp"
+        }
+      ]
+    },
+    {
+      "id": "1579230164309516460",
+      "title": "Adding 'played with' incorrectly marks game as played and prevents session creation",
+      "body": "When adding someone as 'played with' on a game, the system marks the game as 'played' for that person without creating a session or allowing them to set session time. Additionally, if they have an overlapping session, the person who tagged them is not added to that session.\n\n📱 via app · SM-S918B · Android 17 · v1.7.773-01a237ee\n[identity removed]",
+      "author_key": "Ochre Heron",
+      "posted_at": "2026-12-06T20:16:51.849Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-08T15:40:58.947Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-08T15:40:58.947Z"
+      },
+      "tags": [
+        "General"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": []
+    },
+    {
+      "id": "1578565651595796513",
+      "title": "Pro supporters still receiving full-page support ads",
+      "body": "User reports receiving full-page ads requesting support despite already being a pro supporter. This creates a negative experience for paying users.\n\n📱 via app · Pixel 9 Pro · Android 17 · v1.7.773-01a237ee\n[identity removed]",
+      "author_key": "Velvet Sparrow",
+      "posted_at": "2026-12-05T00:16:19.672Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-08T15:40:57.475Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-08T15:40:57.475Z"
+      },
+      "tags": [
+        "General"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": []
     },
     {
       "id": "1579773772183900170",
@@ -811,7 +951,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 1.5561331214072316,
+      "score": 1.5338224942674812,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -867,7 +1007,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.7030306980964871,
+      "score": 0.6929511904006128,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1312,7 +1452,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.6617909199185621,
+      "score": 0.6523026761072466,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1340,7 +1480,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 5.497555013082964,
+      "score": 5.418735342458485,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1906,7 +2046,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.4757642820262326,
+      "score": 0.4689431435537738,
       "reactions": [
         {
           "emoji": {
@@ -1941,7 +2081,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.2540934229104428,
+      "score": 0.25045042891511465,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -2040,7 +2180,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.9130330462949684,
+      "score": 0.8999426881617668,
       "reactions": [],
       "comments_count": 5,
       "activity_7d": 0,
@@ -2667,7 +2807,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.9146511011459768,
+      "score": 0.9015375446000071,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -2861,7 +3001,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.5026134057539176,
+      "score": 0.4954073254148042,
       "reactions": [
         {
           "emoji": "💜",
@@ -2869,7 +3009,7 @@
         }
       ],
       "comments_count": 1,
-      "activity_7d": 1,
+      "activity_7d": 0,
       "comments": [
         {
           "text": "@[name removed]\nbrowsing the app 😄",
@@ -2929,7 +3069,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.4906359912017616,
+      "score": 0.48360163372266285,
       "reactions": [
         {
           "emoji": "💜",
@@ -3022,7 +3162,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 2.0007357583766647,
+      "score": 1.97205076420988,
       "reactions": [
         {
           "emoji": {
@@ -3033,7 +3173,7 @@
         }
       ],
       "comments_count": 2,
-      "activity_7d": 2,
+      "activity_7d": 0,
       "comments": [
         {
           "text": "Please fix this",
@@ -3165,7 +3305,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.07951532679190201,
+      "score": 0.0783752978422288,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -3257,7 +3397,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.47574065694036427,
+      "score": 0.4689198571860233,
       "reactions": [
         {
           "emoji": "👍",
@@ -3293,7 +3433,7 @@
         }
       ],
       "reactors_unique": 1,
-      "score": 1.6835122082704517,
+      "score": 1.659375318792787,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3621,7 +3761,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.31768171001517104,
+      "score": 0.3131270365853958,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -3726,7 +3866,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.07576477880995325,
+      "score": 0.07467852230201004,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -3765,7 +3905,7 @@
         }
       ],
       "reactors_unique": 6,
-      "score": 1.0876508453754599,
+      "score": 1.0720569529663955,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3868,7 +4008,7 @@
         }
       ],
       "reactors_unique": 1,
-      "score": 5.1290871330679755,
+      "score": 5.055550268503531,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4124,10 +4264,10 @@
           "text": "Adding a case here:\n[identity removed]\nDevice: Moto g84\nandroid: 15\nRefract v1.6.741-01a11748 | native 1.6.5 (74) | runtime 1.6.5 | state ota-applied",
           "date": "2026-10-07T21:07:53.043Z",
           "is_team": true,
-          "team_role": "mod",
           "author_key": "Azure Panda",
-          "team_name": "Ago",
-          "reactions": []
+          "reactions": [],
+          "team_role": "mod",
+          "team_name": "Ago"
         },
         {
           "text": "same here\n\n[identity removed]\ndevice: Poco X5 \nandroid version: 15\napp version: Refract v1.6.741-01a11748 | native 1.6.5 (74) | runtime 1.6.5 | state ota-applied",
@@ -4151,11 +4291,7 @@
           "reactions": []
         }
       ],
-      "images": [
-        {
-          "url": "./assets/bugs/1557455379045285962/1557455379582025798.webp"
-        }
-      ]
+      "images": []
     },
     {
       "id": "1557438639187828757",
@@ -4289,17 +4425,13 @@
           "text": "https://discord.com/channels/1490347491151970366/1574044425276100610",
           "date": "2026-11-23T05:48:56.720Z",
           "is_team": true,
-          "team_role": "mod",
           "author_key": "Velvet Seal",
-          "team_name": "Eli",
-          "reactions": []
+          "reactions": [],
+          "team_role": "mod",
+          "team_name": "Eli"
         }
       ],
-      "images": [
-        {
-          "url": "./assets/bugs/1574221409805410325/1574221410149212272.webp"
-        }
-      ]
+      "images": []
     },
     {
       "id": "1574029442924281876",
@@ -4332,11 +4464,7 @@
           "reactions": []
         }
       ],
-      "images": [
-        {
-          "url": "./assets/bugs/1574029442924281876/1574029443553558528.webp"
-        }
-      ]
+      "images": []
     },
     {
       "id": "1573721353276760104",
