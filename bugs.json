@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-08T18:20:04.907Z",
+  "generated_at": "2026-12-08T18:30:06.798Z",
   "bugs": [
     {
       "id": "1579903144719028425",
@@ -19,7 +19,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.995338601411409,
+      "score": 0.9946522404200797,
       "reactions": [
         {
           "emoji": "💜",
@@ -96,56 +96,6 @@
       "images": []
     },
     {
-      "id": "1579868856858579124",
-      "title": "Tapping episode activity in the feed doesn't open the respective episode",
-      "body": "When someone watches, rates or comments on an episode, the feed displays an entry showing the exact episode and type of activity. However, tapping that activity only redirects me to the series overview if it's an unwatched series or to the seasons page if I've already started watching it.\n\nI understand redirecting to the overview page to avoid spoilers, although a warning could be displayed instead, allowing users to decide whether they want to open the episode anyway or not. But, for those episodes I've already watched, tapping the activity should take me directly to its page instead of making me remember which episode it was in order to look for it manually.\n\nWhat you did right before it happened: Nothing, this happens all the time.\n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 3.0.341.0\nApp Version: v1.7.773-01a237ee",
-      "author_key": "Amber Fox",
-      "posted_at": "2026-12-08T14:34:48.019Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "🎨 UI",
-        "🤖 Android"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 3,
-      "activity_7d": 3,
-      "comments": [
-        {
-          "text": "Octo, this is one bug. I'm simply describing the current behavior to the best of my abilities. 💜",
-          "date": "2026-12-08T14:37:49.956Z",
-          "is_team": false,
-          "author_key": "Amber Fox",
-          "reactions": []
-        },
-        {
-          "text": "it's not a bug. there's a suggestion to improve the behaviour though\nhttps://discord.com/channels/1490347491151970366/1530755515561414696",
-          "date": "2026-12-08T14:39:42.135Z",
-          "is_team": true,
-          "team_role": "mod",
-          "author_key": "Ochre Lynx",
-          "team_name": "Eli",
-          "reactions": []
-        },
-        {
-          "text": "I'll move it. But wasn't this logical suggestion from 6 months ago taken into consideration in the latest huge revamp? If I'm tapping an episode activity, I should be opening that respective activity, not the series page.",
-          "date": "2026-12-08T14:53:28.502Z",
-          "is_team": false,
-          "author_key": "Amber Fox",
-          "reactions": []
-        }
-      ],
-      "images": [
-        {
-          "url": "./assets/bugs/1579868856858579124/1579868857332539392.webp"
-        }
-      ]
-    },
-    {
       "id": "1579860368841515141",
       "title": "'Big Screen' badge miscounted (and some data is missing on the backup?)",
       "body": "1. Not sure if this is a bug, because when I undo it, it immediately go down and redo it goes back up, it looks normal, so I have been redoing it for 4 times making sure it is registered Watched On 'Cinema' but it always missing 20 out of 100. It's really bothering me since it's not easy to have watched a 100 film *(maybe even more if rewatch also counted)* in the Cinema🥹\n\nIt means a lot if you guys can fix it😫🤞\nI'm assuming it might has something with early Refract, I remember doing it for some title before there was a badge for it. Maybe some data are stuck in there?\n\n2. So I thought I can check which one are not being registered from my data, but only to found ONE that are being collected under *'watched_context Cinema'*\nWhich explains why when I restored my data *(after I reimport letterboxd data that was only messing up my profile)* I noticed some films Ratings, Reviews & Context are gone **(most of them are First Watch & Rewatch/Revisiting data)** it only restored the latest Ratings, Reviews & Context of a title\n\n[identity removed]\nDevice: Xiaomi\nOS: Android 16\nVersion: Refract v1.7.774-01a25109 | native 1.7.1 (86) | runtime 1.7.1 | state ota-applied",
@@ -171,29 +121,6 @@
           "url": "./assets/bugs/1579860368841515141/1579860369185185873.webp"
         }
       ]
-    },
-    {
-      "id": "1579859896629858334",
-      "title": "Feed comments with \"See more\" can't be opened to view full content",
-      "body": "In the feed, shorter comments can be tapped to open and view their full content. However, when a longer comment displays the \"See more\" option, tapping it only expands the text instead of opening the comment to view its full content.\n\nWhat you did right before it happened: Nothing, this happens all the time.\n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 3.0.341.0\nApp Version: v1.7.773-01a237ee",
-      "author_key": "Misty Heron",
-      "posted_at": "2026-12-08T13:59:11.734Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "🎨 UI",
-        "⏳ Waiting on us",
-        "🤖 Android"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": []
     },
     {
       "id": "1579848762069745716",
@@ -382,6 +309,82 @@
       "images": []
     },
     {
+      "id": "1579868856858579124",
+      "title": "Tapping episode activity in the feed doesn't open the respective episode",
+      "body": "When someone watches, rates or comments on an episode, the feed displays an entry showing the exact episode and type of activity. However, tapping that activity only redirects me to the series overview if it's an unwatched series or to the seasons page if I've already started watching it.\n\nI understand redirecting to the overview page to avoid spoilers, although a warning could be displayed instead, allowing users to decide whether they want to open the episode anyway or not. But, for those episodes I've already watched, tapping the activity should take me directly to its page instead of making me remember which episode it was in order to look for it manually.\n\nWhat you did right before it happened: Nothing, this happens all the time.\n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 3.0.341.0\nApp Version: v1.7.773-01a237ee",
+      "author_key": "Amber Fox",
+      "posted_at": "2026-12-08T14:34:48.019Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-08T18:27:27.096Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-08T18:27:27.096Z"
+      },
+      "tags": [
+        "🎨 UI",
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 3,
+      "activity_7d": 3,
+      "comments": [
+        {
+          "text": "Octo, this is one bug. I'm simply describing the current behavior to the best of my abilities. 💜",
+          "date": "2026-12-08T14:37:49.956Z",
+          "is_team": false,
+          "author_key": "Amber Fox",
+          "reactions": []
+        },
+        {
+          "text": "it's not a bug. there's a suggestion to improve the behaviour though\nhttps://discord.com/channels/1490347491151970366/1530755515561414696",
+          "date": "2026-12-08T14:39:42.135Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Ochre Lynx",
+          "team_name": "Eli",
+          "reactions": []
+        },
+        {
+          "text": "I'll move it. But wasn't this logical suggestion from 6 months ago taken into consideration in the latest huge revamp? If I'm tapping an episode activity, I should be opening that respective activity, not the series page.",
+          "date": "2026-12-08T14:53:28.502Z",
+          "is_team": false,
+          "author_key": "Amber Fox",
+          "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1579868856858579124/1579868857332539392.webp"
+        }
+      ]
+    },
+    {
+      "id": "1579859896629858334",
+      "title": "Feed comments with \"See more\" can't be opened to view full content",
+      "body": "In the feed, shorter comments can be tapped to open and view their full content. However, when a longer comment displays the \"See more\" option, tapping it only expands the text instead of opening the comment to view its full content.\n\nWhat you did right before it happened: Nothing, this happens all the time.\n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 3.0.341.0\nApp Version: v1.7.773-01a237ee",
+      "author_key": "Misty Heron",
+      "posted_at": "2026-12-08T13:59:11.734Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-08T18:27:25.571Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-08T18:27:25.571Z"
+      },
+      "tags": [
+        "🎨 UI",
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": []
+    },
+    {
       "id": "1578119962705268776",
       "title": "Good Company Challenge Buck",
       "body": "The Challenge good Company doesnt Count the real number of movies or Shows watched with other people.",
@@ -526,7 +529,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.6746830489365883,
+      "score": 0.6742178041187499,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1100,7 +1103,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 1.5180854690070926,
+      "score": 1.517038634647456,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1156,7 +1159,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.6858415082644419,
+      "score": 0.6853685688478055,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1601,7 +1604,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.6456100478991689,
+      "score": 0.6451648511069819,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1629,7 +1632,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 5.363139094990257,
+      "score": 5.359440806326827,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -2195,7 +2198,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.46413178492305024,
+      "score": 0.46381173107247575,
       "reactions": [
         {
           "emoji": {
@@ -2230,7 +2233,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.24788080645812063,
+      "score": 0.24770987395755167,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -2329,7 +2332,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.8907092723855382,
+      "score": 0.8900950612032192,
       "reactions": [],
       "comments_count": 5,
       "activity_7d": 0,
@@ -2956,7 +2959,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.8922877655899956,
+      "score": 0.8916724659176298,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -3150,7 +3153,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.4903244441665685,
+      "score": 0.48998632850312096,
       "reactions": [
         {
           "emoji": "💜",
@@ -3218,7 +3221,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.4786398789209814,
+      "score": 0.4783098206460184,
       "reactions": [
         {
           "emoji": "💜",
@@ -3311,7 +3314,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 1.9518175150515664,
+      "score": 1.9504715897527538,
       "reactions": [
         {
           "emoji": {
@@ -3454,7 +3457,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.07757116695580399,
+      "score": 0.07751767578910469,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -3546,7 +3549,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.46410873747353104,
+      "score": 0.46378869951591023,
       "reactions": [
         {
           "emoji": "👍",
@@ -3582,7 +3585,7 @@
         }
       ],
       "reactors_unique": 1,
-      "score": 1.642350121023224,
+      "score": 1.6412175968193234,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3910,7 +3913,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.3099143518693536,
+      "score": 0.3097006425633199,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -4028,11 +4031,7 @@
           "reactions": []
         }
       ],
-      "images": [
-        {
-          "url": "./assets/bugs/1565036432253263914/1565036433671065692.webp"
-        }
-      ]
+      "images": []
     },
     {
       "id": "1509862504048885851",
