@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-09T12:20:06.106Z",
+  "generated_at": "2026-12-09T13:50:06.115Z",
   "bugs": [
     {
       "id": "1580166221091967016",
@@ -53,7 +53,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.924095885739523,
+      "score": 0.9183944792487143,
       "reactions": [
         {
           "emoji": "💜",
@@ -147,6 +147,84 @@
         }
       ],
       "images": []
+    },
+    {
+      "id": "1580203106157990019",
+      "title": "Healing Data provides insufficient information to identify what needs fixing",
+      "body": "I'm not entirely sure if this is a bug, but I've never been able to confidently use the Healing Data feature because there isn't enough context to understand what needs fixing.\n\nFor example, in my first attached image you can see an entry for **Never Twice**, labelled \"Marked in app\" and showing 6 episodes. But which episodes? If they were already marked in the app, what needs fixing?\n\nAnother example in my second attached image is **Man vs Bee**, labelled as an \"Imported\" with 6 episodes needing attention. If they were imported, what exactly is wrong with these records?\n\nFinally, I also have a list of imported series (third attached image) dated December 16, 2018, containing a total of 459 episodes. What exactly needs fixing across all these records?\n\nOver the past few months, I've made Refract my \"home\" and spent quite some time cleaning up my data. This feature could be really helpful if it provided enough context, I'm not going to risk undoing hours of my own work when the feature barely explains what's wrong. I need more context and an option to decline the fix, if after reviewing it I find nothing wrong with the data. \n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 3.0.341.0\nApp Version: v1.7.773-01a237ee",
+      "author_key": "Lilac Sparrow",
+      "posted_at": "2026-12-09T12:42:59.262Z",
+      "status": "off_topic",
+      "resolved_at": "2026-12-09T13:47:58.614Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-09T13:47:58.614Z",
+        "applied_by": "Eli"
+      },
+      "tags": [
+        "🎨 UI",
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 1.9966197811325324,
+      "reactions": [],
+      "comments_count": 6,
+      "activity_7d": 6,
+      "comments": [
+        {
+          "text": "it identifies when you watched 5 or more episodes in a single day i believe. it was implemented to help with imports and people bulk marking without using the date unknown feature. so it's not a bug but a suggestion that you can add remarks to in https://discord.com/channels/1490347491151970366/1546166272104996914",
+          "date": "2026-12-09T12:47:50.192Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Velvet Seal",
+          "team_name": "Eli",
+          "reactions": []
+        },
+        {
+          "text": "What? 😵‍💫 If that's the case, it makes no sense. Just from the first screenshot, I can tell you that all of these series have episodes with less than 30 minutes, most around 15 to 10 minutes. Is it odd to watch 5 or more episodes of 15 minutes in a day? That is not something that requires my fixing, if that is the how things are the thing that needs fixing is this feature. Honestly, I can't tell what is going to be fixed, my watch habits? Yeaa they need some fixing... but still 🤣",
+          "date": "2026-12-09T12:55:33.236Z",
+          "is_team": false,
+          "author_key": "Lilac Sparrow",
+          "reactions": []
+        },
+        {
+          "text": "It helped a lot after importing. Yes there are cases that make sense to have watched several eps in one day. But some of them were just bulk marked back in tv time days so it’s worth looking at. In your screenshot May 26 could be wrong. But if the episodes are short, it may be okay. It’s different for every one. \nIt wouldn’t hurt if there was an Ignore option but this feature is typically a one time review/cleanup. once you’re done, you probably don’t need to come back unless you do more imports.",
+          "date": "2026-12-09T13:18:23.840Z",
+          "is_team": false,
+          "author_key": "Coral Finch",
+          "reactions": []
+        },
+        {
+          "text": "Yeaa, May 26 is correct... It's 31 episodes of 4 minutes, the full duration is 2h04. If the feature took into consideration the duration of each episode, this wouldn't need my attention. Still, regardless of the duration, I'm left with the question what is going to be fixed?",
+          "date": "2026-12-09T13:25:30.176Z",
+          "is_team": false,
+          "author_key": "Lilac Sparrow",
+          "reactions": []
+        },
+        {
+          "text": "it's simply there to set the watched date as unknown. i doubt you watched 127 episodes of doctor who on december 16th so if you wanted to clean that up, it would set the watched date to unknown instead. it helps to have cleaner stats too, it's really a one time thing like [name removed] said",
+          "date": "2026-12-09T13:46:23.310Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Velvet Seal",
+          "team_name": "Eli",
+          "reactions": []
+        },
+        {
+          "text": "anyway, i think it's explained well enough on the page before you even click on \"check my data\" and it's not a bug, so i'm closing this thread",
+          "date": "2026-12-09T13:47:53.581Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Velvet Seal",
+          "team_name": "Eli",
+          "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1580203106157990019/1580203106925416458.webp"
+        }
+      ]
     },
     {
       "id": "1579860368841515141",
@@ -587,7 +665,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.6263916910450409,
+      "score": 0.6225270340238112,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1161,7 +1239,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 1.4094264345029233,
+      "score": 1.4007306777681539,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1217,7 +1295,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.6367514684528893,
+      "score": 0.6328228945772856,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1493,7 +1571,7 @@
       "score": 0,
       "reactions": [],
       "comments_count": 8,
-      "activity_7d": 1,
+      "activity_7d": 0,
       "comments": [
         {
           "text": "[identity removed]",
@@ -1662,7 +1740,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.5993996296433396,
+      "score": 0.5957015058969041,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1690,7 +1768,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 4.979265111693152,
+      "score": 4.948544474511063,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -2256,7 +2334,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.43091092044470136,
+      "score": 0.42825232369441096,
       "reactions": [
         {
           "emoji": {
@@ -2291,7 +2369,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.23013840021569026,
+      "score": 0.22871851231333903,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -2390,7 +2468,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.8269555434043727,
+      "score": 0.8218534649560926,
       "reactions": [],
       "comments_count": 5,
       "activity_7d": 0,
@@ -3017,7 +3095,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.8284210538084084,
+      "score": 0.8233099335813922,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -3211,7 +3289,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.4552288044383392,
+      "score": 0.45242017332063794,
       "reactions": [
         {
           "emoji": "💜",
@@ -3279,7 +3357,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.444380577860177,
+      "score": 0.44163887718809386,
       "reactions": [
         {
           "emoji": "💜",
@@ -3372,7 +3450,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 1.8121135187722637,
+      "score": 1.8009332982589539,
       "reactions": [
         {
           "emoji": {
@@ -3535,11 +3613,7 @@
           "reactions": []
         }
       ],
-      "images": [
-        {
-          "url": "./assets/bugs/1565932660013015101/1565932660235178024.webp"
-        }
-      ]
+      "images": []
     },
     {
       "id": "1574810705419567195",
