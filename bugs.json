@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-15T05:00:06.845Z",
+  "generated_at": "2026-12-15T06:20:04.211Z",
   "bugs": [
     {
       "id": "1582256472610447380",
@@ -175,7 +175,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.777577662398386,
+      "score": 1.7678310935567156,
       "reactions": [],
       "comments_count": 6,
       "activity_7d": 6,
@@ -473,7 +473,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 7.521547938576814,
+      "score": 7.480306823586456,
       "reactions": [
         {
           "emoji": "☝️",
@@ -646,7 +646,7 @@
         }
       ],
       "reactors_unique": 1,
-      "score": 0.6285495929586109,
+      "score": 0.6251032164611086,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -801,7 +801,7 @@
         }
       ],
       "reactors_unique": 1,
-      "score": 0.595227205372176,
+      "score": 0.5919635375975891,
       "reactions": [
         {
           "emoji": "💜",
@@ -828,7 +828,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 13.48295009586122,
+      "score": 13.409022242199505,
       "reactions": [
         {
           "emoji": "👍🏽",
@@ -911,7 +911,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.5258128029858417,
+      "score": 0.5229297386952956,
       "reactions": [
         {
           "emoji": "💜",
@@ -1411,7 +1411,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.1431343146499475,
+      "score": 1.136866438129729,
       "reactions": [],
       "comments_count": 6,
       "activity_7d": 6,
@@ -1910,7 +1910,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.35641839328378216,
+      "score": 0.3544641290735248,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -2065,117 +2065,6 @@
       ]
     },
     {
-      "id": "1579470572398837770",
-      "title": "“Refract” Home title when the kids app icon is selected is slightly cut off at the end",
-      "body": "[identity removed]\nDevice: iPhone 17 iOS27.2.1\nRefract v1.7.773-01a237f5 | native 1.7.0 (33) | runtime 1.7.0 | state ota-applied",
-      "author_key": "Ochre Panda",
-      "posted_at": "2026-12-07T12:12:09.604Z",
-      "status": "fixed",
-      "resolved_at": "2026-12-07T20:34:54.331Z",
-      "terminal_attribution": {
-        "applied_at": "2026-12-07T20:34:54.331Z"
-      },
-      "tags": [
-        "🎨 UI"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": [
-        {
-          "url": "./assets/bugs/1579470572398837770/1579470572553900073.webp"
-        }
-      ]
-    },
-    {
-      "id": "1579580105867530280",
-      "title": "Time and rating alignment for rewatch titles doesn't align with watched titles",
-      "body": "It's a small detail, but the rating and time information for rewatched titles doesn't align with watched titles because a \"Rewatch\" label is added at the end of every line item.\n\nI understand this label helps distinguish rewatches from regular watches when both are grouped together. However, this group label only says \"Watched\" or \"Watched & Rated\", which doesn't accurately describe the contents and the easy group identification for rewatches is lost.\n\nI think there are two possible solutions to fix this problem:\n1. When grouping watches and rewatches keep them separate. This removes the need of a \"Rewatch\" label for every item.\n2. If grouping them together is what everyone prefers, add the \"Rewatch\" label before the rating and time information of each item, this way they are all beautifully aligned. Also, if this is the solution consider adding \"Rewatch\" to the group label alongside \"Watched\", it makes it easier to identify the content inside.\n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 3.0.336.0\nApp Version: v1.7.769-01a227df",
-      "author_key": "Velvet Seal",
-      "posted_at": "2026-12-07T19:27:24.418Z",
-      "status": "fixed",
-      "resolved_at": "2026-12-07T20:34:53.901Z",
-      "terminal_attribution": {
-        "applied_at": "2026-12-07T20:34:53.901Z"
-      },
-      "tags": [
-        "🎨 UI",
-        "🤖 Android"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": [
-        {
-          "url": "./assets/bugs/1579580105867530280/1579580106169389217.webp"
-        }
-      ]
-    },
-    {
-      "id": "1579568581308579850",
-      "title": "Variety show character votes display as \"Self\" in the feed",
-      "body": "When viewing character votes for variety shows in the feed, everyone is displayed as \"Self\" instead of their actual name. Without their names, it's hard to identify who others voted for.\n\nWhat you did right before it happened: Nothing special, I'm watching a variety show and after voting for my favorite cast member, I happen to notice how this was displayed in the feed.\n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 3.0.336.0\nApp Version: v1.7.769-01a227df",
-      "author_key": "Velvet Otter",
-      "posted_at": "2026-12-07T18:41:36.749Z",
-      "status": "fixed",
-      "resolved_at": "2026-12-07T20:34:53.192Z",
-      "terminal_attribution": {
-        "applied_at": "2026-12-07T20:34:53.192Z"
-      },
-      "tags": [
-        "🎨 UI",
-        "🤖 Android"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": [
-        {
-          "url": "./assets/bugs/1579568581308579850/1579568581522362448.webp"
-        }
-      ]
-    },
-    {
-      "id": "1579558982232711350",
-      "title": "Shows entry removed",
-      "body": "Can no longer track episodes due to show being removed from catalogue for these 2.",
-      "author_key": "Azure Sparrow",
-      "posted_at": "2026-12-07T18:03:28.151Z",
-      "status": "off_topic",
-      "resolved_at": "2026-12-07T18:37:19.690Z",
-      "terminal_attribution": {
-        "applied_at": "2026-12-07T18:37:19.690Z",
-        "applied_by": "Eli"
-      },
-      "tags": [
-        "📱 iOS"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": [
-        {
-          "url": "./assets/bugs/1579558982232711350/1579558982391955597.webp"
-        }
-      ]
-    },
-    {
       "id": "1579411390349840466",
       "title": "Checking off episode in 'Next' widget doesn't save progress or advance to next episode",
       "body": "Checking off an episode in the 'Next' widget does not work correctly. The progress is not saved and the app does not jump to the next episode.\n\n📱 via app · XQ-DE54 · Android 15 · v1.7.773-embedded\n[identity removed]",
@@ -2185,30 +2074,6 @@
       "resolved_at": "2026-12-07T08:26:28.469Z",
       "terminal_attribution": {
         "applied_at": "2026-12-07T08:26:28.469Z",
-        "applied_by": "Eli"
-      },
-      "tags": [
-        "General"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": []
-    },
-    {
-      "id": "1579290455361724477",
-      "title": "Episode page missing characters for voting",
-      "body": "When accessing an episode page, not all characters are available for voting. Many characters are missing from the voting interface, including main characters from shows.\n\n📱 via app · 23090RA98G · Android 16 · v1.7.773-01a237ee\n[identity removed]",
-      "author_key": "Amber Robin",
-      "posted_at": "2026-12-07T00:16:26.356Z",
-      "status": "off_topic",
-      "resolved_at": "2026-12-07T06:18:39.009Z",
-      "terminal_attribution": {
-        "applied_at": "2026-12-07T06:18:39.009Z",
         "applied_by": "Eli"
       },
       "tags": [
@@ -2241,7 +2106,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.36231313178569724,
+      "score": 0.36032654635773576,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -2273,7 +2138,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.13094930857229117,
+      "score": 0.13023130537177446,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -2334,7 +2199,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 1.031096992572,
+      "score": 1.02544342365452,
       "reactions": [
         {
           "emoji": {
@@ -2526,7 +2391,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.2451771847240046,
+      "score": 0.24383286297656817,
       "reactions": [
         {
           "emoji": "👍",
@@ -2562,7 +2427,7 @@
         }
       ],
       "reactors_unique": 1,
-      "score": 0.8676130106827977,
+      "score": 0.8628558346024351,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -2890,7 +2755,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.16372009867887088,
+      "score": 0.16282241119871563,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -2910,44 +2775,6 @@
       ]
     },
     {
-      "id": "1562812545025450035",
-      "title": "bug with watched episodes?",
-      "body": "Hi! I noticed some of my watched episodes from really old shows appear as not watched- marked them again but I wonder if it was just me?",
-      "author_key": "Amber Otter",
-      "posted_at": "2026-10-22T12:59:06.387Z",
-      "status": "off_topic",
-      "resolved_at": "2026-11-23T09:45:31.932Z",
-      "terminal_attribution": {
-        "applied_at": "2026-11-23T09:45:31.932Z"
-      },
-      "tags": [
-        "⚠ Critical"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 2,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "not the same no",
-          "date": "2026-10-22T13:12:50.980Z",
-          "is_team": false,
-          "author_key": "Amber Otter",
-          "reactions": []
-        },
-        {
-          "text": "cannot take a screenshot because I marked them as watched again, but it happened with 5 or 6 random shows.",
-          "date": "2026-10-22T13:14:41.983Z",
-          "is_team": false,
-          "author_key": "Amber Otter",
-          "reactions": []
-        }
-      ],
-      "images": []
-    },
-    {
       "id": "1565036432253263914",
       "title": "Rewatch and first watch categories appear reversed or incorrectly ordered",
       "body": "User reports that rewatch is now showing as old and first watch is showing as new. Additionally, the 2nd rewatch is being categorized as 1st rewatch. User suggests testing on a movie to reproduce the issue.\n\n📱 via app · TECNO CH6i · Android 13 · v1.6.751-01a179d2\n[identity removed]",
@@ -2963,7 +2790,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.039046053556422856,
+      "score": 0.03883196161713187,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -3002,7 +2829,7 @@
         }
       ],
       "reactors_unique": 6,
-      "score": 0.5605305502936375,
+      "score": 0.5574571264360688,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3105,7 +2932,7 @@
         }
       ],
       "reactors_unique": 1,
-      "score": 2.6433207360861726,
+      "score": 2.628827244144943,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3326,7 +3153,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.2732673943710117,
+      "score": 0.271769052257606,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3410,7 +3237,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.5812815888716298,
+      "score": 0.5780943857793673,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3501,68 +3328,6 @@
       "images": []
     },
     {
-      "id": "1574221409805410325",
-      "title": "Widget shows white",
-      "body": "My widget window is just a white screen. \n\niOS 27.2.1",
-      "author_key": "Ochre Sparrow",
-      "posted_at": "2026-11-23T00:33:51.717Z",
-      "status": "duplicate",
-      "resolved_at": "2026-11-23T05:49:05.858Z",
-      "terminal_attribution": {
-        "applied_at": "2026-11-23T05:49:05.858Z",
-        "applied_by": "Eli"
-      },
-      "tags": [
-        "📱 iOS"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 1,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "https://discord.com/channels/1490347491151970366/1574044425276100610",
-          "date": "2026-11-23T05:48:56.720Z",
-          "is_team": true,
-          "team_role": "mod",
-          "author_key": "Sage Sparrow",
-          "team_name": "Eli",
-          "reactions": []
-        }
-      ],
-      "images": [
-        {
-          "url": "./assets/bugs/1574221409805410325/1574221410149212272.webp"
-        }
-      ]
-    },
-    {
-      "id": "1573511659371110440",
-      "title": "The Circle",
-      "body": "Season 8 disappeared from the app even though I did track the first 2 episodes of it and now it says that the show was cancelled ? But the first 3 episodes have already aired this week? 🤔 https://klipy.com/gifs/the-circle-netflix-1\n[identity removed]\nApp version: Refract v1.6.763\nDevice: Honor, android version 16",
-      "author_key": "Misty Robin",
-      "posted_at": "2026-11-21T01:33:34.027Z",
-      "status": "off_topic",
-      "resolved_at": "2026-11-21T07:24:51.022Z",
-      "terminal_attribution": {
-        "applied_at": "2026-11-21T07:24:51.022Z",
-        "applied_by": "Eli"
-      },
-      "tags": [
-        "⚠ Critical"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": []
-    },
-    {
       "id": "1573101027790422066",
       "title": "Date swaps for rewatch and first watch",
       "body": "I marked the movie as a rewatch with unknown dates, yet it’s still showing this. I’ve tried changing the first watch date multiple times, but it won’t update.\n\nAnd after that I did a little more digging and I checked the old data and after checking old data, I can see the same problem with all the rewatched movies I registered. It takes the first watch data and applies it to the latest rewatch, while everything else becomes unknown.\n\nSo if I have watched one movie more than 10 times, then the first watch date has been applied to the 10th watch and everything else is unknown.",
@@ -3630,7 +3395,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.25249311079094133,
+      "score": 0.251108675366021,
       "reactions": [
         {
           "emoji": "👍",
@@ -4502,7 +4267,7 @@
         }
       ],
       "reactors_unique": 4,
-      "score": 0.11272913081284691,
+      "score": 0.11211102997980281,
       "reactions": [
         {
           "emoji": "😂",
@@ -4658,7 +4423,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00828618051161414,
+      "score": 0.008240746868685712,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -4691,7 +4456,7 @@
         }
       ],
       "reactors_unique": 0,
-      "score": 0.07328585188174974,
+      "score": 0.07288402099942301,
       "reactions": [],
       "comments_count": 19,
       "activity_7d": 0,
@@ -5086,7 +4851,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.002275412121720617,
+      "score": 0.0022629358955862295,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5122,7 +4887,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.002152157018586887,
+      "score": 0.0021403566078462186,
       "reactions": [],
       "comments_count": 6,
       "activity_7d": 0,
@@ -5246,7 +5011,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000059084689328928606,
+      "score": 0.00005876072430381901,
       "reactions": [
         {
           "emoji": "💜",
@@ -5493,7 +5258,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.002557349504709235,
+      "score": 0.0025433273983748025,
       "reactions": [],
       "comments_count": 8,
       "activity_7d": 0,
@@ -5764,7 +5529,7 @@
       "id": "1535188048541655101",
       "title": "Comment reply view jumps up after opening keyboard",
       "body": "When on a comment detail, if you start typing a reply and then close the keyboard, the reply part suddenly jumped a lot higher, resulting in less content to be visible.\n\n[identity removed]\nDevice: OnePlus 12R - Android 16\nApp version: v1.6.705-019fd80b",
-      "author_key": "Ochre Otter",
+      "author_key": "Azure Wren",
       "posted_at": "2026-08-07T07:29:13.187Z",
       "status": "fixed",
       "resolved_at": "2026-10-07T12:00:54.455Z",
@@ -5774,7 +5539,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00019519879032689494,
+      "score": 0.0001857700760393187,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -5783,17 +5548,603 @@
           "text": "Comment reply view jumps up after opening keyboard",
           "date": "2026-08-07T07:29:53.633Z",
           "is_team": false,
-          "author_key": "Ochre Otter",
+          "author_key": "Azure Wren",
           "reactions": []
         },
         {
           "text": "Yes, has actually gotten worse",
           "date": "2026-09-12T12:06:35.529Z",
           "is_team": false,
-          "author_key": "Teal Seal",
+          "author_key": "Coral Panda",
           "reactions": []
         }
       ],
+      "images": [
+        {
+          "url": "./assets/bugs/1535188048541655101/1535188048789246032.webp"
+        }
+      ]
+    },
+    {
+      "id": "1539186976216059934",
+      "title": "Unable to set last watch date",
+      "body": "This is related to https://discord.com/channels/1490347491151970366/1533403497851256872/1533403497851256872 it's marked as fixed but it still happens, but this time no error message pops up\n\n[identity removed]\nDevice: Samsung A71 Android 13 \nApp version: Refract v1.6.713-01a001cf",
+      "author_key": "Lilac Heron",
+      "posted_at": "2026-08-18T08:19:31.841Z",
+      "status": "fixed",
+      "resolved_at": "2026-10-07T12:00:23.666Z",
+      "terminal_attribution": null,
+      "tags": [
+        "🎨 UI",
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 0,
+      "comments": [
+        {
+          "text": "I try set the last watch date and nothing happens",
+          "date": "2026-08-18T09:15:28.403Z",
+          "is_team": false,
+          "author_key": "Lilac Heron",
+          "reactions": []
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "1535948269862264842",
+      "title": "Watch / Unwatched flag keeps changing",
+      "body": "Hi, I’ve noticed with one show (I’m not sure if it happens with more, but I’m gonna keep an eye in case it does) that the watch /unwatched flag keeps changing pretty randomly. For instance, S4 I’m up to date, but when I go there it appears watched only ep. 11 and 12, then I switch to S3 and back to S4 (without clicking watched to any other S4 episode) and it shows the episodes from 1-10 and 12 watched, missing 11. To reiterate , the only thing I did between 1st and 2nd screenshot was to move from S4 to S3 and back again to S4. \n\nI’ve checked on search and I couldn’t find the same or similar issue.\n\nRefract: [mention removed]\nIphone 16e iOS 26.6 \nRefract v1.6.707-019fe2c0\n\nThanks in advance!",
+      "author_key": "Amber Panda",
+      "posted_at": "2026-08-09T09:50:04.074Z",
+      "status": "fixed",
+      "resolved_at": "2026-10-07T12:00:20.891Z",
+      "terminal_attribution": null,
+      "tags": [
+        "🎨 UI",
+        "📱 iOS",
+        "🐌 Performance"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0.001706201761248487,
+      "reactions": [],
+      "comments_count": 4,
+      "activity_7d": 0,
+      "comments": [
+        {
+          "text": "iPhone 16e",
+          "date": "2026-08-09T16:56:52.108Z",
+          "is_team": false,
+          "author_key": "Amber Panda",
+          "reactions": []
+        },
+        {
+          "text": "Sometimes I have to scroll down and then the episodes I've watched are suddenly correct",
+          "date": "2026-09-20T00:27:52.995Z",
+          "is_team": false,
+          "author_key": "Amber Wren",
+          "reactions": []
+        },
+        {
+          "text": "I logged a bug for this as it is still happening, and was suggested this thread as a match. Just forwarding my thread for another example.",
+          "date": "2026-09-27T21:32:45.138Z",
+          "is_team": false,
+          "author_key": "Coral Heron",
+          "reactions": []
+        },
+        {
+          "text": "Just tested this, and this also works for me, probably some state refresh that happens by scrolling to the bottom.",
+          "date": "2026-09-27T21:34:30.614Z",
+          "is_team": false,
+          "author_key": "Coral Heron",
+          "reactions": [
+            {
+              "emoji": "👍",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1535948269862264842/1535948270331887656.webp"
+        }
+      ]
+    },
+    {
+      "id": "1540106516735201360",
+      "title": "Statistics/reports don't match watch dates data",
+      "body": "TLDR; I think there may be conflicts between the watch data and the stats/reports.\n\nFrom July 28, 2026 to August 5, 2026 I manually fixed a lot (over 200 episodes) of watch dates for shows and a few movies. I did not mark them as 'date unknown', I corrected/changed the dates.\n\nI waited a couple weeks to see if the Stats/Report sections would update, which they did update and removed the large watch dates on specific days and the Report section changed the Longest Streak and First Tracked. However, it looks like the stats breakdown and records section haven't updated fully.\n\nThe Stats tab shows I watched 301 episodes belonging to 3 titles in June 2014 but from my refract export data I watched 10 episodes between 5 shows. My export data also shows my biggest month should most likely be May, 2022 (see photo of pivot table from export data). Also, July, 2014 shows only 1 title while my export data shows around 5 titles, etc.\n\n- Date of final edits made to watch dates: August 6, 2026\n- Current version: v1.6.716-01a02013\n- Android 14, Galaxy S23\n- [mention removed]",
+      "author_key": "Sage Seal",
+      "posted_at": "2026-08-20T21:13:27.385Z",
+      "status": "fixed",
+      "resolved_at": "2026-10-07T10:33:24.911Z",
+      "terminal_attribution": null,
+      "tags": [
+        "📊 Stats",
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 1,
+      "score": 0.00021802618182622822,
+      "reactions": [
+        {
+          "emoji": "🛠️",
+          "count": 1
+        }
+      ],
+      "comments_count": 2,
+      "activity_7d": 0,
+      "comments": [
+        {
+          "text": "Forgot to add this.",
+          "date": "2026-08-20T21:16:23.921Z",
+          "is_team": false,
+          "author_key": "Sage Seal",
+          "reactions": []
+        },
+        {
+          "text": "Some things were fixed, thank you!\n- However, the Stats tab still shows I watched 301 episodes belonging to 3 titles in June 2014 but from my export data, I did watch 301 episodes but from over 10 different shows. \n- Also, the Stats tab still shows a discrepancy between the number of titles watched compared to my export data for various dates. Same example, it shows 1 title watched in July 2014 but the export data shows 5+ titles.",
+          "date": "2026-09-21T02:54:54.206Z",
+          "is_team": false,
+          "author_key": "Sage Seal",
+          "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1540106516735201360/1540106517317951588.webp"
+        }
+      ]
+    },
+    {
+      "id": "1539684264537358517",
+      "title": "If you unwatch a season the season number in the alert box might be incorrect",
+      "body": "If you go to unmark a season as watched, the \n\"Your progress will be set back to the end of season X\" message assumes the previous season is one number lower. Some shows don't have all the seasons added (yet), so it could be off. For example High Rollers https://getrefract.app/item/tv/295230 only has seasons 1, 2, 3, and 9 added. So if you watch all of season 9 and then unwatch it, it will say \"Your progress will be set back to the end of season 8\" instead of \"Your progress will be set back to the end of season 3\". \nIt is kinda of on TMDB to have all the seasons instead of just those 4, but it would also be good to check that on the apps side as well before showing that message.\n\nIt can be reproduced by unwatching a season on a TV show that doesn't have all the seasons added\n\nUsername [name removed] \nDevice Samsung A71 Android 13 \nApp version: Refract v1.6.715-01a019e7",
+      "author_key": "Amber Seal",
+      "posted_at": "2026-08-19T17:15:34.616Z",
+      "status": "fixed",
+      "resolved_at": "2026-10-07T09:57:54.975Z",
+      "terminal_attribution": null,
+      "tags": [
+        "🎨 UI",
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": [
+        {
+          "url": "./assets/bugs/1539684264537358517/1539684265216712744.webp"
+        }
+      ]
+    },
+    {
+      "id": "1534317754314653706",
+      "title": "Attempting to mark a future episode as watched marks s1e1 as watched instead",
+      "body": "If you go to the upcoming section and scroll to an episode that hasn't aired yet and long press on the episode, options appear, one of those options are \"Mark Episode as Watched\". If you do that it actually marks S1E1 of that show as watched. Obviously it shouldn't be marking anything as watched since that episode hasn't aired yet. Ideally it wouldn't even show the option to mark the episode as watched.\n\n[identity removed]\nDevice: Samsung A71 Android 13\nApp version: 1.6.704-019fcb71",
+      "author_key": "Sage Badger",
+      "posted_at": "2026-08-04T21:50:58.874Z",
+      "status": "fixed",
+      "resolved_at": "2026-10-07T07:55:43.949Z",
+      "terminal_attribution": null,
+      "tags": [
+        "🎨 UI",
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0.00011197111718406069,
+      "reactions": [],
+      "comments_count": 5,
+      "activity_7d": 0,
+      "comments": [
+        {
+          "text": "I'm also getting this, although I argue it should be an option - in my case, the app thinks the episode hasn't aired yet even though it has, and I have watched it, so I did intend to mark it as watched, but then ran into this bug.\n\nAndroid 17, Pixel 9 Pro XL, Refract v1.6.718-01a051ec \n(Show was Vigil)",
+          "date": "2026-08-30T19:44:24.041Z",
+          "is_team": false,
+          "author_key": "Ochre Badger",
+          "reactions": []
+        },
+        {
+          "text": "which season and episode did you intend to mark as watched?",
+          "date": "2026-08-30T21:20:03.255Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Silver Seal",
+          "team_name": "Eli",
+          "reactions": []
+        },
+        {
+          "text": "This isn't related to the issue I mentioned",
+          "date": "2026-08-31T10:53:23.461Z",
+          "is_team": false,
+          "author_key": "Sage Badger",
+          "reactions": []
+        },
+        {
+          "text": "It was Vigil S3 E2 (\nhttps://getrefract.app/episode/126167/3/2 )",
+          "date": "2026-09-03T22:28:43.591Z",
+          "is_team": false,
+          "author_key": "Ochre Badger",
+          "reactions": []
+        },
+        {
+          "text": "That is a different issue to what I was mentioning",
+          "date": "2026-09-07T09:24:14.755Z",
+          "is_team": false,
+          "author_key": "Sage Badger",
+          "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1534317754314653706/1534317754671173733.webp"
+        }
+      ]
+    },
+    {
+      "id": "1534912894548967535",
+      "title": "“Unknown Date” Default Doesn't Work",
+      "body": "In the settings, I set the default to “Unknown Date,” but when I mark a movie as ‘Watch’ using this option, it automatically sets the date to today's date. I have to click on today's date again to select it and then change it to “Unknown Date.”\nAdditionally : for TV series, if I mark the entire series as “Watchlist” at once, the series page shows today’s date (or a random date, like with Black Clover, I redid all the tests and screenshots today; did it keep the old date because I redid them ?). I correct it to “unknown date” (like movies), and if I then go to the page for the first episode of the first season, sometimes the “Mark as Watched” button is still available (even though the series is marked as complete in the stats and collection), and if I click it, it sets the date to today. (By the way, I just went back to some series I marked several days ago; they’re listed as “unknown date” in the stats, but they show August 3.)\n\nAlso, I just noticed, as you can see, I don’t have any series marked with a specific date, and I’ve selected “Unknown Date.” When I go to *Miraculous*, which I marked a few days ago, it shows “Last episode 3 days ago” (by the way, the translation is missing).\n\n[identity removed]\nPhone : Redmi Note 13 5G, HyperOS 3.0.5.0, Android Version 15\nRefract version : 1.6.704-embedded\n\nI’ve already downloaded the latest version available on the Play Store (1.6.2)\n\n(I wasn't able to reproduce the bug from the first episode of the series in unknown date because I encountered it when I was doing a lot of marking.)",
+      "author_key": "Teal Robin",
+      "posted_at": "2026-08-06T13:15:51.363Z",
+      "status": "fixed",
+      "resolved_at": "2026-10-07T07:55:39.034Z",
+      "terminal_attribution": null,
+      "tags": [
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0.00015707445910436406,
+      "reactions": [],
+      "comments_count": 4,
+      "activity_7d": 0,
+      "comments": [
+        {
+          "text": "I can't even give the correct version number for Refract... sorry... it's actually 1.6.704, not 1.6.705 😭",
+          "date": "2026-08-06T15:41:45.893Z",
+          "is_team": false,
+          "author_key": "Teal Robin",
+          "reactions": []
+        },
+        {
+          "text": "Not working for me as well, but it was a few version ago. Current with issue is 1.6.713",
+          "date": "2026-08-15T12:29:46.129Z",
+          "is_team": false,
+          "author_key": "Azure Panda",
+          "reactions": [
+            {
+              "emoji": "💜",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "text": "Movies also mark the current date, even with the default \"Unknown Date\" option set on settings. Android 16.0.9 on Refract 1.6.716",
+          "date": "2026-08-22T11:13:44.547Z",
+          "is_team": false,
+          "author_key": "Ivory Wren",
+          "reactions": [
+            {
+              "emoji": "💜",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "text": "My setting is set to “Unknown date” but wherever I try to make several episodes at once it defaults to “Today” and I have to change it manually. I’m using iOS 26.6, Refract v1.6.718-01a04235.",
+          "date": "2026-08-30T17:10:06.564Z",
+          "is_team": false,
+          "author_key": "Lilac Panda",
+          "reactions": [
+            {
+              "emoji": "💜",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1534912894548967535/1534912895194763424.webp"
+        }
+      ]
+    },
+    {
+      "id": "1520819351341633556",
+      "title": "Wistoria Wand and Sword bug",
+      "body": "Hi. I already tried to remove from library and marked all episodes as unseen and add again to the library, but this anime keeps appear in Watching list instead of Up to date list. Very strange. Can you see what is happening, please? Many. \n\nhttps://www.themoviedb.org/tv/245842-wistoria-wand-and-sword",
+      "author_key": "Misty Otter",
+      "posted_at": "2026-06-28T15:53:08.817Z",
+      "status": "fixed",
+      "resolved_at": "2026-10-06T20:40:26.351Z",
+      "terminal_attribution": null,
+      "tags": [
+        "General"
+      ],
+      "status_tags": [],
+      "reactors_unique": 2,
+      "score": 0.0000019620939456972493,
+      "reactions": [
+        {
+          "emoji": "‼️",
+          "count": 2
+        },
+        {
+          "emoji": "🛠️",
+          "count": 2
+        }
+      ],
+      "comments_count": 4,
+      "activity_7d": 0,
+      "comments": [
+        {
+          "text": "J Exooo \n\nHi. The 2nd season ends today and because of some bug, this anime is appearing in the Watching instead of Up to date section. Can you see what is happening, please? Is very important so all is organized in their right place, please. I would appreciate very much a fix as soon as possible. Many thanks.",
+          "date": "2026-06-28T15:54:34.614Z",
+          "is_team": false,
+          "author_key": "Misty Otter",
+          "reactions": []
+        },
+        {
+          "text": "Another anime with the same bug. All episodes aired until now are watched and somehow the app detect is not Up to date. Please try to fix these 2 situations as soon as you can. Thanks.\n\nhttps://www.themoviedb.org/tv/280049",
+          "date": "2026-07-12T09:33:12.903Z",
+          "is_team": false,
+          "author_key": "Misty Otter",
+          "reactions": []
+        },
+        {
+          "text": "Other case:\nhttps://www.themoviedb.org/tv/123528\n\nJust keep growing this kind of cases 😵‍💫",
+          "date": "2026-07-19T18:37:40.639Z",
+          "is_team": false,
+          "author_key": "Misty Otter",
+          "reactions": []
+        },
+        {
+          "text": "Appears to be solved. Please close it. Thanks",
+          "date": "2026-07-28T13:11:35.504Z",
+          "is_team": false,
+          "author_key": "Misty Otter",
+          "reactions": [
+            {
+              "emoji": "👍",
+              "count": 1
+            },
+            {
+              "emoji": {
+                "name": "thank_you",
+                "id": "1526362398884237332"
+              },
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "1579470572398837770",
+      "title": "“Refract” Home title when the kids app icon is selected is slightly cut off at the end",
+      "body": "[identity removed]\nDevice: iPhone 17 iOS27.2.1\nRefract v1.7.773-01a237f5 | native 1.7.0 (33) | runtime 1.7.0 | state ota-applied",
+      "author_key": "Ochre Panda",
+      "posted_at": "2026-12-07T12:12:09.604Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-07T20:34:54.331Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-07T20:34:54.331Z"
+      },
+      "tags": [
+        "🎨 UI"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": []
+    },
+    {
+      "id": "1579580105867530280",
+      "title": "Time and rating alignment for rewatch titles doesn't align with watched titles",
+      "body": "It's a small detail, but the rating and time information for rewatched titles doesn't align with watched titles because a \"Rewatch\" label is added at the end of every line item.\n\nI understand this label helps distinguish rewatches from regular watches when both are grouped together. However, this group label only says \"Watched\" or \"Watched & Rated\", which doesn't accurately describe the contents and the easy group identification for rewatches is lost.\n\nI think there are two possible solutions to fix this problem:\n1. When grouping watches and rewatches keep them separate. This removes the need of a \"Rewatch\" label for every item.\n2. If grouping them together is what everyone prefers, add the \"Rewatch\" label before the rating and time information of each item, this way they are all beautifully aligned. Also, if this is the solution consider adding \"Rewatch\" to the group label alongside \"Watched\", it makes it easier to identify the content inside.\n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 3.0.336.0\nApp Version: v1.7.769-01a227df",
+      "author_key": "Velvet Seal",
+      "posted_at": "2026-12-07T19:27:24.418Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-07T20:34:53.901Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-07T20:34:53.901Z"
+      },
+      "tags": [
+        "🎨 UI",
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": []
+    },
+    {
+      "id": "1579568581308579850",
+      "title": "Variety show character votes display as \"Self\" in the feed",
+      "body": "When viewing character votes for variety shows in the feed, everyone is displayed as \"Self\" instead of their actual name. Without their names, it's hard to identify who others voted for.\n\nWhat you did right before it happened: Nothing special, I'm watching a variety show and after voting for my favorite cast member, I happen to notice how this was displayed in the feed.\n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 3.0.336.0\nApp Version: v1.7.769-01a227df",
+      "author_key": "Velvet Otter",
+      "posted_at": "2026-12-07T18:41:36.749Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-07T20:34:53.192Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-07T20:34:53.192Z"
+      },
+      "tags": [
+        "🎨 UI",
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": []
+    },
+    {
+      "id": "1579558982232711350",
+      "title": "Shows entry removed",
+      "body": "Can no longer track episodes due to show being removed from catalogue for these 2.",
+      "author_key": "Azure Sparrow",
+      "posted_at": "2026-12-07T18:03:28.151Z",
+      "status": "off_topic",
+      "resolved_at": "2026-12-07T18:37:19.690Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-07T18:37:19.690Z",
+        "applied_by": "Eli"
+      },
+      "tags": [
+        "📱 iOS"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": []
+    },
+    {
+      "id": "1579290455361724477",
+      "title": "Episode page missing characters for voting",
+      "body": "When accessing an episode page, not all characters are available for voting. Many characters are missing from the voting interface, including main characters from shows.\n\n📱 via app · 23090RA98G · Android 16 · v1.7.773-01a237ee\n[identity removed]",
+      "author_key": "Amber Robin",
+      "posted_at": "2026-12-07T00:16:26.356Z",
+      "status": "off_topic",
+      "resolved_at": "2026-12-07T06:18:39.009Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-07T06:18:39.009Z",
+        "applied_by": "Eli"
+      },
+      "tags": [
+        "General"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": []
+    },
+    {
+      "id": "1562812545025450035",
+      "title": "bug with watched episodes?",
+      "body": "Hi! I noticed some of my watched episodes from really old shows appear as not watched- marked them again but I wonder if it was just me?",
+      "author_key": "Amber Otter",
+      "posted_at": "2026-10-22T12:59:06.387Z",
+      "status": "off_topic",
+      "resolved_at": "2026-11-23T09:45:31.932Z",
+      "terminal_attribution": {
+        "applied_at": "2026-11-23T09:45:31.932Z"
+      },
+      "tags": [
+        "⚠ Critical"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 2,
+      "activity_7d": 0,
+      "comments": [
+        {
+          "text": "not the same no",
+          "date": "2026-10-22T13:12:50.980Z",
+          "is_team": false,
+          "author_key": "Amber Otter",
+          "reactions": []
+        },
+        {
+          "text": "cannot take a screenshot because I marked them as watched again, but it happened with 5 or 6 random shows.",
+          "date": "2026-10-22T13:14:41.983Z",
+          "is_team": false,
+          "author_key": "Amber Otter",
+          "reactions": []
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "1574221409805410325",
+      "title": "Widget shows white",
+      "body": "My widget window is just a white screen. \n\niOS 27.2.1",
+      "author_key": "Ochre Sparrow",
+      "posted_at": "2026-11-23T00:33:51.717Z",
+      "status": "duplicate",
+      "resolved_at": "2026-11-23T05:49:05.858Z",
+      "terminal_attribution": {
+        "applied_at": "2026-11-23T05:49:05.858Z",
+        "applied_by": "Eli"
+      },
+      "tags": [
+        "📱 iOS"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 0,
+      "comments": [
+        {
+          "text": "https://discord.com/channels/1490347491151970366/1574044425276100610",
+          "date": "2026-11-23T05:48:56.720Z",
+          "is_team": true,
+          "author_key": "Sage Sparrow",
+          "reactions": [],
+          "team_role": "mod",
+          "team_name": "Eli"
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "1573511659371110440",
+      "title": "The Circle",
+      "body": "Season 8 disappeared from the app even though I did track the first 2 episodes of it and now it says that the show was cancelled ? But the first 3 episodes have already aired this week? 🤔 https://klipy.com/gifs/the-circle-netflix-1\n[identity removed]\nApp version: Refract v1.6.763\nDevice: Honor, android version 16",
+      "author_key": "Misty Robin",
+      "posted_at": "2026-11-21T01:33:34.027Z",
+      "status": "off_topic",
+      "resolved_at": "2026-11-21T07:24:51.022Z",
+      "terminal_attribution": {
+        "applied_at": "2026-11-21T07:24:51.022Z",
+        "applied_by": "Eli"
+      },
+      "tags": [
+        "⚠ Critical"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
       "images": []
     },
     {
@@ -8963,353 +9314,6 @@
           "is_team": false,
           "author_key": "Sage Tern",
           "reactions": []
-        }
-      ],
-      "images": []
-    },
-    {
-      "id": "1539186976216059934",
-      "title": "Unable to set last watch date",
-      "body": "This is related to https://discord.com/channels/1490347491151970366/1533403497851256872/1533403497851256872 it's marked as fixed but it still happens, but this time no error message pops up\n\n[identity removed]\nDevice: Samsung A71 Android 13 \nApp version: Refract v1.6.713-01a001cf",
-      "author_key": "Velvet Tern",
-      "posted_at": "2026-08-18T08:19:31.841Z",
-      "status": "fixed",
-      "resolved_at": "2026-10-07T12:00:23.666Z",
-      "terminal_attribution": null,
-      "tags": [
-        "🎨 UI",
-        "🤖 Android"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 1,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "I try set the last watch date and nothing happens",
-          "date": "2026-08-18T09:15:28.403Z",
-          "is_team": false,
-          "author_key": "Velvet Tern",
-          "reactions": []
-        }
-      ],
-      "images": []
-    },
-    {
-      "id": "1535948269862264842",
-      "title": "Watch / Unwatched flag keeps changing",
-      "body": "Hi, I’ve noticed with one show (I’m not sure if it happens with more, but I’m gonna keep an eye in case it does) that the watch /unwatched flag keeps changing pretty randomly. For instance, S4 I’m up to date, but when I go there it appears watched only ep. 11 and 12, then I switch to S3 and back to S4 (without clicking watched to any other S4 episode) and it shows the episodes from 1-10 and 12 watched, missing 11. To reiterate , the only thing I did between 1st and 2nd screenshot was to move from S4 to S3 and back again to S4. \n\nI’ve checked on search and I couldn’t find the same or similar issue.\n\nRefract: [mention removed]\nIphone 16e iOS 26.6 \nRefract v1.6.707-019fe2c0\n\nThanks in advance!",
-      "author_key": "Sage Robin",
-      "posted_at": "2026-08-09T09:50:04.074Z",
-      "status": "fixed",
-      "resolved_at": "2026-10-07T12:00:20.891Z",
-      "terminal_attribution": null,
-      "tags": [
-        "🎨 UI",
-        "📱 iOS",
-        "🐌 Performance"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0.006026087429539594,
-      "reactions": [],
-      "comments_count": 4,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "iPhone 16e",
-          "date": "2026-08-09T16:56:52.108Z",
-          "is_team": false,
-          "author_key": "Sage Robin",
-          "reactions": []
-        },
-        {
-          "text": "Sometimes I have to scroll down and then the episodes I've watched are suddenly correct",
-          "date": "2026-09-20T00:27:52.995Z",
-          "is_team": false,
-          "author_key": "Golden Tern",
-          "reactions": []
-        },
-        {
-          "text": "I logged a bug for this as it is still happening, and was suggested this thread as a match. Just forwarding my thread for another example.",
-          "date": "2026-09-27T21:32:45.138Z",
-          "is_team": false,
-          "author_key": "Velvet Finch",
-          "reactions": []
-        },
-        {
-          "text": "Just tested this, and this also works for me, probably some state refresh that happens by scrolling to the bottom.",
-          "date": "2026-09-27T21:34:30.614Z",
-          "is_team": false,
-          "author_key": "Velvet Finch",
-          "reactions": [
-            {
-              "emoji": "👍",
-              "count": 1
-            }
-          ]
-        }
-      ],
-      "images": []
-    },
-    {
-      "id": "1540106516735201360",
-      "title": "Statistics/reports don't match watch dates data",
-      "body": "TLDR; I think there may be conflicts between the watch data and the stats/reports.\n\nFrom July 28, 2026 to August 5, 2026 I manually fixed a lot (over 200 episodes) of watch dates for shows and a few movies. I did not mark them as 'date unknown', I corrected/changed the dates.\n\nI waited a couple weeks to see if the Stats/Report sections would update, which they did update and removed the large watch dates on specific days and the Report section changed the Longest Streak and First Tracked. However, it looks like the stats breakdown and records section haven't updated fully.\n\nThe Stats tab shows I watched 301 episodes belonging to 3 titles in June 2014 but from my refract export data I watched 10 episodes between 5 shows. My export data also shows my biggest month should most likely be May, 2022 (see photo of pivot table from export data). Also, July, 2014 shows only 1 title while my export data shows around 5 titles, etc.\n\n- Date of final edits made to watch dates: August 6, 2026\n- Current version: v1.6.716-01a02013\n- Android 14, Galaxy S23\n- [mention removed]",
-      "author_key": "Teal Lynx",
-      "posted_at": "2026-08-20T21:13:27.385Z",
-      "status": "fixed",
-      "resolved_at": "2026-10-07T10:33:24.911Z",
-      "terminal_attribution": null,
-      "tags": [
-        "📊 Stats",
-        "🤖 Android"
-      ],
-      "status_tags": [],
-      "reactors_unique": 1,
-      "score": 0.0007700407205371549,
-      "reactions": [
-        {
-          "emoji": "🛠️",
-          "count": 1
-        }
-      ],
-      "comments_count": 2,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "Forgot to add this.",
-          "date": "2026-08-20T21:16:23.921Z",
-          "is_team": false,
-          "author_key": "Teal Lynx",
-          "reactions": []
-        },
-        {
-          "text": "Some things were fixed, thank you!\n- However, the Stats tab still shows I watched 301 episodes belonging to 3 titles in June 2014 but from my export data, I did watch 301 episodes but from over 10 different shows. \n- Also, the Stats tab still shows a discrepancy between the number of titles watched compared to my export data for various dates. Same example, it shows 1 title watched in July 2014 but the export data shows 5+ titles.",
-          "date": "2026-09-21T02:54:54.206Z",
-          "is_team": false,
-          "author_key": "Teal Lynx",
-          "reactions": []
-        }
-      ],
-      "images": []
-    },
-    {
-      "id": "1539684264537358517",
-      "title": "If you unwatch a season the season number in the alert box might be incorrect",
-      "body": "If you go to unmark a season as watched, the \n\"Your progress will be set back to the end of season X\" message assumes the previous season is one number lower. Some shows don't have all the seasons added (yet), so it could be off. For example High Rollers https://getrefract.app/item/tv/295230 only has seasons 1, 2, 3, and 9 added. So if you watch all of season 9 and then unwatch it, it will say \"Your progress will be set back to the end of season 8\" instead of \"Your progress will be set back to the end of season 3\". \nIt is kinda of on TMDB to have all the seasons instead of just those 4, but it would also be good to check that on the apps side as well before showing that message.\n\nIt can be reproduced by unwatching a season on a TV show that doesn't have all the seasons added\n\nUsername [name removed] \nDevice Samsung A71 Android 13 \nApp version: Refract v1.6.715-01a019e7",
-      "author_key": "Ivory Seal",
-      "posted_at": "2026-08-19T17:15:34.616Z",
-      "status": "fixed",
-      "resolved_at": "2026-10-07T09:57:54.975Z",
-      "terminal_attribution": null,
-      "tags": [
-        "🎨 UI",
-        "🤖 Android"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": []
-    },
-    {
-      "id": "1534317754314653706",
-      "title": "Attempting to mark a future episode as watched marks s1e1 as watched instead",
-      "body": "If you go to the upcoming section and scroll to an episode that hasn't aired yet and long press on the episode, options appear, one of those options are \"Mark Episode as Watched\". If you do that it actually marks S1E1 of that show as watched. Obviously it shouldn't be marking anything as watched since that episode hasn't aired yet. Ideally it wouldn't even show the option to mark the episode as watched.\n\n[identity removed]\nDevice: Samsung A71 Android 13\nApp version: 1.6.704-019fcb71",
-      "author_key": "Misty Badger",
-      "posted_at": "2026-08-04T21:50:58.874Z",
-      "status": "fixed",
-      "resolved_at": "2026-10-07T07:55:43.949Z",
-      "terminal_attribution": null,
-      "tags": [
-        "🎨 UI",
-        "🤖 Android"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0.000395467732515196,
-      "reactions": [],
-      "comments_count": 5,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "I'm also getting this, although I argue it should be an option - in my case, the app thinks the episode hasn't aired yet even though it has, and I have watched it, so I did intend to mark it as watched, but then ran into this bug.\n\nAndroid 17, Pixel 9 Pro XL, Refract v1.6.718-01a051ec \n(Show was Vigil)",
-          "date": "2026-08-30T19:44:24.041Z",
-          "is_team": false,
-          "author_key": "Golden Sparrow",
-          "reactions": []
-        },
-        {
-          "text": "which season and episode did you intend to mark as watched?",
-          "date": "2026-08-30T21:20:03.255Z",
-          "is_team": true,
-          "author_key": "Misty Heron",
-          "reactions": [],
-          "team_role": "mod",
-          "team_name": "Eli"
-        },
-        {
-          "text": "This isn't related to the issue I mentioned",
-          "date": "2026-08-31T10:53:23.461Z",
-          "is_team": false,
-          "author_key": "Misty Badger",
-          "reactions": []
-        },
-        {
-          "text": "It was Vigil S3 E2 (\nhttps://getrefract.app/episode/126167/3/2 )",
-          "date": "2026-09-03T22:28:43.591Z",
-          "is_team": false,
-          "author_key": "Golden Sparrow",
-          "reactions": []
-        },
-        {
-          "text": "That is a different issue to what I was mentioning",
-          "date": "2026-09-07T09:24:14.755Z",
-          "is_team": false,
-          "author_key": "Misty Badger",
-          "reactions": []
-        }
-      ],
-      "images": []
-    },
-    {
-      "id": "1534912894548967535",
-      "title": "“Unknown Date” Default Doesn't Work",
-      "body": "In the settings, I set the default to “Unknown Date,” but when I mark a movie as ‘Watch’ using this option, it automatically sets the date to today's date. I have to click on today's date again to select it and then change it to “Unknown Date.”\nAdditionally : for TV series, if I mark the entire series as “Watchlist” at once, the series page shows today’s date (or a random date, like with Black Clover, I redid all the tests and screenshots today; did it keep the old date because I redid them ?). I correct it to “unknown date” (like movies), and if I then go to the page for the first episode of the first season, sometimes the “Mark as Watched” button is still available (even though the series is marked as complete in the stats and collection), and if I click it, it sets the date to today. (By the way, I just went back to some series I marked several days ago; they’re listed as “unknown date” in the stats, but they show August 3.)\n\nAlso, I just noticed, as you can see, I don’t have any series marked with a specific date, and I’ve selected “Unknown Date.” When I go to *Miraculous*, which I marked a few days ago, it shows “Last episode 3 days ago” (by the way, the translation is missing).\n\n[identity removed]\nPhone : Redmi Note 13 5G, HyperOS 3.0.5.0, Android Version 15\nRefract version : 1.6.704-embedded\n\nI’ve already downloaded the latest version available on the Play Store (1.6.2)\n\n(I wasn't able to reproduce the bug from the first episode of the series in unknown date because I encountered it when I was doing a lot of marking.)",
-      "author_key": "Azure Badger",
-      "posted_at": "2026-08-06T13:15:51.363Z",
-      "status": "fixed",
-      "resolved_at": "2026-10-07T07:55:39.034Z",
-      "terminal_attribution": null,
-      "tags": [
-        "🤖 Android"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0.0005547669947415362,
-      "reactions": [],
-      "comments_count": 4,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "I can't even give the correct version number for Refract... sorry... it's actually 1.6.704, not 1.6.705 😭",
-          "date": "2026-08-06T15:41:45.893Z",
-          "is_team": false,
-          "author_key": "Azure Badger",
-          "reactions": []
-        },
-        {
-          "text": "Not working for me as well, but it was a few version ago. Current with issue is 1.6.713",
-          "date": "2026-08-15T12:29:46.129Z",
-          "is_team": false,
-          "author_key": "Amber Otter",
-          "reactions": [
-            {
-              "emoji": "💜",
-              "count": 1
-            }
-          ]
-        },
-        {
-          "text": "Movies also mark the current date, even with the default \"Unknown Date\" option set on settings. Android 16.0.9 on Refract 1.6.716",
-          "date": "2026-08-22T11:13:44.547Z",
-          "is_team": false,
-          "author_key": "Misty Wren",
-          "reactions": [
-            {
-              "emoji": "💜",
-              "count": 1
-            }
-          ]
-        },
-        {
-          "text": "My setting is set to “Unknown date” but wherever I try to make several episodes at once it defaults to “Today” and I have to change it manually. I’m using iOS 26.6, Refract v1.6.718-01a04235.",
-          "date": "2026-08-30T17:10:06.564Z",
-          "is_team": false,
-          "author_key": "Coral Heron",
-          "reactions": [
-            {
-              "emoji": "💜",
-              "count": 1
-            }
-          ]
-        }
-      ],
-      "images": []
-    },
-    {
-      "id": "1520819351341633556",
-      "title": "Wistoria Wand and Sword bug",
-      "body": "Hi. I already tried to remove from library and marked all episodes as unseen and add again to the library, but this anime keeps appear in Watching list instead of Up to date list. Very strange. Can you see what is happening, please? Many. \n\nhttps://www.themoviedb.org/tv/245842-wistoria-wand-and-sword",
-      "author_key": "Ivory Robin",
-      "posted_at": "2026-06-28T15:53:08.817Z",
-      "status": "fixed",
-      "resolved_at": "2026-10-06T20:40:26.351Z",
-      "terminal_attribution": null,
-      "tags": [
-        "General"
-      ],
-      "status_tags": [],
-      "reactors_unique": 2,
-      "score": 0.000006929866051181479,
-      "reactions": [
-        {
-          "emoji": "‼️",
-          "count": 2
-        },
-        {
-          "emoji": "🛠️",
-          "count": 2
-        }
-      ],
-      "comments_count": 4,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "J Exooo \n\nHi. The 2nd season ends today and because of some bug, this anime is appearing in the Watching instead of Up to date section. Can you see what is happening, please? Is very important so all is organized in their right place, please. I would appreciate very much a fix as soon as possible. Many thanks.",
-          "date": "2026-06-28T15:54:34.614Z",
-          "is_team": false,
-          "author_key": "Ivory Robin",
-          "reactions": []
-        },
-        {
-          "text": "Another anime with the same bug. All episodes aired until now are watched and somehow the app detect is not Up to date. Please try to fix these 2 situations as soon as you can. Thanks.\n\nhttps://www.themoviedb.org/tv/280049",
-          "date": "2026-07-12T09:33:12.903Z",
-          "is_team": false,
-          "author_key": "Ivory Robin",
-          "reactions": []
-        },
-        {
-          "text": "Other case:\nhttps://www.themoviedb.org/tv/123528\n\nJust keep growing this kind of cases 😵‍💫",
-          "date": "2026-07-19T18:37:40.639Z",
-          "is_team": false,
-          "author_key": "Ivory Robin",
-          "reactions": []
-        },
-        {
-          "text": "Appears to be solved. Please close it. Thanks",
-          "date": "2026-07-28T13:11:35.504Z",
-          "is_team": false,
-          "author_key": "Ivory Robin",
-          "reactions": [
-            {
-              "emoji": "👍",
-              "count": 1
-            },
-            {
-              "emoji": {
-                "name": "thank_you",
-                "id": "1526362398884237332"
-              },
-              "count": 1
-            }
-          ]
         }
       ],
       "images": []
