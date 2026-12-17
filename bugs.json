@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-17T13:30:06.731Z",
+  "generated_at": "2026-12-17T13:40:05.977Z",
   "bugs": [
     {
       "id": "1583109934642630778",
@@ -48,73 +48,6 @@
       "activity_7d": 0,
       "comments": [],
       "images": []
-    },
-    {
-      "id": "1583030303554015292",
-      "title": "% Progress missing for games",
-      "body": "Hi. For some games don't appear the % progress. Why is that?\n\nExample: Super Mario Galaxy 1 and 2 for Switch.",
-      "author_key": "Ochre Seal",
-      "posted_at": "2026-12-17T07:57:15.648Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "🎨 UI",
-        "⏳ Waiting on us"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": [
-        {
-          "url": "./assets/bugs/1583030303554015292/1583030303931236413.webp"
-        }
-      ]
-    },
-    {
-      "id": "1582999303767461928",
-      "title": "TV show marked as \"in progress\" instead of finished when synced with track.tv",
-      "body": "I had a sync between plex and track.tv (using `plextraktsync`, because we need to pay plex pass to use webhooks), and when connecting my track.tv account, it marked some movies / tv show as \"ongoing\" instead of \"finished\"",
-      "author_key": "Silver Seal",
-      "posted_at": "2026-12-17T05:54:04.723Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "🌐 Web",
-        "⏳ Waiting on us"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 2,
-      "activity_7d": 2,
-      "comments": [
-        {
-          "text": "I think it's because plex reported the time where it skip the end generic, it would be nice to have a threshold (eg, if we are at 95%, mark it as watched)",
-          "date": "2026-12-17T05:55:32.435Z",
-          "is_team": false,
-          "author_key": "Silver Seal",
-          "reactions": []
-        },
-        {
-          "text": "[identity removed]\n- device: web\n- version: -",
-          "date": "2026-12-17T05:57:56.934Z",
-          "is_team": false,
-          "author_key": "Silver Seal",
-          "reactions": []
-        }
-      ],
-      "images": [
-        {
-          "url": "./assets/bugs/1582999303767461928/1582999304061067375.webp"
-        }
-      ]
     },
     {
       "id": "1582958805820514344",
@@ -196,47 +129,6 @@
       "images": []
     },
     {
-      "id": "1582256083584422028",
-      "title": "last watched filter doesn’t work properly for games",
-      "body": "I keep my lists sorted by last watched and it works great for tv shows but doesn’t seem to work for games. Shouldn’t last watched basically show me the games I completed in the correct order?\n\nLike in this screenshot, ff7 has a complete date in 2021 whereas Zelda has one in 2023",
-      "author_key": "Velvet Seal",
-      "posted_at": "2026-12-15T04:40:47.223Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "🎨 UI",
-        "⏳ Waiting on us"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 1.6427205293408202,
-      "reactions": [],
-      "comments_count": 2,
-      "activity_7d": 2,
-      "comments": [
-        {
-          "text": "To add as another example.\n\nI think it might be only specific titles of games.\n\nMy library (sorted to games and Last Watched) looks like only a couple of my titles are out of order (God of War 2018, completed June 2026 and Horizon Zero Dawn, completed Sep 2021) but the rest seem to be in correct order.\n\nDevice/OS: Samsung Galaxy S23, Android 14\n[identity removed]\nRefract v1.7.778-01a2679b | native 1.7.1 (86) | runtime 1.7.1 | state ota-applied",
-          "date": "2026-12-15T12:32:42.379Z",
-          "is_team": false,
-          "author_key": "Coral Otter",
-          "reactions": []
-        },
-        {
-          "text": "Username; [name removed]\niOS: 27.2.1\nRefract: Refract v1.7.778-01a2679f | native 1.7.1 (35) | runtime 1.7.1 | state ota-applied",
-          "date": "2026-12-15T13:48:16.185Z",
-          "is_team": false,
-          "author_key": "Velvet Seal",
-          "reactions": []
-        }
-      ],
-      "images": [
-        {
-          "url": "./assets/bugs/1582256083584422028/1582256083743801415.webp"
-        }
-      ]
-    },
-    {
       "id": "1582220039036342413",
       "title": "There is a general slowness in the app",
       "body": "When navigating within the app, such as accessing movie or episode details, it takes a second to appear, and the same problem occurs frequently when exiting.",
@@ -309,10 +201,14 @@
       "terminal_attribution": null,
       "tags": [
         "🎨 UI",
-        "⏳ Waiting on us",
         "🤖 Android"
       ],
-      "status_tags": [],
+      "status_tags": [
+        {
+          "tag": "💬 Waiting on user",
+          "applied_at": "2026-12-17T13:34:41.077Z"
+        }
+      ],
       "reactors_unique": 0,
       "score": 0,
       "reactions": [],
@@ -483,7 +379,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 15.58548173655014,
+      "score": 15.574781585003944,
       "reactions": [
         {
           "emoji": "👍🏽",
@@ -605,16 +501,128 @@
       ]
     },
     {
+      "id": "1582256083584422028",
+      "title": "last watched filter doesn’t work properly for games",
+      "body": "I keep my lists sorted by last watched and it works great for tv shows but doesn’t seem to work for games. Shouldn’t last watched basically show me the games I completed in the correct order?\n\nLike in this screenshot, ff7 has a complete date in 2021 whereas Zelda has one in 2023",
+      "author_key": "Velvet Seal",
+      "posted_at": "2026-12-15T04:40:47.223Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-17T13:34:50.176Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-17T13:34:50.176Z"
+      },
+      "tags": [
+        "🎨 UI"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 1.6415927259845227,
+      "reactions": [],
+      "comments_count": 2,
+      "activity_7d": 2,
+      "comments": [
+        {
+          "text": "To add as another example.\n\nI think it might be only specific titles of games.\n\nMy library (sorted to games and Last Watched) looks like only a couple of my titles are out of order (God of War 2018, completed June 2026 and Horizon Zero Dawn, completed Sep 2021) but the rest seem to be in correct order.\n\nDevice/OS: Samsung Galaxy S23, Android 14\n[identity removed]\nRefract v1.7.778-01a2679b | native 1.7.1 (86) | runtime 1.7.1 | state ota-applied",
+          "date": "2026-12-15T12:32:42.379Z",
+          "is_team": false,
+          "author_key": "Coral Otter",
+          "reactions": []
+        },
+        {
+          "text": "Username; [name removed]\niOS: 27.2.1\nRefract: Refract v1.7.778-01a2679f | native 1.7.1 (35) | runtime 1.7.1 | state ota-applied",
+          "date": "2026-12-15T13:48:16.185Z",
+          "is_team": false,
+          "author_key": "Velvet Seal",
+          "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1582256083584422028/1582256083743801415.webp"
+        }
+      ]
+    },
+    {
+      "id": "1583030303554015292",
+      "title": "% Progress missing for games",
+      "body": "Hi. For some games don't appear the % progress. Why is that?\n\nExample: Super Mario Galaxy 1 and 2 for Switch.",
+      "author_key": "Ochre Seal",
+      "posted_at": "2026-12-17T07:57:15.648Z",
+      "status": "off_topic",
+      "resolved_at": "2026-12-17T13:34:48.371Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-17T13:34:48.371Z"
+      },
+      "tags": [
+        "🎨 UI"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": [
+        {
+          "url": "./assets/bugs/1583030303554015292/1583030303931236413.webp"
+        }
+      ]
+    },
+    {
+      "id": "1582999303767461928",
+      "title": "TV show marked as \"in progress\" instead of finished when synced with track.tv",
+      "body": "I had a sync between plex and track.tv (using `plextraktsync`, because we need to pay plex pass to use webhooks), and when connecting my track.tv account, it marked some movies / tv show as \"ongoing\" instead of \"finished\"",
+      "author_key": "Silver Seal",
+      "posted_at": "2026-12-17T05:54:04.723Z",
+      "status": "off_topic",
+      "resolved_at": "2026-12-17T13:34:45.129Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-17T13:34:45.129Z"
+      },
+      "tags": [
+        "🌐 Web"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 2,
+      "activity_7d": 2,
+      "comments": [
+        {
+          "text": "I think it's because plex reported the time where it skip the end generic, it would be nice to have a threshold (eg, if we are at 95%, mark it as watched)",
+          "date": "2026-12-17T05:55:32.435Z",
+          "is_team": false,
+          "author_key": "Silver Seal",
+          "reactions": []
+        },
+        {
+          "text": "[identity removed]\n- device: web\n- version: -",
+          "date": "2026-12-17T05:57:56.934Z",
+          "is_team": false,
+          "author_key": "Silver Seal",
+          "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1582999303767461928/1582999304061067375.webp"
+        }
+      ]
+    },
+    {
       "id": "1578680224022003863",
       "title": "Movie, Show Pages Choppy and Lag/Crash",
       "body": "Device: Samsung Galaxy S26 Ultra\nOS version: Android 17\nRefract app version: Refract v1.7.773-01a237ee\n[identity removed]\n\nAttached is a screen recording demonstrating the severe lag, choppiness, and freezing I am experiencing on some movie and show pages.\n\nI previously shared this video in the help channel without receiving a response, so I am submitting this formal bug report because the issue renders the platform effectively unusable. As far as I can recall, this problem has been persistent for me since approximately August.",
       "author_key": "Silver Wren",
       "posted_at": "2026-12-05T07:51:35.867Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
+      "status": "fixed",
+      "resolved_at": "2026-12-17T13:34:37.453Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-17T13:34:37.453Z"
+      },
       "tags": [
-        "⏳ Waiting on us",
         "🤖 Android",
         "⚠ Critical",
         "💥 Crash",
@@ -622,7 +630,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.832706671237754,
+      "score": 1.8314484336385928,
       "reactions": [],
       "comments_count": 8,
       "activity_7d": 5,
@@ -703,7 +711,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 12.428257627001905,
+      "score": 12.41972505532321,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -805,7 +813,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 5.957554583537129,
+      "score": 5.953464447732145,
       "reactions": [
         {
           "emoji": "☝️",
@@ -926,7 +934,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.4164778979130634,
+      "score": 0.416191966640701,
       "reactions": [
         {
           "emoji": "💜",
@@ -981,7 +989,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.4714586139142492,
+      "score": 0.47113493584629373,
       "reactions": [
         {
           "emoji": "💜",
@@ -1133,7 +1141,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.89324623395964,
+      "score": 0.8926329792503536,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1368,7 +1376,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.4079569839474435,
+      "score": 1.4069903565852981,
       "reactions": [],
       "comments_count": 6,
       "activity_7d": 6,
@@ -1901,7 +1909,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.9054366377049209,
+      "score": 0.9048150137216083,
       "reactions": [],
       "comments_count": 6,
       "activity_7d": 0,
@@ -2397,7 +2405,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.2823065211981498,
+      "score": 0.28211270475985417,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -2593,7 +2601,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.28697553702675627,
+      "score": 0.2867785150938996,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -2625,7 +2633,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.10372035914238745,
+      "score": 0.10364915033537017,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -2686,7 +2694,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.816695800430008,
+      "score": 0.8161351011215451,
       "reactions": [
         {
           "emoji": {
@@ -2878,7 +2886,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.19419625754690076,
+      "score": 0.1940629328655992,
       "reactions": [
         {
           "emoji": "👍",
@@ -2914,7 +2922,7 @@
         }
       ],
       "reactors_unique": 1,
-      "score": 0.6872058664971791,
+      "score": 0.6867340679965455,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3242,7 +3250,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.129676953768909,
+      "score": 0.1295879245633425,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -3277,7 +3285,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.03092701093361883,
+      "score": 0.030905778115188545,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -3316,7 +3324,7 @@
         }
       ],
       "reactors_unique": 6,
-      "score": 0.44397660912154063,
+      "score": 0.44367179871651974,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3419,7 +3427,7 @@
         }
       ],
       "reactors_unique": 1,
-      "score": 2.0936817388693805,
+      "score": 2.0922443298579636,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3640,7 +3648,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.21644552838870984,
+      "score": 0.21629692855750762,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3724,7 +3732,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.4604127797081059,
+      "score": 0.46009668511443474,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3838,7 +3846,7 @@
       "comments": [],
       "images": [
         {
-          "url": "./assets/bugs/1573101027790422066/1573101028159655936.webp"
+          "url": "./assets/bugs/1573101027790422066/1573101829880025179.webp"
         }
       ]
     },
@@ -3882,7 +3890,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.19999094625045297,
+      "score": 0.19985364324827953,
       "reactions": [
         {
           "emoji": "👍",
@@ -4754,7 +4762,7 @@
         }
       ],
       "reactors_unique": 4,
-      "score": 0.0892887947343599,
+      "score": 0.08922749386145871,
       "reactions": [
         {
           "emoji": "😂",
@@ -4908,7 +4916,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.006563193253584915,
+      "score": 0.006558687318919083,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -4941,7 +4949,7 @@
         }
       ],
       "reactors_unique": 0,
-      "score": 0.05804715549937099,
+      "score": 0.058007303451730205,
       "reactions": [],
       "comments_count": 19,
       "activity_7d": 0,
@@ -5168,11 +5176,7 @@
       "comments_count": 0,
       "activity_7d": 0,
       "comments": [],
-      "images": [
-        {
-          "url": "./assets/bugs/1561251257249697892/1561251257463742574.webp"
-        }
-      ]
+      "images": []
     },
     {
       "id": "1556288040333221928",
@@ -5215,11 +5219,7 @@
           "reactions": []
         }
       ],
-      "images": [
-        {
-          "url": "./assets/bugs/1556288040333221928/1556288040664567888.webp"
-        }
-      ]
+      "images": []
     },
     {
       "id": "1557440592672202772",
@@ -5249,11 +5249,7 @@
           "reactions": []
         }
       ],
-      "images": [
-        {
-          "url": "./assets/bugs/1557440592672202772/1557440592882049054.webp"
-        }
-      ]
+      "images": []
     },
     {
       "id": "1555573131920547941",
@@ -5292,10 +5288,10 @@
           "text": "all media types are currently hidden, go to display settings and enable the movies to see all the movies you added, then let me know if the issue persists",
           "date": "2026-10-02T19:05:36.701Z",
           "is_team": true,
-          "team_role": "mod",
           "author_key": "Coral Otter",
-          "team_name": "Eli",
-          "reactions": []
+          "reactions": [],
+          "team_role": "mod",
+          "team_name": "Eli"
         },
         {
           "text": "I cannot find enable the movies unfortunately",
@@ -5308,15 +5304,15 @@
           "text": "profile > settings > content & tracking",
           "date": "2026-10-02T19:27:36.278Z",
           "is_team": true,
-          "team_role": "mod",
           "author_key": "Coral Otter",
-          "team_name": "Eli",
           "reactions": [
             {
               "emoji": "👍",
               "count": 1
             }
-          ]
+          ],
+          "team_role": "mod",
+          "team_name": "Eli"
         }
       ],
       "images": []
