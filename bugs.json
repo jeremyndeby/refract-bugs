@@ -1,7 +1,107 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-20T12:50:04.517Z",
+  "generated_at": "2026-12-20T18:20:04.579Z",
   "bugs": [
+    {
+      "id": "1584273650373107835",
+      "title": "Same Poster Displayed for All Seasons on TV Show Pages (Web Version)",
+      "body": "There is a visual bug in the web version of Refract. When viewing a TV show's page, the Seasons section displays the same poster for every season instead of showing each season's individual artwork.",
+      "author_key": "Lilac Wren",
+      "posted_at": "2026-12-20T18:17:52.630Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "🌐 Web"
+      ],
+      "status_tags": [
+        {
+          "tag": "💬 Waiting on user",
+          "applied_at": "2026-12-20T18:18:50.819Z"
+        }
+      ],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": [
+        {
+          "url": "./assets/bugs/1584273650373107835/1584273650889138186.webp"
+        }
+      ]
+    },
+    {
+      "id": "1584232035579330590",
+      "title": "Profile Activity Sheet: Bottom Item Clipped on Scroll",
+      "body": "On the profile activity sheet, when scrolling to the bottom, the last item is cut off and cannot be fully seen. The list doesn't scroll far enough to reveal the complete final card.",
+      "author_key": "Coral Finch",
+      "posted_at": "2026-12-20T15:32:30.890Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "🎨 UI",
+        "⏳ Waiting on us",
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 1,
+      "comments": [
+        {
+          "text": "[identity removed]\nDevice: OPPO K13 Turbo Pro 5G, ColorOS 17 (Android)\nApp version: 1.7.2",
+          "date": "2026-12-20T15:35:00.440Z",
+          "is_team": false,
+          "author_key": "Coral Finch",
+          "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1584232035579330590/1584232035906494464.webp"
+        }
+      ]
+    },
+    {
+      "id": "1584216107244589097",
+      "title": "Overview descriptions not filling full with of screen",
+      "body": "The overview description for series, episodes, and movies don't fill the full width of the overview tab, it only fills about half the width of it e.g. \nhttps://getrefract.app/tv/the-neighborhood-gt489jb9?tab=overview\nhttps://getrefract.app/tv/the-neighborhood-gt489jb9/season/8/episode/7\nhttps://getrefract.app/movie/violent-night-2-gs53x41a",
+      "author_key": "Misty Panda",
+      "posted_at": "2026-12-20T14:29:13.279Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "🎨 UI",
+        "🌐 Web",
+        "⏳ Waiting on us"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 1,
+      "comments": [
+        {
+          "text": "[identity removed]\nDevice: Chrome v158.0.8127.38 Windows 11\nApp version: There is none listed on the site",
+          "date": "2026-12-20T14:42:28.572Z",
+          "is_team": false,
+          "author_key": "Misty Panda",
+          "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1584216107244589097/1584216107630338169.webp"
+        }
+      ]
+    },
     {
       "id": "1583781060938825750",
       "title": "Movie and Series Pages Lag/Freeze/Crash",
@@ -12,26 +112,36 @@
       "resolved_at": null,
       "terminal_attribution": null,
       "tags": [
+        "⏳ Waiting on us",
         "🤖 Android",
         "⚠ Critical",
         "💥 Crash",
         "🐌 Performance"
       ],
-      "status_tags": [
-        {
-          "tag": "💬 Waiting on user",
-          "applied_at": "2026-12-20T11:24:34.134Z"
-        }
-      ],
+      "status_tags": [],
       "reactors_unique": 0,
       "score": 0,
       "reactions": [],
-      "comments_count": 1,
-      "activity_7d": 1,
+      "comments_count": 3,
+      "activity_7d": 3,
       "comments": [
         {
           "text": "Movie and Series Pages Lag/Freeze/Crash",
           "date": "2026-12-19T18:18:57.172Z",
+          "is_team": false,
+          "author_key": "Teal Badger",
+          "reactions": []
+        },
+        {
+          "text": "1. Not every one. From what I've noticed, it seems to do it on media that have hundreds of reviews and comments. For example, I Play Rocky loads without any issues. It has 16 comments and 31 reviews. \n\nSuperman, Avengers Doomsday, Spider-Man Brand New Day all have over 100 comments and reviews and those I'm having issues with. \n\nBut I'm also seeing the same thing happen to the show overview pages of shoes like: A Knight of the Seven Kingdoms, Lost, 24 and those don't have hundreds of reviews or comments.\n\n2. It happens when I open the overview page of most of the titles. I've cleared the cache, reinstalled the app, and restarted my phone. It does the same thing immediately afterwards no matter what I try. \n\n3. It's on standard profile. \n\n4. Yes, with that title and many others. \n\nAnd just to mention this again, I've logged into my girlfriend's account on my phone and going to all the same titles that I had issues with, those issues don't exist. \n\nEvery movie, series, anime that has issues while logged into my account in my Galaxy S26 Ultra with my account, id immediately gone when I log in with her account on my phone.",
+          "date": "2026-12-20T16:04:35.455Z",
+          "is_team": false,
+          "author_key": "Teal Badger",
+          "reactions": []
+        },
+        {
+          "text": "Here is a recording of me opening up Avengers Endgame and I'm scrolling without any issues until it loads the rating then immediately starts becoming choppy and laggy.",
+          "date": "2026-12-20T16:26:13.834Z",
           "is_team": false,
           "author_key": "Teal Badger",
           "reactions": []
@@ -578,7 +688,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.6461954333065,
+      "score": 1.6092599871204971,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 1,
@@ -735,7 +845,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 11.611893413122498,
+      "score": 11.351359058816504,
       "reactions": [
         {
           "emoji": "👍🏽",
@@ -1116,7 +1226,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.2239015781924791,
+      "score": 1.1964410774744725,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 2,
@@ -1230,7 +1340,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.3654499029070082,
+      "score": 1.3348135031283954,
       "reactions": [],
       "comments_count": 8,
       "activity_7d": 2,
@@ -1311,7 +1421,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 9.259617720839039,
+      "score": 9.051861032227613,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1413,7 +1523,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 4.438649378713735,
+      "score": 4.33906005174256,
       "reactions": [
         {
           "emoji": "☝️",
@@ -1534,7 +1644,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.3102949938433074,
+      "score": 0.30333295044614794,
       "reactions": [
         {
           "emoji": "💜",
@@ -1589,7 +1699,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.3512581302271973,
+      "score": 0.34337700292972706,
       "reactions": [
         {
           "emoji": "💜",
@@ -1741,7 +1851,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.6655091087808965,
+      "score": 0.6505771782358706,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1976,10 +2086,10 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.048992049409569,
+      "score": 1.0254559682088757,
       "reactions": [],
       "comments_count": 6,
-      "activity_7d": 6,
+      "activity_7d": 4,
       "comments": [
         {
           "text": "[mention removed]\nPoco X6 Pro, Android 16 (but this also happens on pc)\nRefract v1.7.778-01a2679b | native 1.7.1 (86) | runtime 1.7.1 | state ota-applied",
@@ -2204,7 +2314,7 @@
       "score": 0,
       "reactions": [],
       "comments_count": 2,
-      "activity_7d": 2,
+      "activity_7d": 0,
       "comments": [
         {
           "text": "@[name removed] is the username and I'm using the website",
@@ -2245,7 +2355,7 @@
       "score": 0,
       "reactions": [],
       "comments_count": 2,
-      "activity_7d": 2,
+      "activity_7d": 0,
       "comments": [
         {
           "text": "@[name removed] is the username and I'm using the website",
@@ -2447,7 +2557,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.21380983946832413,
+      "score": 0.20901261936921467,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -2479,7 +2589,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.07727638936611926,
+      "score": 0.07554255031934946,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -2540,7 +2650,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.6084755508902975,
+      "score": 0.5948232739426779,
       "reactions": [
         {
           "emoji": {
@@ -2637,7 +2747,7 @@
         }
       ],
       "reactors_unique": 1,
-      "score": 0.5119996551613847,
+      "score": 0.5005119937769275,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -2965,7 +3075,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.09661523402075439,
+      "score": 0.09444749214471605,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -3000,7 +3110,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.023042031078543208,
+      "score": 0.022525040397061182,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -3039,7 +3149,7 @@
         }
       ],
       "reactors_unique": 6,
-      "score": 0.3307827855554009,
+      "score": 0.3233610605718746,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3142,7 +3252,7 @@
         }
       ],
       "reactors_unique": 1,
-      "score": 1.5598882090207127,
+      "score": 1.5248892254038398,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3363,7 +3473,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.1612617721980667,
+      "score": 0.15764356539930433,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3447,7 +3557,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.34302848088886706,
+      "score": 0.3353320010300397,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3605,7 +3715,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.1490023594204158,
+      "score": 0.14565921527324366,
       "reactions": [
         {
           "emoji": "👍",
@@ -4477,7 +4587,7 @@
         }
       ],
       "reactors_unique": 4,
-      "score": 0.06652421689411696,
+      "score": 0.06503162276862884,
       "reactions": [
         {
           "emoji": "😂",
