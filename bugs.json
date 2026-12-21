@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-21T05:00:07.042Z",
+  "generated_at": "2026-12-21T06:20:04.296Z",
   "bugs": [
     {
       "id": "1584364096353210368",
@@ -327,6 +327,896 @@
         }
       ],
       "images": []
+    },
+    {
+      "id": "1536081567300976790",
+      "title": "Phantom activity in stats",
+      "body": "Hello,\n\nI have this bug where the stats display an activity on dates during which I know I haven't recorded anything.\n\nI started tracking my shows in 2017, and yet colors start to appear in my Activity Stat in 2009, and every year in-between (just a couple each year).\n\nI tried tapping on the colored cases to see what show was under these dates, in case a wrong date slipped in during the TV Time import, but nothing appears (second pic).\n\nI even tried to sort my shows/movies by watch order to see if I can find what is dating back to 2009, but I didn't find anything.\n\nWould you mind checking it out, please ☺️ ?\n\n[identity removed]\nPhone: Samsung S22\nRefract v1.6.707-019fe2bc",
+      "author_key": "Velvet Otter",
+      "posted_at": "2026-08-09T18:39:44.660Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-21T05:21:44.904Z",
+      "terminal_attribution": null,
+      "tags": [
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0.0000210650955643984,
+      "reactions": [],
+      "comments_count": 8,
+      "activity_7d": 0,
+      "comments": [
+        {
+          "text": "Version One UI : 8.5\nVersion Android : 16",
+          "date": "2026-08-17T19:40:08.941Z",
+          "is_team": false,
+          "author_key": "Velvet Otter",
+          "reactions": []
+        },
+        {
+          "text": "I am also facing the same issue\n\nAdditionally In stats the First tracked date is shown as jan 1 1990. Which is false.\n\nThe stats section watch history shows I have tracked something in 1987, which is also false. Can you please check this.\n\nMy id : [mention removed]\nRefract version: Refract v1.6.716-embedded\nPhone : Xiaomi 17 \nOs : Xiaomi hyper os v3.0.304\nAndroid 16",
+          "date": "2026-08-25T05:04:06.911Z",
+          "is_team": false,
+          "author_key": "Lilac Lynx",
+          "reactions": []
+        },
+        {
+          "text": "Hey everyone, ghost activity is being healed today. 🙂",
+          "date": "2026-08-25T08:49:43.040Z",
+          "is_team": true,
+          "team_role": "dev",
+          "author_key": "Lilac Finch",
+          "team_name": "Exooo",
+          "reactions": []
+        },
+        {
+          "text": "Mine is still there",
+          "date": "2026-08-25T14:45:05.959Z",
+          "is_team": false,
+          "author_key": "Lilac Lynx",
+          "reactions": []
+        },
+        {
+          "text": "It still appears for me too",
+          "date": "2026-08-27T11:48:44.216Z",
+          "is_team": false,
+          "author_key": "Velvet Otter",
+          "reactions": []
+        },
+        {
+          "text": "Ah, it's finally showing which episodes are coloring the heatmap. Although, going to the episode lists, it doesn't show the same watch date.\nBut it resolves itself when you unmark the episode as watched, and re-enter the right date 👌",
+          "date": "2026-08-27T12:29:25.715Z",
+          "is_team": false,
+          "author_key": "Velvet Otter",
+          "reactions": []
+        },
+        {
+          "text": "Yes!",
+          "date": "2026-08-27T12:29:49.548Z",
+          "is_team": true,
+          "team_role": "dev",
+          "author_key": "Lilac Finch",
+          "team_name": "Exooo",
+          "reactions": []
+        },
+        {
+          "text": "These are double entries caused by bad data in July imports. I've cleaned the maximum I could which was the ones I was sure that I could clean for you. Then I left the ones where I didn't want to take a risk between removing true data.",
+          "date": "2026-08-27T12:30:55.467Z",
+          "is_team": true,
+          "team_role": "dev",
+          "author_key": "Lilac Finch",
+          "team_name": "Exooo",
+          "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1536081567300976790/1536081567921868840.webp"
+        }
+      ]
+    },
+    {
+      "id": "1536743717786878044",
+      "title": "Activity tab is lacking activities",
+      "body": "What title says, yesterday night I watched 3 episodes, rated them all and comment on the first one, yet the Activity tab only shows 1 episode watched and thats it.\n\n[identity removed]\nDevice: Pixel 9A / Android 16\nRefract version: Refract v1.6.710-019ff08f\n\nHope screenshots helps! 🖖🏼\n\n(and as always, amazing work, thank you <3)",
+      "author_key": "Azure Lynx",
+      "posted_at": "2026-08-11T14:30:53.638Z",
+      "status": "duplicate",
+      "resolved_at": "2026-12-21T05:21:40.543Z",
+      "terminal_attribution": null,
+      "tags": [
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 3,
+      "score": 0.0002889536623964451,
+      "reactions": [
+        {
+          "emoji": "👆",
+          "count": 3
+        }
+      ],
+      "comments_count": 3,
+      "activity_7d": 0,
+      "comments": [
+        {
+          "text": "Update: when you continúe matching a show, the entries get updated in the first one, with the date of the first one...",
+          "date": "2026-08-13T18:31:10.699Z",
+          "is_team": false,
+          "author_key": "Azure Lynx",
+          "reactions": []
+        },
+        {
+          "text": "Thanks a lot! As we want to completely revamp this page idk if I should do it now or later but I have this in mind thanks to you!",
+          "date": "2026-08-15T08:18:09.472Z",
+          "is_team": true,
+          "team_role": "dev",
+          "author_key": "Ochre Fox",
+          "team_name": "Exooo",
+          "reactions": [
+            {
+              "emoji": "💜",
+              "count": 2
+            },
+            {
+              "emoji": "🔥",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "text": "yes, still happening",
+          "date": "2026-09-18T20:54:21.445Z",
+          "is_team": false,
+          "author_key": "Azure Lynx",
+          "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1536743717786878044/1536743718202376232.webp"
+        }
+      ]
+    },
+    {
+      "id": "1536437341412130967",
+      "title": "Wrong date is shown in season page when marking as watched",
+      "body": "When marking a episode as watched it always shows 4 June 2026 as date instead of the current date. After some time the correct time is being shown on the season page\n\niOS 26.5\nUsername [name removed]\nVersion 1.6.708",
+      "author_key": "Golden Seal",
+      "posted_at": "2026-08-10T18:13:27.818Z",
+      "status": "duplicate",
+      "resolved_at": "2026-12-21T05:20:02.511Z",
+      "terminal_attribution": null,
+      "tags": [
+        "🎨 UI",
+        "📱 iOS"
+      ],
+      "status_tags": [],
+      "reactors_unique": 1,
+      "score": 0.0000020032487667065837,
+      "reactions": [
+        {
+          "emoji": "🤔",
+          "count": 1
+        }
+      ],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": []
+    },
+    {
+      "id": "1533403497851256872",
+      "title": "Unable to set Last watched date",
+      "body": "Some shows have an unknown last watch date, when I try update them to the last date I did watch it it gives an error message:\n`watchedAt cannot be before the item's release date`\nThe example show is Lioness. If I try set the watched date to before, on, or after the 12th of December I still get the same error message. It is hidden behind the Pick a date dialog box so you don't see it if you don't close that box fast enough.\n\n[identity removed]\nDevice: Samsung A71 Android 13\nApp version: 1.6.703-019fbeb7",
+      "author_key": "Velvet Finch",
+      "posted_at": "2026-08-02T09:18:03.147Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-21T05:20:01.253Z",
+      "terminal_attribution": null,
+      "tags": [
+        "🎨 UI",
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": [
+        {
+          "url": "./assets/bugs/1533403497851256872/1533403498555637890.webp"
+        }
+      ]
+    },
+    {
+      "id": "1534283828909178911",
+      "title": "Freeze after manually adding watched episodes - issue on iOS (latest version)",
+      "body": "I believe the video is quite clear, but if it’s not, feel free to ping me for clarification. I hope this helps!",
+      "author_key": "Ochre Badger",
+      "posted_at": "2026-08-04T19:36:10.427Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-21T05:19:56.709Z",
+      "terminal_attribution": null,
+      "tags": [
+        "📱 iOS",
+        "🐌 Performance"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": []
+    },
+    {
+      "id": "1537219217986949230",
+      "title": "Stats are counting the entire show even if we watch only last season",
+      "body": "Hello, my stats are bugged, and I finally found why\nI have one tv shows, I watched only last seasons, s31 s32 and s33, so it says TV show up to date, but the full show is marked at up to date with the date of the finale of s33, but I didn't watched s1 to s30, not marked watched, but count as watched in my stats for the month of the finale of s33 \nI'm not sure it's really clear\n\nFor example koh lanta \n\n[identity removed]\nAndroid 16, one ui 8.5, Refract v1.6.711-019ff4cb",
+      "author_key": "Lilac Robin",
+      "posted_at": "2026-08-12T22:00:21.720Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-21T05:19:52.880Z",
+      "terminal_attribution": null,
+      "tags": [
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 4,
+      "activity_7d": 0,
+      "comments": [
+        {
+          "text": "For example, s3 : \nEpisode 1, not marked as watched, but on the episode page, marked as watched",
+          "date": "2026-09-01T16:58:42.951Z",
+          "is_team": false,
+          "author_key": "Lilac Robin",
+          "reactions": []
+        },
+        {
+          "text": "Same for all seasons not watched",
+          "date": "2026-09-01T16:59:18.798Z",
+          "is_team": false,
+          "author_key": "Lilac Robin",
+          "reactions": []
+        },
+        {
+          "text": "And it seems that, because I watched the last season, it marked the series as \"up to date\" and counted every seasons before",
+          "date": "2026-09-01T16:59:48.819Z",
+          "is_team": false,
+          "author_key": "Lilac Robin",
+          "reactions": []
+        },
+        {
+          "text": "Because 23 of June is the date I watched the last episode of s33 of the tv show",
+          "date": "2026-09-01T17:00:34.468Z",
+          "is_team": false,
+          "author_key": "Lilac Robin",
+          "reactions": []
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "1533761791279104080",
+      "title": "Watched On date doesn't get updated for the show itself after updating for episodes",
+      "body": "I added a show i already watched years ago as set completed. After marking it as set completed i updated each episode watch date . \nAfter updating all of the episodes date show should update its watched on date same as the last episode watched date but it doesn't update that.\n\nCheck the image i have added , The show should auto update its watched date as the last episode watched date",
+      "author_key": "Amber Lynx",
+      "posted_at": "2026-08-03T09:01:46.957Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-21T05:19:51.637Z",
+      "terminal_attribution": null,
+      "tags": [
+        "General"
+      ],
+      "status_tags": [],
+      "reactors_unique": 4,
+      "score": 0.0000176991606202739,
+      "reactions": [
+        {
+          "emoji": "🛠️",
+          "count": 3
+        },
+        {
+          "emoji": "👆🏾",
+          "count": 2
+        }
+      ],
+      "comments_count": 2,
+      "activity_7d": 0,
+      "comments": [
+        {
+          "text": "I watched last episode of season 1 of Spider Noir yesterday. So, the watch date of the series should also have been 3rd August. However, the watch date of series is currently showing 'Date Unknown' which is incorrect. \n\n[identity removed]\nDevice and OS version: Pixel 7 - Android 17 - CP41.260701.005\nApp Version - v1.6.704-019fcb71",
+          "date": "2026-08-04T17:37:47.471Z",
+          "is_team": false,
+          "author_key": "Misty Tern",
+          "reactions": [
+            {
+              "emoji": "👍",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "text": "I have the same issue. Episodes watch dates that I input myself after correcting imports are correct but the season and show will show up in my most recent activity. Didn't mark these today so other os and app versions probably. Examples are Elite short stories, Borgen - power and glory, monster the menendez brothers.\n\n[identity removed]\nDevice and OS version : Pixel 8 - Android 17 - CP2A.260705.006\nApp version: v1.6.710-019ff08f",
+          "date": "2026-08-11T18:17:35.971Z",
+          "is_team": false,
+          "author_key": "Azure Otter",
+          "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1533761791279104080/1533761791753195530.webp"
+        }
+      ]
+    },
+    {
+      "id": "1534317754314653706",
+      "title": "Attempting to mark a future episode as watched marks s1e1 as watched instead",
+      "body": "If you go to the upcoming section and scroll to an episode that hasn't aired yet and long press on the episode, options appear, one of those options are \"Mark Episode as Watched\". If you do that it actually marks S1E1 of that show as watched. Obviously it shouldn't be marking anything as watched since that episode hasn't aired yet. Ideally it wouldn't even show the option to mark the episode as watched.\n\n[identity removed]\nDevice: Samsung A71 Android 13\nApp version: 1.6.704-019fcb71",
+      "author_key": "Ochre Badger",
+      "posted_at": "2026-08-04T21:50:58.874Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-21T05:19:45.103Z",
+      "terminal_attribution": null,
+      "tags": [
+        "🎨 UI",
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0.00006181306213701789,
+      "reactions": [],
+      "comments_count": 5,
+      "activity_7d": 0,
+      "comments": [
+        {
+          "text": "I'm also getting this, although I argue it should be an option - in my case, the app thinks the episode hasn't aired yet even though it has, and I have watched it, so I did intend to mark it as watched, but then ran into this bug.\n\nAndroid 17, Pixel 9 Pro XL, Refract v1.6.718-01a051ec \n(Show was Vigil)",
+          "date": "2026-08-30T19:44:24.041Z",
+          "is_team": false,
+          "author_key": "Sage Seal",
+          "reactions": []
+        },
+        {
+          "text": "which season and episode did you intend to mark as watched?",
+          "date": "2026-08-30T21:20:03.255Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Velvet Tern",
+          "team_name": "Eli",
+          "reactions": []
+        },
+        {
+          "text": "This isn't related to the issue I mentioned",
+          "date": "2026-08-31T10:53:23.461Z",
+          "is_team": false,
+          "author_key": "Ochre Badger",
+          "reactions": []
+        },
+        {
+          "text": "It was Vigil S3 E2 (\nhttps://getrefract.app/episode/126167/3/2 )",
+          "date": "2026-09-03T22:28:43.591Z",
+          "is_team": false,
+          "author_key": "Sage Seal",
+          "reactions": []
+        },
+        {
+          "text": "That is a different issue to what I was mentioning",
+          "date": "2026-09-07T09:24:14.755Z",
+          "is_team": false,
+          "author_key": "Ochre Badger",
+          "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1534317754314653706/1534317754671173733.webp"
+        }
+      ]
+    },
+    {
+      "id": "1533624855142862848",
+      "title": "Watch date wrong on newly marked episode",
+      "body": "I mark an episode as watched, it says watch date unknown, but then settles on yesterday being the watch date when I just marked it now",
+      "author_key": "Sage Otter",
+      "posted_at": "2026-08-02T23:57:38.838Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-21T05:19:41.262Z",
+      "terminal_attribution": null,
+      "tags": [
+        "📱 iOS"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 0,
+      "comments": [
+        {
+          "text": "And yes, I have it marked as for today",
+          "date": "2026-08-03T00:07:12.766Z",
+          "is_team": false,
+          "author_key": "Sage Otter",
+          "reactions": []
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "1534912894548967535",
+      "title": "“Unknown Date” Default Doesn't Work",
+      "body": "In the settings, I set the default to “Unknown Date,” but when I mark a movie as ‘Watch’ using this option, it automatically sets the date to today's date. I have to click on today's date again to select it and then change it to “Unknown Date.”\nAdditionally : for TV series, if I mark the entire series as “Watchlist” at once, the series page shows today’s date (or a random date, like with Black Clover, I redid all the tests and screenshots today; did it keep the old date because I redid them ?). I correct it to “unknown date” (like movies), and if I then go to the page for the first episode of the first season, sometimes the “Mark as Watched” button is still available (even though the series is marked as complete in the stats and collection), and if I click it, it sets the date to today. (By the way, I just went back to some series I marked several days ago; they’re listed as “unknown date” in the stats, but they show August 3.)\n\nAlso, I just noticed, as you can see, I don’t have any series marked with a specific date, and I’ve selected “Unknown Date.” When I go to *Miraculous*, which I marked a few days ago, it shows “Last episode 3 days ago” (by the way, the translation is missing).\n\n[identity removed]\nPhone : Redmi Note 13 5G, HyperOS 3.0.5.0, Android Version 15\nRefract version : 1.6.704-embedded\n\nI’ve already downloaded the latest version available on the Play Store (1.6.2)\n\n(I wasn't able to reproduce the bug from the first episode of the series in unknown date because I encountered it when I was doing a lot of marking.)",
+      "author_key": "Lilac Badger",
+      "posted_at": "2026-08-06T13:15:51.363Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-21T05:19:23.781Z",
+      "terminal_attribution": null,
+      "tags": [
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0.00008671212313436374,
+      "reactions": [],
+      "comments_count": 4,
+      "activity_7d": 0,
+      "comments": [
+        {
+          "text": "I can't even give the correct version number for Refract... sorry... it's actually 1.6.704, not 1.6.705 😭",
+          "date": "2026-08-06T15:41:45.893Z",
+          "is_team": false,
+          "author_key": "Lilac Badger",
+          "reactions": []
+        },
+        {
+          "text": "Not working for me as well, but it was a few version ago. Current with issue is 1.6.713",
+          "date": "2026-08-15T12:29:46.129Z",
+          "is_team": false,
+          "author_key": "Ochre Wren",
+          "reactions": [
+            {
+              "emoji": "💜",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "text": "Movies also mark the current date, even with the default \"Unknown Date\" option set on settings. Android 16.0.9 on Refract 1.6.716",
+          "date": "2026-08-22T11:13:44.547Z",
+          "is_team": false,
+          "author_key": "Coral Panda",
+          "reactions": [
+            {
+              "emoji": "💜",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "text": "My setting is set to “Unknown date” but wherever I try to make several episodes at once it defaults to “Today” and I have to change it manually. I’m using iOS 26.6, Refract v1.6.718-01a04235.",
+          "date": "2026-08-30T17:10:06.564Z",
+          "is_team": false,
+          "author_key": "Lilac Wren",
+          "reactions": [
+            {
+              "emoji": "💜",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1534912894548967535/1534912895194763424.webp"
+        }
+      ]
+    },
+    {
+      "id": "1536435560762179694",
+      "title": "Unwatched episode show as watched on episode page",
+      "body": "Unwatched episode show as such on the season page, when opening a page they always show as watched with a date of 4 June 2026\n\niOS 26.5\nUsername [name removed]\nVersion 1.6.708",
+      "author_key": "Misty Seal",
+      "posted_at": "2026-08-10T18:06:23.278Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-21T05:19:17.440Z",
+      "terminal_attribution": null,
+      "tags": [
+        "🎨 UI",
+        "📱 iOS"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": []
+    },
+    {
+      "id": "1535379578720096326",
+      "title": "My comments section glitch",
+      "body": "I pinned a video below\nBasically when I want to look through my comments they start jumping uncontrollably on the screen",
+      "author_key": "Ivory Badger",
+      "posted_at": "2026-08-07T20:10:17.540Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-21T05:19:07.762Z",
+      "terminal_attribution": null,
+      "tags": [
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 0,
+      "comments": [
+        {
+          "text": "same issue \n[mention removed] on refract, OnePlus Ace 3 Android 14, Refract v. 1.6.2\nI just opened my comments section and it started",
+          "date": "2026-08-07T20:15:24.526Z",
+          "is_team": false,
+          "author_key": "Ivory Badger",
+          "reactions": []
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "1536174959322202242",
+      "title": "autolist generation genre filters not functioning as expected or intended",
+      "body": "Filtering by sci-fi tvshows finds zero titles in my library. Likewise most of the other tv show genre filters also yield zero results as well. Movies seem to display properly, it appears to only affect tv shows. \n\nGenre filtering/sorting for tv shows in profile—>stats—>genre also appears to be non functional. \n\n[identity removed]\nDevice: iPhone 13mini \nOS: iOS 26.6 (23G71)\nApp version: Refract v1.6.707-019fe0a7",
+      "author_key": "Sage Sparrow",
+      "posted_at": "2026-08-10T00:50:51.053Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-21T05:18:58.590Z",
+      "terminal_attribution": null,
+      "tags": [
+        "🎨 UI",
+        "📱 iOS",
+        "🐌 Performance"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 6,
+      "activity_7d": 0,
+      "comments": [
+        {
+          "text": "I'm checking and the issue is that movies uses `Sci-Fi` while TV Shows uses `Sci-Fi & Fantasy`. Same for `Action/Adventure`.\nThat's why you do not have any TV Show in your smart list.\n\nWe need to revisit that i.e. \"genre normalization between movies and tvshow\" cc Exooo J\nOr doing something like:\n```\nconst CANONICAL_TO_STORED: Record<string, string[]> = {\n 'Sci-Fi': ['Sci-Fi', 'Science Fiction', 'Sci-Fi & Fantasy'],\n Fantasy: ['Fantasy', 'Sci-Fi & Fantasy'],\n Action: ['Action', 'Action & Adventure'],\n Adventure: ['Adventure', 'Action & Adventure'],\n War: ['War', 'War & Politics'],\n History: ['History', 'Historical'],\n};\n```",
+          "date": "2026-08-10T01:29:38.362Z",
+          "is_team": true,
+          "team_role": "dev",
+          "author_key": "Azure Badger",
+          "team_name": "Boulet",
+          "reactions": []
+        },
+        {
+          "text": "Agree. Fyi should be fixed in RMDB",
+          "date": "2026-08-10T08:17:40.992Z",
+          "is_team": true,
+          "team_role": "dev",
+          "author_key": "Coral Otter",
+          "team_name": "J",
+          "reactions": [
+            {
+              "emoji": "💜",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "text": "Seems to be filtering things now, but I am noticing titles which I would say are purely fantasy, sneaking their way into a purely sci-fi list. For example, The Sandman and Sweet tooth. \n\nAlso, is it possible to have genre labels on a tv show or movies content description page, maybe under the title by the year or something? Just a thought.",
+          "date": "2026-08-10T12:25:58.125Z",
+          "is_team": false,
+          "author_key": "Sage Sparrow",
+          "reactions": []
+        },
+        {
+          "text": "Might also be pretty cool if the auto lists could be made public, and allowed for granular title removal of media to refine those AI auto generated lists in a customized fashion after they’ve been created.",
+          "date": "2026-08-10T12:28:17.562Z",
+          "is_team": false,
+          "author_key": "Sage Sparrow",
+          "reactions": []
+        },
+        {
+          "text": "Thanks for all the support and hard work!",
+          "date": "2026-08-10T12:28:48.274Z",
+          "is_team": false,
+          "author_key": "Sage Sparrow",
+          "reactions": []
+        },
+        {
+          "text": "yes this has been suggested :)",
+          "date": "2026-08-10T12:30:36.822Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Velvet Robin",
+          "team_name": "Eli",
+          "reactions": []
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "1534916709155082373",
+      "title": "Time Statistics Display Bug on the Profile",
+      "body": "In the time stats, I don’t see any bars for days or months for series and anime, since everything is listed as “Date Unknown.” I’m not sure when this started, but I do see bars for hours, which doesn’t make sense (I can’t have watched nothing on any given day of the week but have watched something during certain hours). I don’t have any titles viewed by year—nothing at all—and, by the way, it says I’m at 0.1 titles per week when I should be at 0.\n\n[identity removed]\nPhone : Redmi Note 13 5G, HyperOS 3.0.5.0, Android Version 15\nRefract version : 1.6.704-embedded\n\nI’ve already downloaded the latest version available on the Play Store (1.6.2)",
+      "author_key": "Lilac Tern",
+      "posted_at": "2026-08-06T13:31:00.836Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-21T05:18:53.210Z",
+      "terminal_attribution": null,
+      "tags": [
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 4,
+      "activity_7d": 0,
+      "comments": [
+        {
+          "text": "I'd like to add one more thing: I deleted the viewing history of the series and anime I've watched to see if the bars would still appear, and they do, so I have no idea which shows they're from!",
+          "date": "2026-08-08T10:43:31.086Z",
+          "is_team": false,
+          "author_key": "Lilac Tern",
+          "reactions": []
+        },
+        {
+          "text": "Okay, I tested it on another account by deleting the library, and all the stats remained... so deleting the library no longer affects the stats...",
+          "date": "2026-08-08T15:37:37.410Z",
+          "is_team": false,
+          "author_key": "Lilac Tern",
+          "reactions": []
+        },
+        {
+          "text": "when you add a TV show or movie, you first enter a date and then you can specify “date unknown,” it keeps the time you added it...",
+          "date": "2026-08-10T10:27:12.688Z",
+          "is_team": false,
+          "author_key": "Lilac Tern",
+          "reactions": []
+        },
+        {
+          "text": "It seems to have disappeared, from what I've been able to test 🤔",
+          "date": "2026-09-12T08:54:59.334Z",
+          "is_team": false,
+          "author_key": "Lilac Tern",
+          "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1534916709155082373/1534916710321229915.webp"
+        }
+      ]
+    },
+    {
+      "id": "1534319439988916385",
+      "title": "Import",
+      "body": "After import the app shows that some of the TV shows and 250 movies have not been identified. There should be a section where it can show and we can click on it and it searches Normally again and just match it with the proper title automatically.",
+      "author_key": "Golden Tern",
+      "posted_at": "2026-08-04T21:57:40.770Z",
+      "status": "off_topic",
+      "resolved_at": "2026-12-21T05:18:01.191Z",
+      "terminal_attribution": null,
+      "tags": [
+        "🔗 Import"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 0,
+      "comments": [
+        {
+          "text": "[mention removed]\n\nOnePlus Nord 4, android os 16\n\nApp version v1.6.704-019fcb71",
+          "date": "2026-08-04T22:07:41.311Z",
+          "is_team": false,
+          "author_key": "Golden Tern",
+          "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1534319439988916385/1534319440273870998.webp"
+        }
+      ]
+    },
+    {
+      "id": "1535948269862264842",
+      "title": "Watch / Unwatched flag keeps changing",
+      "body": "Hi, I’ve noticed with one show (I’m not sure if it happens with more, but I’m gonna keep an eye in case it does) that the watch /unwatched flag keeps changing pretty randomly. For instance, S4 I’m up to date, but when I go there it appears watched only ep. 11 and 12, then I switch to S3 and back to S4 (without clicking watched to any other S4 episode) and it shows the episodes from 1-10 and 12 watched, missing 11. To reiterate , the only thing I did between 1st and 2nd screenshot was to move from S4 to S3 and back again to S4. \n\nI’ve checked on search and I couldn’t find the same or similar issue.\n\nRefract: [mention removed]\nIphone 16e iOS 26.6 \nRefract v1.6.707-019fe2c0\n\nThanks in advance!",
+      "author_key": "Lilac Finch",
+      "posted_at": "2026-08-09T09:50:04.074Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-21T05:17:56.838Z",
+      "terminal_attribution": null,
+      "tags": [
+        "🎨 UI",
+        "📱 iOS",
+        "🐌 Performance"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0.0009418996446465332,
+      "reactions": [],
+      "comments_count": 4,
+      "activity_7d": 0,
+      "comments": [
+        {
+          "text": "iPhone 16e",
+          "date": "2026-08-09T16:56:52.108Z",
+          "is_team": false,
+          "author_key": "Lilac Finch",
+          "reactions": []
+        },
+        {
+          "text": "Sometimes I have to scroll down and then the episodes I've watched are suddenly correct",
+          "date": "2026-09-20T00:27:52.995Z",
+          "is_team": false,
+          "author_key": "Amber Tern",
+          "reactions": []
+        },
+        {
+          "text": "I logged a bug for this as it is still happening, and was suggested this thread as a match. Just forwarding my thread for another example.",
+          "date": "2026-09-27T21:32:45.138Z",
+          "is_team": false,
+          "author_key": "Velvet Robin",
+          "reactions": []
+        },
+        {
+          "text": "Just tested this, and this also works for me, probably some state refresh that happens by scrolling to the bottom.",
+          "date": "2026-09-27T21:34:30.614Z",
+          "is_team": false,
+          "author_key": "Velvet Robin",
+          "reactions": [
+            {
+              "emoji": "👍",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1535948269862264842/1535948270331887656.webp"
+        }
+      ]
+    },
+    {
+      "id": "1535916585032622120",
+      "title": "Can't change some watchdate",
+      "body": "Hi, I can’t change these watchdate.. I’ve tried removing the viewing date and re-entering the correct one, but it always shown the wrong watchdate. I’ve also tried entering a today’s date (that worked) and then the correct watchdate, but nothing, it’s stuck on these wrong date. \nThe correct watchdate should be:\nLost 29 May 2022\nThe mentalist 4 nov 2015\n\nMy device is on android 16. \nRefract version v1.6.707-019fe2bc\nRefract username [mention removed]\nAnyone can help me?\nThanks in Advance",
+      "author_key": "Velvet Tern",
+      "posted_at": "2026-08-09T07:44:09.822Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-21T05:17:29.930Z",
+      "terminal_attribution": null,
+      "tags": [
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 5,
+      "activity_7d": 0,
+      "comments": [
+        {
+          "text": "Samsung Galaxy s23",
+          "date": "2026-08-09T15:16:39.746Z",
+          "is_team": false,
+          "author_key": "Velvet Tern",
+          "reactions": []
+        },
+        {
+          "text": "do these dates match the watched dates of the last episodes?",
+          "date": "2026-08-09T15:28:09.103Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Amber Tern",
+          "team_name": "Eli",
+          "reactions": []
+        },
+        {
+          "text": "Yes. For example all the episodes from the mentalist have 2015 as a year, but the general watchdate is 2021 😅",
+          "date": "2026-08-09T15:28:51.216Z",
+          "is_team": false,
+          "author_key": "Velvet Tern",
+          "reactions": []
+        },
+        {
+          "text": "I can't set the last episode watched dates as seen dates for the shows",
+          "date": "2026-08-09T15:31:45.744Z",
+          "is_team": false,
+          "author_key": "Velvet Tern",
+          "reactions": []
+        },
+        {
+          "text": "Yes, The problem still exist",
+          "date": "2026-09-09T06:26:34.734Z",
+          "is_team": false,
+          "author_key": "Velvet Tern",
+          "reactions": [
+            {
+              "emoji": "👍",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1535916585032622120/1535916585422950450.webp"
+        }
+      ]
+    },
+    {
+      "id": "1541536969320960080",
+      "title": "I imported data from TV TIME and now I can't see the results (what wasn't imported for example)",
+      "body": "I imported data from TV TIME and now I can't see the results (what wasn't imported for example).\nLetterboxd was imported aswell - here the history is visible",
+      "author_key": "Misty Wren",
+      "posted_at": "2026-08-24T19:57:33.858Z",
+      "status": "duplicate",
+      "resolved_at": "2026-12-21T05:16:23.574Z",
+      "terminal_attribution": null,
+      "tags": [
+        "🔗 Import"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": []
+    },
+    {
+      "id": "1538670168564301834",
+      "title": "Series moved to Plan to Watch incorrectly shows amount of chapters watched",
+      "body": "Hi everyone, I'm a Time Out user 😛 meaning lot of my series has been imported from TV Time.\n\nI'm [mention removed] in the app\nRefract v1.6.713-01a001cf\nAndroid motorola edge 50 fusion\nAndroid Version 16\n\nGot some series Paused (On Hold) or Dropped and when moving one to Plan to Watch (Watchlist) appears as never saw any episodes.\n\nBut if I mark one of them, or a season it automatically updates all the one I watched.\n\nExample I had Snowpiercer in Plan to Watch.\nWhen I Marked S1 completed, it automatically fills S2 and S3 (because was there where I left in the past) and is not appearing in my activity journal because seems to be updated something in the backend.\n\nAnother example, I know I watched several seasons of Silicon Valley, here is an image showing like I never saw anything.\nAnd after marking I saw Episode 1 Season 1 is automatically updating from where I left before\n\nThis is the same with several of the plan to watch series I have in that least that I know I watched at least lot of episodes / seasons",
+      "author_key": "Golden Tern",
+      "posted_at": "2026-08-16T22:05:55.295Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-21T05:16:19.062Z",
+      "terminal_attribution": null,
+      "tags": [
+        "🔗 Import"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 0,
+      "comments": [
+        {
+          "text": "Seems that those are not the same issue\n\nI'm [mention removed] in the app\nRefract v1.6.713-01a001cf\nAndroid motorola edge 50 fusion\nAndroid Version 16",
+          "date": "2026-08-17T00:04:48.326Z",
+          "is_team": false,
+          "author_key": "Golden Tern",
+          "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1538670168564301834/1538670169206038669.webp"
+        }
+      ]
     },
     {
       "id": "1584188412066406450",
@@ -867,7 +1757,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.5399689754616004,
+      "score": 1.53152542641093,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 1,
@@ -1024,7 +1914,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 10.862595801677317,
+      "score": 10.803036900212062,
       "reactions": [
         {
           "emoji": "👍🏽",
@@ -1405,7 +2295,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.1449250929151302,
+      "score": 1.1386475436038044,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 2,
@@ -1519,7 +2409,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.2773395220762602,
+      "score": 1.2703359531207379,
       "reactions": [],
       "comments_count": 8,
       "activity_7d": 2,
@@ -1600,7 +2490,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 8.662108839705205,
+      "score": 8.61461506415796,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1702,7 +2592,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 4.152230165310148,
+      "score": 4.129463759214233,
       "reactions": [
         {
           "emoji": "☝️",
@@ -1823,7 +2713,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.2902721354292405,
+      "score": 0.2886805923185717,
       "reactions": [
         {
           "emoji": "💜",
@@ -1878,7 +2768,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.3285919836638382,
+      "score": 0.32679033533459756,
       "reactions": [
         {
           "emoji": "💜",
@@ -2030,7 +2920,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.6225648301983011,
+      "score": 0.6191513480017354,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -2265,7 +3155,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.9813022068418343,
+      "score": 0.9759217911003312,
       "reactions": [],
       "comments_count": 6,
       "activity_7d": 0,
@@ -2736,7 +3626,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.2000130195770871,
+      "score": 0.19891636128819812,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -2768,7 +3658,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0722898628873535,
+      "score": 0.07189350230289909,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -2829,7 +3719,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.5692115600247208,
+      "score": 0.5660906103147848,
       "reactions": [
         {
           "emoji": {
@@ -2898,10 +3788,10 @@
           "text": "https://discord.com/channels/1490347491151970366/1574044425276100610",
           "date": "2026-11-28T20:16:26.971Z",
           "is_team": true,
-          "team_role": "mod",
           "author_key": "Ivory Tern",
-          "team_name": "Eli",
-          "reactions": []
+          "reactions": [],
+          "team_role": "mod",
+          "team_name": "Eli"
         }
       ],
       "images": []
@@ -2940,10 +3830,10 @@
           "text": "Update 752 - Bugs",
           "date": "2026-11-01T11:46:14.007Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Silver Robin",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "[name removed]\niOS 26.6.2\nRefract v1.6.752-01a196e8 | native 1.6.5 (28) | runtime 1.6.5 | state ota-applied\n\nnot possible to comment on these kind of posts, it opens the entry card and not the text input area of the comment section.",
@@ -3083,15 +3973,15 @@
           "text": "it is new and expected :) just a little hint haha",
           "date": "2026-11-02T04:24:54.167Z",
           "is_team": true,
-          "team_role": "mod",
           "author_key": "Ivory Robin",
-          "team_name": "Eli",
           "reactions": [
             {
               "emoji": "🤘",
               "count": 1
             }
-          ]
+          ],
+          "team_role": "mod",
+          "team_name": "Eli"
         },
         {
           "text": "i'm having Some success with refreshing the fyp, it works sometimes. also i think i see the tiniest little edge of a loading icon? but it's mostly covered by the for you and following tabs!",
@@ -3232,11 +4122,7 @@
           "reactions": []
         }
       ],
-      "images": [
-        {
-          "url": "./assets/bugs/1566415896677843055/1566415896946282628.webp"
-        }
-      ]
+      "images": []
     },
     {
       "id": "1566425609335476254",
@@ -3267,11 +4153,7 @@
           "reactions": []
         }
       ],
-      "images": [
-        {
-          "url": "./assets/bugs/1566425609335476254/1566425609717030993.webp"
-        }
-      ]
+      "images": []
     },
     {
       "id": "1565036432253263914",
@@ -3302,11 +4184,7 @@
           "reactions": []
         }
       ],
-      "images": [
-        {
-          "url": "./assets/bugs/1565036432253263914/1565036433671065692.webp"
-        }
-      ]
+      "images": []
     },
     {
       "id": "1509862504048885851",
@@ -3342,15 +4220,15 @@
           "text": "It doesn’t move to ‘Watching’ for me. Marking an older episode still leaves it in ‘Up to Date’ - and missing from Continue as you say.",
           "date": "2026-05-29T10:19:56.823Z",
           "is_team": true,
-          "team_role": "mod",
           "author_key": "Lilac Sparrow",
-          "team_name": "Sage",
           "reactions": [
             {
               "emoji": "👍",
               "count": 1
             }
-          ]
+          ],
+          "team_role": "mod",
+          "team_name": "Sage"
         },
         {
           "text": "My example moved to Watching (I just picked a random show I don’t watch for the test, though)",
@@ -3363,29 +4241,29 @@
           "text": "Here is the issue.\n\nEven if you mark **only** the most recent episode of a show as watched, it will move to ‘Up to Date’. And if you try to go back and watch any previous episodes, the status does not change and it does not populate in your Continue section.\n\nI understand that not everybody wants old episodes in their Continue section. However there are many different shows that might be watched out of order and I think this needs catering to - right now the UX for tracking out-of-order seasons/episodes is not good.\n\nGrainy video because I had to compress it but hopefully it conveys the issue.",
           "date": "2026-05-29T17:49:33.586Z",
           "is_team": true,
-          "team_role": "mod",
           "author_key": "Lilac Sparrow",
-          "team_name": "Sage",
           "reactions": [
             {
               "emoji": "👍",
               "count": 1
             }
-          ]
+          ],
+          "team_role": "mod",
+          "team_name": "Sage"
         },
         {
           "text": "I’m reviving this because I really hope it can be fixed 🥹 Exooo 🙏",
           "date": "2026-08-04T07:59:29.600Z",
           "is_team": true,
-          "team_role": "mod",
           "author_key": "Lilac Sparrow",
-          "team_name": "Sage",
           "reactions": [
             {
               "emoji": "💜",
               "count": 1
             }
-          ]
+          ],
+          "team_role": "mod",
+          "team_name": "Sage"
         },
         {
           "text": "Certainly a plus one for getting this fixed 🤞",
@@ -3485,10 +4363,10 @@
           "text": "https://discord.com/channels/1490347491151970366/1557455379045285962/1557499731951751258",
           "date": "2026-10-18T17:54:56.911Z",
           "is_team": true,
-          "team_role": "mod",
           "author_key": "Amber Seal",
-          "team_name": "Ago",
-          "reactions": []
+          "reactions": [],
+          "team_role": "mod",
+          "team_name": "Ago"
         },
         {
           "text": "Having the same \"tap and nothing opens\" glitch as others in addition to it cutting off at the bottom oddly",
@@ -3527,15 +4405,15 @@
           "text": "My feedback was only about the size of the widget not being fully covered by the widget itself 😅\nI'll let the others answer about the \"tap and nothing opens\"",
           "date": "2026-10-24T17:03:55.793Z",
           "is_team": true,
-          "team_role": "mod",
           "author_key": "Amber Seal",
-          "team_name": "Ago",
           "reactions": [
             {
               "emoji": "💯",
               "count": 1
             }
-          ]
+          ],
+          "team_role": "mod",
+          "team_name": "Ago"
         },
         {
           "text": "Alas, it is still happening. Refract v1.6.750-01a16dac | native 1.6.5 (74) | runtime 1.6.5 | state ota-applied",
@@ -3629,11 +4507,7 @@
           "reactions": []
         }
       ],
-      "images": [
-        {
-          "url": "./assets/bugs/1561354065127018496/1561354065382739968.webp"
-        }
-      ]
+      "images": []
     },
     {
       "id": "1557455379045285962",
@@ -3687,10 +4561,10 @@
           "text": "Adding a case here:\n[identity removed]\nDevice: Moto g84\nandroid: 15\nRefract v1.6.741-01a11748 | native 1.6.5 (74) | runtime 1.6.5 | state ota-applied",
           "date": "2026-10-07T21:07:53.043Z",
           "is_team": true,
-          "team_role": "mod",
           "author_key": "Ivory Lynx",
-          "team_name": "Ago",
-          "reactions": []
+          "reactions": [],
+          "team_role": "mod",
+          "team_name": "Ago"
         },
         {
           "text": "same here\n\n[identity removed]\ndevice: Poco X5 \nandroid version: 15\napp version: Refract v1.6.741-01a11748 | native 1.6.5 (74) | runtime 1.6.5 | state ota-applied",
@@ -3714,11 +4588,7 @@
           "reactions": []
         }
       ],
-      "images": [
-        {
-          "url": "./assets/bugs/1557455379045285962/1557455379582025798.webp"
-        }
-      ]
+      "images": []
     },
     {
       "id": "1557438639187828757",
@@ -3848,11 +4718,7 @@
       "comments_count": 0,
       "activity_7d": 0,
       "comments": [],
-      "images": [
-        {
-          "url": "./assets/bugs/1573101027790422066/1573101028159655936.webp"
-        }
-      ]
+      "images": []
     },
     {
       "id": "1570472260593000588",
@@ -3922,10 +4788,10 @@
           "text": "o/\nWhere are you based/from?",
           "date": "2026-07-28T20:46:33.537Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Ivory Finch",
-          "team_name": "Boulet",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Boulet"
         },
         {
           "text": "Brasil",
@@ -3943,10 +4809,10 @@
           "text": "What's your geek/technical/dev skills? To know to which extend I ask/assume things 😄",
           "date": "2026-07-28T20:48:27.499Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Ivory Finch",
-          "team_name": "Boulet",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Boulet"
         },
         {
           "text": "Well I'm a bit tech savy, rooted androids in the past, run Linux on my desktop, ocasional bash scripting.",
@@ -3959,10 +4825,10 @@
           "text": "Awesome, will be way easier ! 😄\nOn the screenshot you shared the error is related to the authentication system, is it always this message or sometimes it's also other connection error with other error messages?\nBecause for the auth, we use clerk so it's not even on Refract infra but we could check",
           "date": "2026-07-28T20:50:15.097Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Ivory Finch",
-          "team_name": "Boulet",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Boulet"
         },
         {
           "text": "Always the same message. I need to keep taping retry, OR, now i discovered that if I put the phone offline, the app loads the local cache.",
@@ -3980,19 +4846,19 @@
           "text": "Would you confirm that you have this error ~10s after opening the app?\nFrom the code, this error should appear only if the call to our auth provider timeout after 10s\n\nCan you try opening https://clerk.getrefract.app/v1/environment?__clerk_api_version=2025-11-10&_clerk_js_version=6.14.0&_is_native=1 from your phone when you have the issue.\nAlso if you can start writing down the timestamp/exact date&hour when it happens\n\nI'm also adding some monitoring on both Clerk API and Refract API from Sao Paulo to monitor if there is any network explanation.",
           "date": "2026-07-28T21:07:28.237Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Ivory Finch",
-          "team_name": "Boulet",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Boulet"
         },
         {
           "text": "I sent you the page monitoring I setup and so we can check and sync in ~1d \nBtw I'm in or almost in the same timezone as you (US ET)",
           "date": "2026-07-28T21:10:42.152Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Ivory Finch",
-          "team_name": "Boulet",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Boulet"
         },
         {
           "text": "The scenario that I have notice more is that the app is open, in the background or under lockscreen, after some time, half an hour or so, I try to do something on the app, it never loads the thing. So, I close the app, open, the spining wheel stays for around 10s or so, then the error appear.",
@@ -4045,10 +4911,10 @@
           "text": "I already got you, thanks to Exooo I do have a lot of logs and I'm checking.\nBut definitely a network issue on your side but the app is not kind enough to timeout quickly and try again a few times\n\nIt happened to you also 5:12pm today (20min ago) right?",
           "date": "2026-07-28T21:32:35.584Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Ivory Finch",
-          "team_name": "Boulet",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Boulet"
         },
         {
           "text": "not 20min ago, less than that, but just happened, yeah",
@@ -4061,15 +4927,15 @@
           "text": "I'll push a set of 7-9 fixes/changes to the devs including:\n- opening the app directly if the auth token is still valid (today we force the token refresh everytime while it's not needed anymore -- the token lifetime has been bumped)\n- foreground token refresh\n- singleton pattern to avoid multiple token request\n- timeout on token refresh + retry mechanism to not hang on network issue\n- improve telemetry\n\nPoke Exooo 😂",
           "date": "2026-07-28T21:57:08.091Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Ivory Finch",
-          "team_name": "Boulet",
           "reactions": [
             {
               "emoji": "🔥",
               "count": 1
             }
-          ]
+          ],
+          "team_role": "dev",
+          "team_name": "Boulet"
         },
         {
           "text": "Will these fixes be deployed on toady's update?",
@@ -4082,15 +4948,15 @@
           "text": "Yes they have been merged so should be deployed with today's updates",
           "date": "2026-07-29T15:37:23.429Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Ivory Finch",
-          "team_name": "Boulet",
           "reactions": [
             {
               "emoji": "🔥",
               "count": 1
             }
-          ]
+          ],
+          "team_role": "dev",
+          "team_name": "Boulet"
         },
         {
           "text": "Thank you!",
@@ -4103,15 +4969,15 @@
           "text": "Release just out so let me know if you still have the issue in the afternoon / tomorrow",
           "date": "2026-07-29T17:22:47.991Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Ivory Finch",
-          "team_name": "Boulet",
           "reactions": [
             {
               "emoji": "👍",
               "count": 1
             }
-          ]
+          ],
+          "team_role": "dev",
+          "team_name": "Boulet"
         },
         {
           "text": "Hi Boulet.\nSince last update the issues have happen waaay less, but still the same behavior appears.\nHere some timestamps when it happen\nUTC-3\nbefore updates:\n28.07.2026 18:23:43\n28.07.2026 19:28:22\n28.07.2026 22:06:44\n28.07.2026 22:17:08\n29.07.2026 00:08:40\n29.07.2026 01:33:21\n29.07.2026 01:59:04\n\nafter updates\n29.07.2026 16:16:22\n29.07.2026 16:17:55\n29.07.2026 16:48:36\n30.07.2026 02:21:46\n30.07.2026 15:23:32\n30.07.2026 15:40:23\n\nDon't know how relevant, I've been trying to ping clerk.getrefract.app from time to time when I wake my phone and get successful pings from phone and desktop even when the app refuses to load. getting around 15ms average ping.\n\nThere is some other reports mentioning IPv6 here: https://discord.com/channels/1490347491151970366/1532420240267284550\nThat might be some relevant to look at.",
@@ -4124,10 +4990,10 @@
           "text": "Arf, I'll cross check with our logs if there is anything that matches \nipv6 is a good candidate for these things but you said you have the same issue whatever wifi or mobile data right?",
           "date": "2026-07-30T20:49:25.018Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Ivory Finch",
-          "team_name": "Boulet",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Boulet"
         },
         {
           "text": "Happened way less on mobile data. Since yesterday, didn't happen at all on mobile.",
@@ -4205,23 +5071,21 @@
           "text": "Hey Fabio, didn't think it would still be there! I'll talk today with Boulet to try to find a solution regarding this, hold on 🔥",
           "date": "2026-08-06T05:22:35.668Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Sage Badger",
-          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "👍",
               "count": 1
             }
-          ]
+          ],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "Hi [mention removed] \nThanks for the ping and your patience!\n\nI've checked everything and from our logs the issue is that most of the time the issue is related to reaching out to our auth third-party provider (Clerk).\nThe call to them has a 10s timeout and when you are hitting this timeout then the rest of the app is un-authenticated and therefore doesn't really work.\n\n2 things we can improve:\n- We already have in our backlog to migrate to another auth system but it cannot be done in a day\n- I'll double check if we can improve persisting the valid token as long as its valid (1h if I remember correctly)\n- We'll also increase to 15s our timeout as it seems that the network/blocked calls are resuming ~12s for you.\n\nYou are not the only one impacted, 21 users are impacted at least",
           "date": "2026-08-06T12:23:52.088Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Ivory Finch",
-          "team_name": "Boulet",
           "reactions": [
             {
               "emoji": "💜",
@@ -4231,21 +5095,23 @@
               "emoji": "🔥",
               "count": 1
             }
-          ]
+          ],
+          "team_role": "dev",
+          "team_name": "Boulet"
         },
         {
           "text": "[mention removed] if still around, the improvements shared above have been release today in `1.6.705`\nIf still not better ping me",
           "date": "2026-08-06T17:14:16.369Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Ivory Finch",
-          "team_name": "Boulet",
           "reactions": [
             {
               "emoji": "🔥",
               "count": 1
             }
-          ]
+          ],
+          "team_role": "dev",
+          "team_name": "Boulet"
         },
         {
           "text": "Thanks!. I know that I sound demanding, and personally, i'm quite frustrated, but I report thinking that others might have the issues, and I hope to help making the app rock solid. Thanks for the hard work you guys have been putting into this app. Specially thanks to Exooo for the infinite patience.\nI've just updated the app, gonna keep a eye on it.",
@@ -4258,9 +5124,7 @@
           "text": "That's not demanding at all !\nThat's the only way we can be aware and we can eventually fix the issues!\nThat's been said, totally understand your frustration you also have patience!",
           "date": "2026-08-06T18:09:52.458Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Ivory Finch",
-          "team_name": "Boulet",
           "reactions": [
             {
               "emoji": "👍",
@@ -4270,16 +5134,18 @@
               "emoji": "🔥",
               "count": 1
             }
-          ]
+          ],
+          "team_role": "dev",
+          "team_name": "Boulet"
         },
         {
           "text": "What's the latest status [mention removed] ? 🙂",
           "date": "2026-08-07T18:33:06.625Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Ivory Finch",
-          "team_name": "Boulet",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Boulet"
         },
         {
           "text": "Hi. Error still happens from time to time. Actually, happened just now.",
@@ -4297,9 +5163,7 @@
           "text": "Indeed I can confirm it’s still happening on 1.6.705. \nThe recent changes prevent the app from logging you out, but they didn’t fix the visible connection error.\n\nWe’ve now narrowed it down: after the app restarts, your Clerk session restores correctly, but some requests start before the API token is ready.\nWe’re working on holding those requests until the token is available and securely reusing a valid token after restarts.\n\nThanks again for helping us track this down (btw almost all users are impacted but thanks to cache ui etc, it's not visible for them, you are part of the 1% that sees it 🙈 )",
           "date": "2026-08-07T19:05:48.597Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Ivory Finch",
-          "team_name": "Boulet",
           "reactions": [
             {
               "emoji": "❤️",
@@ -4309,7 +5173,9 @@
               "emoji": "👍",
               "count": 1
             }
-          ]
+          ],
+          "team_role": "dev",
+          "team_name": "Boulet"
         },
         {
           "text": "When the app stops loading, if I leave there, it stays there for looong time, if I restart the app, I got the connection error. Disabling network keeps the error message from appearing.",
@@ -4322,32 +5188,30 @@
           "text": "Latest release `1.6.706` includes a better cold start token generation. Let me know once you had the chance to update 🙂",
           "date": "2026-08-08T13:05:21.894Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Ivory Finch",
-          "team_name": "Boulet",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Boulet"
         },
         {
           "text": "Saw it in the logs, the fix didn't work, the key used to store is not allowed (special character not allowed: `-`) 🙈",
           "date": "2026-08-08T15:38:00.850Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Ivory Finch",
-          "team_name": "Boulet",
           "reactions": [
             {
               "emoji": "👍",
               "count": 1
             }
-          ]
+          ],
+          "team_role": "dev",
+          "team_name": "Boulet"
         },
         {
           "text": "[mention removed] It seems that the `1.6.707` is the one no?\nI've been monitoring and yes it's been only ~40min but no error so far right?\n\nPlease ping me later in the day or tomorrow either if it's fixed or not for you! 🤗",
           "date": "2026-08-08T19:40:32.916Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Ivory Finch",
-          "team_name": "Boulet",
           "reactions": [
             {
               "emoji": "❤️",
@@ -4357,7 +5221,9 @@
               "emoji": "🫡",
               "count": 1
             }
-          ]
+          ],
+          "team_role": "dev",
+          "team_name": "Boulet"
         },
         {
           "text": "Hello Boulet, got error 3 times today:\n09.08.2026 11:23:54\n09.08.2026 12:39:23\n09.08.2026 13:40:43\nQuestion: I guess not but, Wifi MAC have anything to do with device authentication?\nAlso, I can check adb logs from my device if it can help, but I don't know exactly what to look for.",
@@ -4375,10 +5241,10 @@
           "text": "MAC address are not involved in the auth nope\n\nadb logs could help us indeed if you can share them via DM using https://paste.parinux.org/ \n\nThe issue from our side, while you helped us to fix differnet auth problems, seems to be network hanging but we might be able to confirm with your client logs\n\nIf that's the case, we'll have to add / improve our timout + retry system + telemetry around this part",
           "date": "2026-08-09T19:13:09.138Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Ivory Finch",
-          "team_name": "Boulet",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Boulet"
         },
         {
           "text": "Just gonna report here, to keep things organized:\nNo issues whatsoever since Sunday. App is working as intended.",
@@ -4391,15 +5257,15 @@
           "text": "Let's 🙏 it stays like that and then we can close the thread next week 🙂",
           "date": "2026-08-11T19:11:43.732Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Ivory Finch",
-          "team_name": "Boulet",
           "reactions": [
             {
               "emoji": "👍",
               "count": 1
             }
-          ]
+          ],
+          "team_role": "dev",
+          "team_name": "Boulet"
         },
         {
           "text": "Hello.\nFor the last days, every time I open the app after the phone idles, the app get stuck loading, requiring to reconnect WiFi to make the app load.\nDo the last update have any changes related to the issue?",
@@ -4412,10 +5278,10 @@
           "text": "Hey Fabio,\nNothing that we released should have altered that but I'll check \nIf it happens again today and you have a timestam + adb log that's awesome",
           "date": "2026-08-14T11:02:57.028Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Ivory Finch",
-          "team_name": "Boulet",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Boulet"
         },
         {
           "text": "Well, I'm not logging every time, but I can easily reproduce the the thing and capture logs if needed.",
@@ -4440,10 +5306,10 @@
           "text": "Did you experience the issue today?\nOn my side here what we see.\nIf you experienced some issue in the last hours and have a logcat, I can check if there are more details there.\n\nWhat we changed lately will impact everyone from Brazil in term of overall latency but not the reconnection when resuming refract in pause",
           "date": "2026-08-24T22:19:21.127Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Ivory Finch",
-          "team_name": "Boulet",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Boulet"
         },
         {
           "text": "App is loading fine the last hours, had some issues earlier today, but didn't got logs. Might capture some if happens again.",
@@ -4491,33 +5357,33 @@
           "text": "yes please",
           "date": "2026-08-24T22:59:26.229Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Ivory Finch",
-          "team_name": "Boulet",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Boulet"
         },
         {
           "text": "I'll check after diner",
           "date": "2026-08-24T22:59:43.053Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Ivory Finch",
-          "team_name": "Boulet",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Boulet"
         },
         {
           "text": "Seen together: cross test without wifi -> same issue\nIt's not an ipv6 error, logs added available via logcat doesn't show anything specific.\nAt this stage it could either be:\n- waiting on SecureStore/cache\n- netowrk request hanging in OkHttp (network lib used by Clerk and expo so all network)\n- response arriving but JS/app blocked/not processing the response.\n\nPlan of actions:\n- 4 more diag logs: only available via logcat (only via user export)\n- Upgrading our clerk/expo dep: require a new Android build -> this upgrade OkHttp because today we do have a mix of OkHttp v4 and v5 \n\nFTR Exooo I will do, later this week, a dedicated Android build shared with Fabio to test it and be able to iterate without a new android build published to Play Store everytime 😄",
           "date": "2026-08-25T03:13:42.315Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Ivory Finch",
-          "team_name": "Boulet",
           "reactions": [
             {
               "emoji": "🔥",
               "count": 1
             }
-          ]
+          ],
+          "team_role": "dev",
+          "team_name": "Boulet"
         },
         {
           "text": "Good Morning!\nJust to report, last couple updates made the app considerably more reliable. In good news, the app loads about 1/3 of the times without interference.\nThe bad news is that is completely random and I cannot reliably reproduce the bad behavior the same as last week.",
@@ -4535,10 +5401,10 @@
           "text": "Hello Fabio o/\nThat's nice and unfortunate at the same time indeed\nWhat's odd is that we didn't change anything that could make it better AFAIK 🙈",
           "date": "2026-09-01T11:45:33.635Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Ivory Finch",
-          "team_name": "Boulet",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Boulet"
         },
         {
           "text": "Today, I can say that is more than ~33% reliable. Didn't some infrastructure have been changed/migrated too in the last couple updates?",
@@ -4551,19 +5417,19 @@
           "text": "Boulet we've enhanced some bugs and performances now Sentry is back up. Might be it! Also the cache loading for CW and Stats might help",
           "date": "2026-09-02T08:55:14.389Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Sage Badger",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "Maybe Fabio's phone has some issues with downloading the data idk, I'll have a Sentry look on [mention removed] username to see if there is something hidden",
           "date": "2026-09-02T08:55:46.264Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Sage Badger",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "Hello there.\nI'm trying not to spam here, I know that there is a lot of work being done in the app all over the place and this is a rare issue but, don't forget about me, pls? The issue still happens.",
@@ -4583,10 +5449,10 @@
           "text": "Hey Fabio, we have enhanced telemetry now. Can you describe what's happening? Boulet's off for some resting well deserved days 💜",
           "date": "2026-09-21T21:48:45.570Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Sage Badger",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "The same issue as before, nothing really changed, the last couple updates made it a bit less frequent.\nThe app wont connect after the phone is idle for a while, showing the authentication connection error message. Reconnecting the phone network makes the app load properly. As soon as the network is disconnected, local app cache loads on the UI, and as the network reconnects a proper refresh can be made normally.\nAs a workaround I've set the Samsung routines to prompt a network reconnection if I see that the app is not loading.",
@@ -4599,10 +5465,10 @@
           "text": "To understand correctly, why do you make the phone reconnect to the phone network? Because it's a way to fix it? Killing it and restarting the app doesn't work? \n\nCan you remind me of your exact phone model and OS version?",
           "date": "2026-09-21T22:48:00.004Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Sage Badger",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "Killing the app doesnt work. Nothing realy does, except reconnecting or waiting and retrying a couple times on the error message\nSince the problem started back in July, I've tried everything, killing the app, wiping cache and app data, reinstalling, I've reseted network settings on my phone, nothing really solve it.\nMe and Boulet manage to figure it out that disabling IPv6 on my router makes the app load consistently, but I cant leave IPv6 disabled, but adb logs doesn't point to IPv6 issues directly.\nThe workaround is to reestabilish connection everytime the app misbehave.\nI've sent Boulet some adb logs sometime ago, I can DM them to you if you want.\n\nI'm using Android 16 (OneUI 8.5)\n\nAlso: https://discord.com/channels/1490347491151970366/1531756804990570698/1541646727784955948",
@@ -4615,10 +5481,10 @@
           "text": "Thanks for this. I'll have a thorough look. So it happens only when on WiFi using your router? Nothing's happening while on mobile internet from your provider or another WiFi from someplace else?",
           "date": "2026-09-21T23:24:42.209Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Sage Badger",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "Happens on Mobile too. Tested on three different ISP.",
@@ -4631,9 +5497,7 @@
           "text": "[mention removed] I'm on it! I've found 2 major updates I will release that should fix it, thanks to all your feedback and telemetry.",
           "date": "2026-09-22T12:00:25.759Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Sage Badger",
-          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "💜",
@@ -4643,7 +5507,9 @@
               "emoji": "💯",
               "count": 1
             }
-          ]
+          ],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "Thank you, glad to help to make the app perfect for all of us.",
@@ -4668,43 +5534,43 @@
           "text": "Perfect thanks for this feedback, I'm having a look",
           "date": "2026-10-02T07:05:14.996Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Sage Badger",
-          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "🫡",
               "count": 1
             }
-          ]
+          ],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "[mention removed] now the Oct1 deadline for challenges & wraps is past, I'm focusing completely on cold start and wifi/mobile issues\nI'll release multiple updates in the hours and days to come, feel free to give any insight here (tag me so I wont miss them) and I'll keep on improving!",
           "date": "2026-10-02T08:49:19.418Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Sage Badger",
-          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "💜",
               "count": 1
             }
-          ]
+          ],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "Fabio I've landed the 737 update and now I should have full visibility of your remaining issues",
           "date": "2026-10-02T10:33:11.722Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Sage Badger",
-          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "💜",
               "count": 1
             }
-          ]
+          ],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "Hello Exooo , how's going?\nHere my report on the recent app improvements:\nSince the last Play Store update on 6 of October, the app doesn't show the authentication errors, and the network disconnection workaround is not need anymore, the app loads consistently.\nThe only thing, I don't know if its intentional, when the \"Checking for updates\" in app notification appears, it hangs checking for almost a minute. If that is intentional, I would suggest that, while the status of that is on checking, it could be less intrusive, like just a animated line (Knight Rider style) or a animated icon on the top, next to the guide \"?\" icon, changing to a notification banner only if there is a update to apply, kinda like was before. I could open a suggestion on that if its ok.\nAnyway, the app is working fine now, thanks for all the attention to feedback, the patience and hard work. You guys rock!",
@@ -4722,15 +5588,15 @@
           "text": "Amazing feedback! \nI have indeed monitored this closely since the last week's update, and I've now pinpointed exactly what happened, thanks to Boulet's indices earlier in the conversation: somehow your connexion services force you to use an unstable IPv6 connection and last update forced it to become IPv4 and it solved it. On next store update I'll put a full long term fix for all users to benefit from this now that I found the issue. It was a tricky bastard I'm not gonna lie ahah but thanks for your patience into helping us finding the right culprit 🔥🔥",
           "date": "2026-10-13T20:43:35.408Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Sage Badger",
-          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "💜",
               "count": 1
             }
-          ]
+          ],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "No, it's all fine now.",
@@ -4740,11 +5606,7 @@
           "reactions": []
         }
       ],
-      "images": [
-        {
-          "url": "./assets/bugs/1531756804990570698/1531756805397545091.webp"
-        }
-      ]
+      "images": []
     },
     {
       "id": "1563238536650424531",
@@ -4840,11 +5702,7 @@
           "reactions": []
         }
       ],
-      "images": [
-        {
-          "url": "./assets/bugs/1563238536650424531/1563238537220853820.webp"
-        }
-      ]
+      "images": []
     },
     {
       "id": "1567100392766971924",
@@ -5865,70 +6723,6 @@
       "images": []
     },
     {
-      "id": "1535916585032622120",
-      "title": "Can't change some watchdate",
-      "body": "Hi, I can’t change these watchdate.. I’ve tried removing the viewing date and re-entering the correct one, but it always shown the wrong watchdate. I’ve also tried entering a today’s date (that worked) and then the correct watchdate, but nothing, it’s stuck on these wrong date. \nThe correct watchdate should be:\nLost 29 May 2022\nThe mentalist 4 nov 2015\n\nMy device is on android 16. \nRefract version v1.6.707-019fe2bc\nRefract username [mention removed]\nAnyone can help me?\nThanks in Advance",
-      "author_key": "Coral Sparrow",
-      "posted_at": "2026-08-09T07:44:09.822Z",
-      "status": "fixed",
-      "resolved_at": "2026-10-08T15:13:01.721Z",
-      "terminal_attribution": null,
-      "tags": [
-        "🤖 Android"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 5,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "Samsung Galaxy s23",
-          "date": "2026-08-09T15:16:39.746Z",
-          "is_team": false,
-          "author_key": "Coral Sparrow",
-          "reactions": []
-        },
-        {
-          "text": "do these dates match the watched dates of the last episodes?",
-          "date": "2026-08-09T15:28:09.103Z",
-          "is_team": true,
-          "author_key": "Ivory Panda",
-          "reactions": [],
-          "team_role": "mod",
-          "team_name": "Eli"
-        },
-        {
-          "text": "Yes. For example all the episodes from the mentalist have 2015 as a year, but the general watchdate is 2021 😅",
-          "date": "2026-08-09T15:28:51.216Z",
-          "is_team": false,
-          "author_key": "Coral Sparrow",
-          "reactions": []
-        },
-        {
-          "text": "I can't set the last episode watched dates as seen dates for the shows",
-          "date": "2026-08-09T15:31:45.744Z",
-          "is_team": false,
-          "author_key": "Coral Sparrow",
-          "reactions": []
-        },
-        {
-          "text": "Yes, The problem still exist",
-          "date": "2026-09-09T06:26:34.734Z",
-          "is_team": false,
-          "author_key": "Coral Sparrow",
-          "reactions": [
-            {
-              "emoji": "👍",
-              "count": 1
-            }
-          ]
-        }
-      ],
-      "images": []
-    },
-    {
       "id": "1543172551818084452",
       "title": "Continue page loads slowly on launch despite powerful device and good connection",
       "body": "User reports that the 'continue' page set to open on app launch feels too slow to load, despite having a powerful Android phone and good internet connection.\n\n📱 via app · 25053PC47I · Android 16 · v1.6.717-01a04231",
@@ -5998,57 +6792,6 @@
           "reactions": []
         }
       ],
-      "images": []
-    },
-    {
-      "id": "1533624855142862848",
-      "title": "Watch date wrong on newly marked episode",
-      "body": "I mark an episode as watched, it says watch date unknown, but then settles on yesterday being the watch date when I just marked it now",
-      "author_key": "Sage Robin",
-      "posted_at": "2026-08-02T23:57:38.838Z",
-      "status": "fixed",
-      "resolved_at": "2026-10-07T15:08:24.617Z",
-      "terminal_attribution": null,
-      "tags": [
-        "📱 iOS"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 1,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "And yes, I have it marked as for today",
-          "date": "2026-08-03T00:07:12.766Z",
-          "is_team": false,
-          "author_key": "Sage Robin",
-          "reactions": []
-        }
-      ],
-      "images": []
-    },
-    {
-      "id": "1536435560762179694",
-      "title": "Unwatched episode show as watched on episode page",
-      "body": "Unwatched episode show as such on the season page, when opening a page they always show as watched with a date of 4 June 2026\n\niOS 26.5\nUsername [name removed]\nVersion 1.6.708",
-      "author_key": "Silver Panda",
-      "posted_at": "2026-08-10T18:06:23.278Z",
-      "status": "fixed",
-      "resolved_at": "2026-10-07T12:01:43.720Z",
-      "terminal_attribution": null,
-      "tags": [
-        "🎨 UI",
-        "📱 iOS"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
       "images": []
     },
     {
@@ -6861,63 +7604,6 @@
       "images": []
     },
     {
-      "id": "1535948269862264842",
-      "title": "Watch / Unwatched flag keeps changing",
-      "body": "Hi, I’ve noticed with one show (I’m not sure if it happens with more, but I’m gonna keep an eye in case it does) that the watch /unwatched flag keeps changing pretty randomly. For instance, S4 I’m up to date, but when I go there it appears watched only ep. 11 and 12, then I switch to S3 and back to S4 (without clicking watched to any other S4 episode) and it shows the episodes from 1-10 and 12 watched, missing 11. To reiterate , the only thing I did between 1st and 2nd screenshot was to move from S4 to S3 and back again to S4. \n\nI’ve checked on search and I couldn’t find the same or similar issue.\n\nRefract: [mention removed]\nIphone 16e iOS 26.6 \nRefract v1.6.707-019fe2c0\n\nThanks in advance!",
-      "author_key": "Amber Panda",
-      "posted_at": "2026-08-09T09:50:04.074Z",
-      "status": "fixed",
-      "resolved_at": "2026-10-07T12:00:20.891Z",
-      "terminal_attribution": null,
-      "tags": [
-        "🎨 UI",
-        "📱 iOS",
-        "🐌 Performance"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0.001663332857419077,
-      "reactions": [],
-      "comments_count": 4,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "iPhone 16e",
-          "date": "2026-08-09T16:56:52.108Z",
-          "is_team": false,
-          "author_key": "Amber Panda",
-          "reactions": []
-        },
-        {
-          "text": "Sometimes I have to scroll down and then the episodes I've watched are suddenly correct",
-          "date": "2026-09-20T00:27:52.995Z",
-          "is_team": false,
-          "author_key": "Amber Wren",
-          "reactions": []
-        },
-        {
-          "text": "I logged a bug for this as it is still happening, and was suggested this thread as a match. Just forwarding my thread for another example.",
-          "date": "2026-09-27T21:32:45.138Z",
-          "is_team": false,
-          "author_key": "Coral Heron",
-          "reactions": []
-        },
-        {
-          "text": "Just tested this, and this also works for me, probably some state refresh that happens by scrolling to the bottom.",
-          "date": "2026-09-27T21:34:30.614Z",
-          "is_team": false,
-          "author_key": "Coral Heron",
-          "reactions": [
-            {
-              "emoji": "👍",
-              "count": 1
-            }
-          ]
-        }
-      ],
-      "images": []
-    },
-    {
       "id": "1540106516735201360",
       "title": "Statistics/reports don't match watch dates data",
       "body": "TLDR; I think there may be conflicts between the watch data and the stats/reports.\n\nFrom July 28, 2026 to August 5, 2026 I manually fixed a lot (over 200 episodes) of watch dates for shows and a few movies. I did not mark them as 'date unknown', I corrected/changed the dates.\n\nI waited a couple weeks to see if the Stats/Report sections would update, which they did update and removed the large watch dates on specific days and the Report section changed the Longest Streak and First Tracked. However, it looks like the stats breakdown and records section haven't updated fully.\n\nThe Stats tab shows I watched 301 episodes belonging to 3 titles in June 2014 but from my refract export data I watched 10 episodes between 5 shows. My export data also shows my biggest month should most likely be May, 2022 (see photo of pivot table from export data). Also, July, 2014 shows only 1 title while my export data shows around 5 titles, etc.\n\n- Date of final edits made to watch dates: August 6, 2026\n- Current version: v1.6.716-01a02013\n- Android 14, Galaxy S23\n- [mention removed]",
@@ -6979,131 +7665,6 @@
       "comments_count": 0,
       "activity_7d": 0,
       "comments": [],
-      "images": []
-    },
-    {
-      "id": "1534317754314653706",
-      "title": "Attempting to mark a future episode as watched marks s1e1 as watched instead",
-      "body": "If you go to the upcoming section and scroll to an episode that hasn't aired yet and long press on the episode, options appear, one of those options are \"Mark Episode as Watched\". If you do that it actually marks S1E1 of that show as watched. Obviously it shouldn't be marking anything as watched since that episode hasn't aired yet. Ideally it wouldn't even show the option to mark the episode as watched.\n\n[identity removed]\nDevice: Samsung A71 Android 13\nApp version: 1.6.704-019fcb71",
-      "author_key": "Sage Badger",
-      "posted_at": "2026-08-04T21:50:58.874Z",
-      "status": "fixed",
-      "resolved_at": "2026-10-07T07:55:43.949Z",
-      "terminal_attribution": null,
-      "tags": [
-        "🎨 UI",
-        "🤖 Android"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0.00010915780450131986,
-      "reactions": [],
-      "comments_count": 5,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "I'm also getting this, although I argue it should be an option - in my case, the app thinks the episode hasn't aired yet even though it has, and I have watched it, so I did intend to mark it as watched, but then ran into this bug.\n\nAndroid 17, Pixel 9 Pro XL, Refract v1.6.718-01a051ec \n(Show was Vigil)",
-          "date": "2026-08-30T19:44:24.041Z",
-          "is_team": false,
-          "author_key": "Ochre Badger",
-          "reactions": []
-        },
-        {
-          "text": "which season and episode did you intend to mark as watched?",
-          "date": "2026-08-30T21:20:03.255Z",
-          "is_team": true,
-          "author_key": "Silver Seal",
-          "reactions": [],
-          "team_role": "mod",
-          "team_name": "Eli"
-        },
-        {
-          "text": "This isn't related to the issue I mentioned",
-          "date": "2026-08-31T10:53:23.461Z",
-          "is_team": false,
-          "author_key": "Sage Badger",
-          "reactions": []
-        },
-        {
-          "text": "It was Vigil S3 E2 (\nhttps://getrefract.app/episode/126167/3/2 )",
-          "date": "2026-09-03T22:28:43.591Z",
-          "is_team": false,
-          "author_key": "Ochre Badger",
-          "reactions": []
-        },
-        {
-          "text": "That is a different issue to what I was mentioning",
-          "date": "2026-09-07T09:24:14.755Z",
-          "is_team": false,
-          "author_key": "Sage Badger",
-          "reactions": []
-        }
-      ],
-      "images": []
-    },
-    {
-      "id": "1534912894548967535",
-      "title": "“Unknown Date” Default Doesn't Work",
-      "body": "In the settings, I set the default to “Unknown Date,” but when I mark a movie as ‘Watch’ using this option, it automatically sets the date to today's date. I have to click on today's date again to select it and then change it to “Unknown Date.”\nAdditionally : for TV series, if I mark the entire series as “Watchlist” at once, the series page shows today’s date (or a random date, like with Black Clover, I redid all the tests and screenshots today; did it keep the old date because I redid them ?). I correct it to “unknown date” (like movies), and if I then go to the page for the first episode of the first season, sometimes the “Mark as Watched” button is still available (even though the series is marked as complete in the stats and collection), and if I click it, it sets the date to today. (By the way, I just went back to some series I marked several days ago; they’re listed as “unknown date” in the stats, but they show August 3.)\n\nAlso, I just noticed, as you can see, I don’t have any series marked with a specific date, and I’ve selected “Unknown Date.” When I go to *Miraculous*, which I marked a few days ago, it shows “Last episode 3 days ago” (by the way, the translation is missing).\n\n[identity removed]\nPhone : Redmi Note 13 5G, HyperOS 3.0.5.0, Android Version 15\nRefract version : 1.6.704-embedded\n\nI’ve already downloaded the latest version available on the Play Store (1.6.2)\n\n(I wasn't able to reproduce the bug from the first episode of the series in unknown date because I encountered it when I was doing a lot of marking.)",
-      "author_key": "Teal Robin",
-      "posted_at": "2026-08-06T13:15:51.363Z",
-      "status": "fixed",
-      "resolved_at": "2026-10-07T07:55:39.034Z",
-      "terminal_attribution": null,
-      "tags": [
-        "🤖 Android"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0.0001531279095025897,
-      "reactions": [],
-      "comments_count": 4,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "I can't even give the correct version number for Refract... sorry... it's actually 1.6.704, not 1.6.705 😭",
-          "date": "2026-08-06T15:41:45.893Z",
-          "is_team": false,
-          "author_key": "Teal Robin",
-          "reactions": []
-        },
-        {
-          "text": "Not working for me as well, but it was a few version ago. Current with issue is 1.6.713",
-          "date": "2026-08-15T12:29:46.129Z",
-          "is_team": false,
-          "author_key": "Azure Panda",
-          "reactions": [
-            {
-              "emoji": "💜",
-              "count": 1
-            }
-          ]
-        },
-        {
-          "text": "Movies also mark the current date, even with the default \"Unknown Date\" option set on settings. Android 16.0.9 on Refract 1.6.716",
-          "date": "2026-08-22T11:13:44.547Z",
-          "is_team": false,
-          "author_key": "Ivory Wren",
-          "reactions": [
-            {
-              "emoji": "💜",
-              "count": 1
-            }
-          ]
-        },
-        {
-          "text": "My setting is set to “Unknown date” but wherever I try to make several episodes at once it defaults to “Today” and I have to change it manually. I’m using iOS 26.6, Refract v1.6.718-01a04235.",
-          "date": "2026-08-30T17:10:06.564Z",
-          "is_team": false,
-          "author_key": "Lilac Panda",
-          "reactions": [
-            {
-              "emoji": "💜",
-              "count": 1
-            }
-          ]
-        }
-      ],
       "images": []
     },
     {
@@ -10729,35 +11290,6 @@
       "images": []
     },
     {
-      "id": "1535379578720096326",
-      "title": "My comments section glitch",
-      "body": "I pinned a video below\nBasically when I want to look through my comments they start jumping uncontrollably on the screen",
-      "author_key": "Misty Sparrow",
-      "posted_at": "2026-08-07T20:10:17.540Z",
-      "status": "fixed",
-      "resolved_at": "2026-10-06T18:16:17.458Z",
-      "terminal_attribution": null,
-      "tags": [
-        "🤖 Android"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 1,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "same issue \n[mention removed] on refract, OnePlus Ace 3 Android 14, Refract v. 1.6.2\nI just opened my comments section and it started",
-          "date": "2026-08-07T20:15:24.526Z",
-          "is_team": false,
-          "author_key": "Misty Sparrow",
-          "reactions": []
-        }
-      ],
-      "images": []
-    },
-    {
       "id": "1534305726825103380",
       "title": "The importer does not actually display the information",
       "body": "I've tried importing the GDPR file several times after each update, but the result is almost always the same. This is an old screenshot, but even with the new imports, the difference is minimal.\n\nThe extension's file importer finds 7,900 episodes out of 8,000, but it also includes TV series that I had stopped watching because of the extension's bug. The GDPR importer, on the other hand, finds 7,700 episodes. It tells me it can’t find 45 TV series, but then says there are 14 TV series that don’t match. But then it only lists 6 of them. And many of those are already in the app and on TMDB, so I don’t know why it can’t find them. I don't know what the problem might be, so I don't even know what to do to fix it or what to test.\n\n(Also, it adds some movies even though I had specified not to add any; I think this is because there were movies in my ratings or in my watchlist, but in any case, I had specified that it shouldn't add any movies)",
@@ -10861,28 +11393,6 @@
           "team_name": "Exooo"
         }
       ],
-      "images": []
-    },
-    {
-      "id": "1534283828909178911",
-      "title": "Freeze after manually adding watched episodes - issue on iOS (latest version)",
-      "body": "I believe the video is quite clear, but if it’s not, feel free to ping me for clarification. I hope this helps!",
-      "author_key": "Misty Heron",
-      "posted_at": "2026-08-04T19:36:10.427Z",
-      "status": "fixed",
-      "resolved_at": "2026-10-06T18:15:28.019Z",
-      "terminal_attribution": null,
-      "tags": [
-        "📱 iOS",
-        "🐌 Performance"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
       "images": []
     },
     {
@@ -11087,58 +11597,6 @@
       "comments_count": 0,
       "activity_7d": 0,
       "comments": [],
-      "images": []
-    },
-    {
-      "id": "1534916709155082373",
-      "title": "Time Statistics Display Bug on the Profile",
-      "body": "In the time stats, I don’t see any bars for days or months for series and anime, since everything is listed as “Date Unknown.” I’m not sure when this started, but I do see bars for hours, which doesn’t make sense (I can’t have watched nothing on any given day of the week but have watched something during certain hours). I don’t have any titles viewed by year—nothing at all—and, by the way, it says I’m at 0.1 titles per week when I should be at 0.\n\n[identity removed]\nPhone : Redmi Note 13 5G, HyperOS 3.0.5.0, Android Version 15\nRefract version : 1.6.704-embedded\n\nI’ve already downloaded the latest version available on the Play Store (1.6.2)",
-      "author_key": "Ochre Seal",
-      "posted_at": "2026-08-06T13:31:00.836Z",
-      "status": "fixed",
-      "resolved_at": "2026-10-06T17:59:52.532Z",
-      "terminal_attribution": null,
-      "tags": [
-        "📊 Stats",
-        "🤖 Android",
-        "👤 Profile"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 4,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "I'd like to add one more thing: I deleted the viewing history of the series and anime I've watched to see if the bars would still appear, and they do, so I have no idea which shows they're from!",
-          "date": "2026-08-08T10:43:31.086Z",
-          "is_team": false,
-          "author_key": "Ochre Seal",
-          "reactions": []
-        },
-        {
-          "text": "Okay, I tested it on another account by deleting the library, and all the stats remained... so deleting the library no longer affects the stats...",
-          "date": "2026-08-08T15:37:37.410Z",
-          "is_team": false,
-          "author_key": "Ochre Seal",
-          "reactions": []
-        },
-        {
-          "text": "when you add a TV show or movie, you first enter a date and then you can specify “date unknown,” it keeps the time you added it...",
-          "date": "2026-08-10T10:27:12.688Z",
-          "is_team": false,
-          "author_key": "Ochre Seal",
-          "reactions": []
-        },
-        {
-          "text": "It seems to have disappeared, from what I've been able to test 🤔",
-          "date": "2026-09-12T08:54:59.334Z",
-          "is_team": false,
-          "author_key": "Ochre Seal",
-          "reactions": []
-        }
-      ],
       "images": []
     },
     {
@@ -11452,27 +11910,6 @@
       "images": []
     },
     {
-      "id": "1541536969320960080",
-      "title": "I imported data from TV TIME and now I can't see the results (what wasn't imported for example)",
-      "body": "I imported data from TV TIME and now I can't see the results (what wasn't imported for example).\nLetterboxd was imported aswell - here the history is visible",
-      "author_key": "Teal Sparrow",
-      "posted_at": "2026-08-24T19:57:33.858Z",
-      "status": "duplicate",
-      "resolved_at": "2026-10-05T08:13:24.183Z",
-      "terminal_attribution": null,
-      "tags": [
-        "🔗 Import"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": []
-    },
-    {
       "id": "1538864363102806128",
       "title": "Marking an old date on watched episodes bug",
       "body": "<#1490877136704376923>\n\nHi. I noticed a bug. I’m still adding old watched episodes and there’s this thing when i click „mark as watched” and it marks today it’s okay everything works but when i add an old date for example 15th april 2021 it stops. Like the whole app doesn’t respond. Can’t click anything, can’t go back to mark another episode without needing to close it and open again. And I’ve checked it’s not my phone because everything else works just fine. It’s just when i mark an old date on episode it all freezes. I have an iphone 13. Please i’d be happy if you looked into that.",
@@ -11518,123 +11955,6 @@
       "comments_count": 0,
       "activity_7d": 0,
       "comments": [],
-      "images": []
-    },
-    {
-      "id": "1536743717786878044",
-      "title": "Activity tab is lacking activities",
-      "body": "What title says, yesterday night I watched 3 episodes, rated them all and comment on the first one, yet the Activity tab only shows 1 episode watched and thats it.\n\n[identity removed]\nDevice: Pixel 9A / Android 16\nRefract version: Refract v1.6.710-019ff08f\n\nHope screenshots helps! 🖖🏼\n\n(and as always, amazing work, thank you <3)",
-      "author_key": "Teal Fox",
-      "posted_at": "2026-08-11T14:30:53.638Z",
-      "status": "duplicate",
-      "resolved_at": "2026-10-05T08:09:13.286Z",
-      "terminal_attribution": null,
-      "tags": [
-        "📊 Stats",
-        "🤖 Android",
-        "👤 Profile"
-      ],
-      "status_tags": [],
-      "reactors_unique": 3,
-      "score": 0.001848668318948232,
-      "reactions": [
-        {
-          "emoji": "👆",
-          "count": 3
-        }
-      ],
-      "comments_count": 3,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "Update: when you continúe matching a show, the entries get updated in the first one, with the date of the first one...",
-          "date": "2026-08-13T18:31:10.699Z",
-          "is_team": false,
-          "author_key": "Teal Fox",
-          "reactions": []
-        },
-        {
-          "text": "Thanks a lot! As we want to completely revamp this page idk if I should do it now or later but I have this in mind thanks to you!",
-          "date": "2026-08-15T08:18:09.472Z",
-          "is_team": true,
-          "author_key": "Sage Tern",
-          "reactions": [
-            {
-              "emoji": "💜",
-              "count": 2
-            },
-            {
-              "emoji": "🔥",
-              "count": 1
-            }
-          ],
-          "team_role": "dev",
-          "team_name": "Exooo"
-        },
-        {
-          "text": "yes, still happening",
-          "date": "2026-09-18T20:54:21.445Z",
-          "is_team": false,
-          "author_key": "Teal Fox",
-          "reactions": []
-        }
-      ],
-      "images": []
-    },
-    {
-      "id": "1536437341412130967",
-      "title": "Wrong date is shown in season page when marking as watched",
-      "body": "When marking a episode as watched it always shows 4 June 2026 as date instead of the current date. After some time the correct time is being shown on the season page\n\niOS 26.5\nUsername [name removed]\nVersion 1.6.708",
-      "author_key": "Teal Finch",
-      "posted_at": "2026-08-10T18:13:27.818Z",
-      "status": "duplicate",
-      "resolved_at": "2026-10-05T08:09:09.901Z",
-      "terminal_attribution": null,
-      "tags": [
-        "🎨 UI",
-        "📱 iOS"
-      ],
-      "status_tags": [],
-      "reactors_unique": 1,
-      "score": 0.000012816388964475534,
-      "reactions": [
-        {
-          "emoji": "🤔",
-          "count": 1
-        }
-      ],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": []
-    },
-    {
-      "id": "1534319439988916385",
-      "title": "Import",
-      "body": "After import the app shows that some of the TV shows and 250 movies have not been identified. There should be a section where it can show and we can click on it and it searches Normally again and just match it with the proper title automatically.",
-      "author_key": "Coral Robin",
-      "posted_at": "2026-08-04T21:57:40.770Z",
-      "status": "off_topic",
-      "resolved_at": "2026-10-05T08:08:38.576Z",
-      "terminal_attribution": null,
-      "tags": [
-        "🔗 Import"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 1,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "[mention removed]\n\nOnePlus Nord 4, android os 16\n\nApp version v1.6.704-019fcb71",
-          "date": "2026-08-04T22:07:41.311Z",
-          "is_team": false,
-          "author_key": "Coral Robin",
-          "reactions": []
-        }
-      ],
       "images": []
     },
     {
@@ -11733,57 +12053,6 @@
       "images": []
     },
     {
-      "id": "1537219217986949230",
-      "title": "Stats are counting the entire show even if we watch only last season",
-      "body": "Hello, my stats are bugged, and I finally found why\nI have one tv shows, I watched only last seasons, s31 s32 and s33, so it says TV show up to date, but the full show is marked at up to date with the date of the finale of s33, but I didn't watched s1 to s30, not marked watched, but count as watched in my stats for the month of the finale of s33 \nI'm not sure it's really clear\n\nFor example koh lanta \n\n[identity removed]\nAndroid 16, one ui 8.5, Refract v1.6.711-019ff4cb",
-      "author_key": "Sage Panda",
-      "posted_at": "2026-08-12T22:00:21.720Z",
-      "status": "fixed",
-      "resolved_at": "2026-10-04T08:55:36.211Z",
-      "terminal_attribution": null,
-      "tags": [
-        "📊 Stats",
-        "🤖 Android"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 4,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "For example, s3 : \nEpisode 1, not marked as watched, but on the episode page, marked as watched",
-          "date": "2026-09-01T16:58:42.951Z",
-          "is_team": false,
-          "author_key": "Sage Panda",
-          "reactions": []
-        },
-        {
-          "text": "Same for all seasons not watched",
-          "date": "2026-09-01T16:59:18.798Z",
-          "is_team": false,
-          "author_key": "Sage Panda",
-          "reactions": []
-        },
-        {
-          "text": "And it seems that, because I watched the last season, it marked the series as \"up to date\" and counted every seasons before",
-          "date": "2026-09-01T16:59:48.819Z",
-          "is_team": false,
-          "author_key": "Sage Panda",
-          "reactions": []
-        },
-        {
-          "text": "Because 23 of June is the date I watched the last episode of s33 of the tv show",
-          "date": "2026-09-01T17:00:34.468Z",
-          "is_team": false,
-          "author_key": "Sage Panda",
-          "reactions": []
-        }
-      ],
-      "images": []
-    },
-    {
       "id": "1538582265431457810",
       "title": "Series marked as completed in activity log when marking single episode as watched",
       "body": "Since August 14, whenever marking an episode of a series as watched, that series is incorrectly displayed as completed on the same day in the activity section. Although the series is not actually marked as completed, it appears as a record both in the Activity calendar and in Recent Activities.\n\n📱 via app · 23117RA68G · Android 16 · v1.6.713-01a001cf",
@@ -11863,37 +12132,6 @@
           "date": "2026-09-21T11:00:56.779Z",
           "is_team": false,
           "author_key": "Azure Fox",
-          "reactions": []
-        }
-      ],
-      "images": []
-    },
-    {
-      "id": "1538670168564301834",
-      "title": "Series moved to Plan to Watch incorrectly shows amount of chapters watched",
-      "body": "Hi everyone, I'm a Time Out user 😛 meaning lot of my series has been imported from TV Time.\n\nI'm [mention removed] in the app\nRefract v1.6.713-01a001cf\nAndroid motorola edge 50 fusion\nAndroid Version 16\n\nGot some series Paused (On Hold) or Dropped and when moving one to Plan to Watch (Watchlist) appears as never saw any episodes.\n\nBut if I mark one of them, or a season it automatically updates all the one I watched.\n\nExample I had Snowpiercer in Plan to Watch.\nWhen I Marked S1 completed, it automatically fills S2 and S3 (because was there where I left in the past) and is not appearing in my activity journal because seems to be updated something in the backend.\n\nAnother example, I know I watched several seasons of Silicon Valley, here is an image showing like I never saw anything.\nAnd after marking I saw Episode 1 Season 1 is automatically updating from where I left before\n\nThis is the same with several of the plan to watch series I have in that least that I know I watched at least lot of episodes / seasons",
-      "author_key": "Silver Badger",
-      "posted_at": "2026-08-16T22:05:55.295Z",
-      "status": "fixed",
-      "resolved_at": "2026-09-18T17:26:46.638Z",
-      "terminal_attribution": null,
-      "tags": [
-        "🔗 Import",
-        "👤 Profile",
-        "📊 Stats"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 1,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "Seems that those are not the same issue\n\nI'm [mention removed] in the app\nRefract v1.6.713-01a001cf\nAndroid motorola edge 50 fusion\nAndroid Version 16",
-          "date": "2026-08-17T00:04:48.326Z",
-          "is_team": false,
-          "author_key": "Silver Badger",
           "reactions": []
         }
       ],
@@ -12120,91 +12358,6 @@
           "is_team": false,
           "author_key": "Sage Finch",
           "reactions": []
-        }
-      ],
-      "images": []
-    },
-    {
-      "id": "1536081567300976790",
-      "title": "Phantom activity in stats",
-      "body": "Hello,\n\nI have this bug where the stats display an activity on dates during which I know I haven't recorded anything.\n\nI started tracking my shows in 2017, and yet colors start to appear in my Activity Stat in 2009, and every year in-between (just a couple each year).\n\nI tried tapping on the colored cases to see what show was under these dates, in case a wrong date slipped in during the TV Time import, but nothing appears (second pic).\n\nI even tried to sort my shows/movies by watch order to see if I can find what is dating back to 2009, but I didn't find anything.\n\nWould you mind checking it out, please ☺️ ?\n\n[identity removed]\nPhone: Samsung S22\nRefract v1.6.707-019fe2bc",
-      "author_key": "Teal Robin",
-      "posted_at": "2026-08-09T18:39:44.660Z",
-      "status": "fixed",
-      "resolved_at": "2026-08-29T12:41:36.409Z",
-      "terminal_attribution": null,
-      "tags": [
-        "📊 Stats",
-        "🤖 Android"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0.00013477031051467074,
-      "reactions": [],
-      "comments_count": 8,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "Version One UI : 8.5\nVersion Android : 16",
-          "date": "2026-08-17T19:40:08.941Z",
-          "is_team": false,
-          "author_key": "Teal Robin",
-          "reactions": []
-        },
-        {
-          "text": "I am also facing the same issue\n\nAdditionally In stats the First tracked date is shown as jan 1 1990. Which is false.\n\nThe stats section watch history shows I have tracked something in 1987, which is also false. Can you please check this.\n\nMy id : [mention removed]\nRefract version: Refract v1.6.716-embedded\nPhone : Xiaomi 17 \nOs : Xiaomi hyper os v3.0.304\nAndroid 16",
-          "date": "2026-08-25T05:04:06.911Z",
-          "is_team": false,
-          "author_key": "Coral Badger",
-          "reactions": []
-        },
-        {
-          "text": "Hey everyone, ghost activity is being healed today. 🙂",
-          "date": "2026-08-25T08:49:43.040Z",
-          "is_team": true,
-          "author_key": "Azure Panda",
-          "reactions": [],
-          "team_role": "dev",
-          "team_name": "Exooo"
-        },
-        {
-          "text": "Mine is still there",
-          "date": "2026-08-25T14:45:05.959Z",
-          "is_team": false,
-          "author_key": "Coral Badger",
-          "reactions": []
-        },
-        {
-          "text": "It still appears for me too",
-          "date": "2026-08-27T11:48:44.216Z",
-          "is_team": false,
-          "author_key": "Teal Robin",
-          "reactions": []
-        },
-        {
-          "text": "Ah, it's finally showing which episodes are coloring the heatmap. Although, going to the episode lists, it doesn't show the same watch date.\nBut it resolves itself when you unmark the episode as watched, and re-enter the right date 👌",
-          "date": "2026-08-27T12:29:25.715Z",
-          "is_team": false,
-          "author_key": "Teal Robin",
-          "reactions": []
-        },
-        {
-          "text": "Yes!",
-          "date": "2026-08-27T12:29:49.548Z",
-          "is_team": true,
-          "author_key": "Azure Panda",
-          "reactions": [],
-          "team_role": "dev",
-          "team_name": "Exooo"
-        },
-        {
-          "text": "These are double entries caused by bad data in July imports. I've cleaned the maximum I could which was the ones I was sure that I could clean for you. Then I left the ones where I didn't want to take a risk between removing true data.",
-          "date": "2026-08-27T12:30:55.467Z",
-          "is_team": true,
-          "author_key": "Azure Panda",
-          "reactions": [],
-          "team_role": "dev",
-          "team_name": "Exooo"
         }
       ],
       "images": []
@@ -14586,56 +14739,6 @@
       "images": []
     },
     {
-      "id": "1533761791279104080",
-      "title": "Watched On date doesn't get updated for the show itself after updating for episodes",
-      "body": "I added a show i already watched years ago as set completed. After marking it as set completed i updated each episode watch date . \nAfter updating all of the episodes date show should update its watched on date same as the last episode watched date but it doesn't update that.\n\nCheck the image i have added , The show should auto update its watched date as the last episode watched date",
-      "author_key": "Amber Otter",
-      "posted_at": "2026-08-03T09:01:46.957Z",
-      "status": "fixed",
-      "resolved_at": "2026-08-18T11:25:24.261Z",
-      "terminal_attribution": null,
-      "tags": [
-        "General"
-      ],
-      "status_tags": [],
-      "reactors_unique": 4,
-      "score": 0.00011323572520006597,
-      "reactions": [
-        {
-          "emoji": "🛠️",
-          "count": 3
-        },
-        {
-          "emoji": "👆🏾",
-          "count": 2
-        }
-      ],
-      "comments_count": 2,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "I watched last episode of season 1 of Spider Noir yesterday. So, the watch date of the series should also have been 3rd August. However, the watch date of series is currently showing 'Date Unknown' which is incorrect. \n\n[identity removed]\nDevice and OS version: Pixel 7 - Android 17 - CP41.260701.005\nApp Version - v1.6.704-019fcb71",
-          "date": "2026-08-04T17:37:47.471Z",
-          "is_team": false,
-          "author_key": "Lilac Lynx",
-          "reactions": [
-            {
-              "emoji": "👍",
-              "count": 1
-            }
-          ]
-        },
-        {
-          "text": "I have the same issue. Episodes watch dates that I input myself after correcting imports are correct but the season and show will show up in my most recent activity. Didn't mark these today so other os and app versions probably. Examples are Elite short stories, Borgen - power and glory, monster the menendez brothers.\n\n[identity removed]\nDevice and OS version : Pixel 8 - Android 17 - CP2A.260705.006\nApp version: v1.6.710-019ff08f",
-          "date": "2026-08-11T18:17:35.971Z",
-          "is_team": false,
-          "author_key": "Teal Badger",
-          "reactions": []
-        }
-      ],
-      "images": []
-    },
-    {
       "id": "1533121288665829406",
       "title": "Date unknown marking in season view not working",
       "body": "When marking an episode as watched and then pressing date unknown from the season overview page, the date gets set to today’s date instead of unknown date.\n\nApp version 1.6.702\nOS: iOS 26.5\n[identity removed]\nDevice: iPhone 16 Pro",
@@ -14646,28 +14749,6 @@
       "terminal_attribution": null,
       "tags": [
         "📊 Stats"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": []
-    },
-    {
-      "id": "1533403497851256872",
-      "title": "Unable to set Last watched date",
-      "body": "Some shows have an unknown last watch date, when I try update them to the last date I did watch it it gives an error message:\n`watchedAt cannot be before the item's release date`\nThe example show is Lioness. If I try set the watched date to before, on, or after the 12th of December I still get the same error message. It is hidden behind the Pick a date dialog box so you don't see it if you don't close that box fast enough.\n\n[identity removed]\nDevice: Samsung A71 Android 13\nApp version: 1.6.703-019fbeb7",
-      "author_key": "Lilac Finch",
-      "posted_at": "2026-08-02T09:18:03.147Z",
-      "status": "fixed",
-      "resolved_at": "2026-08-18T11:24:40.598Z",
-      "terminal_attribution": null,
-      "tags": [
-        "🎨 UI",
-        "🤖 Android"
       ],
       "status_tags": [],
       "reactors_unique": 0,
@@ -16427,84 +16508,6 @@
           "is_team": false,
           "author_key": "Teal Fox",
           "reactions": []
-        }
-      ],
-      "images": []
-    },
-    {
-      "id": "1536174959322202242",
-      "title": "autolist generation genre filters not functioning as expected or intended",
-      "body": "Filtering by sci-fi tvshows finds zero titles in my library. Likewise most of the other tv show genre filters also yield zero results as well. Movies seem to display properly, it appears to only affect tv shows. \n\nGenre filtering/sorting for tv shows in profile—>stats—>genre also appears to be non functional. \n\n[identity removed]\nDevice: iPhone 13mini \nOS: iOS 26.6 (23G71)\nApp version: Refract v1.6.707-019fe0a7",
-      "author_key": "Velvet Wren",
-      "posted_at": "2026-08-10T00:50:51.053Z",
-      "status": "fixed",
-      "resolved_at": "2026-08-18T11:04:59.515Z",
-      "terminal_attribution": null,
-      "tags": [
-        "🎨 UI",
-        "📱 iOS",
-        "🐌 Performance",
-        "📊 Stats"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 6,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "I'm checking and the issue is that movies uses `Sci-Fi` while TV Shows uses `Sci-Fi & Fantasy`. Same for `Action/Adventure`.\nThat's why you do not have any TV Show in your smart list.\n\nWe need to revisit that i.e. \"genre normalization between movies and tvshow\" cc Exooo J\nOr doing something like:\n```\nconst CANONICAL_TO_STORED: Record<string, string[]> = {\n 'Sci-Fi': ['Sci-Fi', 'Science Fiction', 'Sci-Fi & Fantasy'],\n Fantasy: ['Fantasy', 'Sci-Fi & Fantasy'],\n Action: ['Action', 'Action & Adventure'],\n Adventure: ['Adventure', 'Action & Adventure'],\n War: ['War', 'War & Politics'],\n History: ['History', 'Historical'],\n};\n```",
-          "date": "2026-08-10T01:29:38.362Z",
-          "is_team": true,
-          "author_key": "Teal Seal",
-          "reactions": [],
-          "team_role": "dev",
-          "team_name": "Boulet"
-        },
-        {
-          "text": "Agree. Fyi should be fixed in RMDB",
-          "date": "2026-08-10T08:17:40.992Z",
-          "is_team": true,
-          "author_key": "Coral Wren",
-          "reactions": [
-            {
-              "emoji": "💜",
-              "count": 1
-            }
-          ],
-          "team_role": "dev",
-          "team_name": "J"
-        },
-        {
-          "text": "Seems to be filtering things now, but I am noticing titles which I would say are purely fantasy, sneaking their way into a purely sci-fi list. For example, The Sandman and Sweet tooth. \n\nAlso, is it possible to have genre labels on a tv show or movies content description page, maybe under the title by the year or something? Just a thought.",
-          "date": "2026-08-10T12:25:58.125Z",
-          "is_team": false,
-          "author_key": "Velvet Wren",
-          "reactions": []
-        },
-        {
-          "text": "Might also be pretty cool if the auto lists could be made public, and allowed for granular title removal of media to refine those AI auto generated lists in a customized fashion after they’ve been created.",
-          "date": "2026-08-10T12:28:17.562Z",
-          "is_team": false,
-          "author_key": "Velvet Wren",
-          "reactions": []
-        },
-        {
-          "text": "Thanks for all the support and hard work!",
-          "date": "2026-08-10T12:28:48.274Z",
-          "is_team": false,
-          "author_key": "Velvet Wren",
-          "reactions": []
-        },
-        {
-          "text": "yes this has been suggested :)",
-          "date": "2026-08-10T12:30:36.822Z",
-          "is_team": true,
-          "author_key": "Lilac Otter",
-          "reactions": [],
-          "team_role": "mod",
-          "team_name": "Eli"
         }
       ],
       "images": []
