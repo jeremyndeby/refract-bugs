@@ -1,19 +1,360 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-21T12:20:04.409Z",
+  "generated_at": "2026-12-21T16:40:04.603Z",
   "bugs": [
+    {
+      "id": "1584606012218806365",
+      "title": "#NewGame",
+      "body": "Hi, I have a question: why hasn't the \"New Game+\" badge unlocked yet, even though I’ve registered a new session in the game *SuperStar ATEEZ*? I thought each registered session counted as a new game.",
+      "author_key": "Ochre Seal",
+      "posted_at": "2026-12-21T16:18:33.869Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "🤖 Android"
+      ],
+      "status_tags": [
+        {
+          "tag": "💬 Waiting on user",
+          "applied_at": "2026-12-21T16:19:31.527Z"
+        }
+      ],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": []
+    },
+    {
+      "id": "1584562747272863774",
+      "title": "Rewatched title missing its 2x indicator",
+      "body": "The movie [Midnight Runners](https://www.themoviedb.org/movie/453127) doesn't display the pink colour or 2x rewatch symbol, despite being marked as rewatched. I'm not sure if I've other titles affected by the same issue. This happens both on web and mobile.\n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 4.0.7.0\nApp Version: 1.7.780-01a294d9",
+      "author_key": "Coral Wren",
+      "posted_at": "2026-12-21T13:26:38.702Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-21T16:38:53.579Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-21T16:38:53.579Z"
+      },
+      "tags": [
+        "🎨 UI",
+        "🌐 Web",
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": [
+        {
+          "url": "./assets/bugs/1584562747272863774/1584562747524255874.webp"
+        }
+      ]
+    },
+    {
+      "id": "1584589382801690654",
+      "title": "Celebration screen missing when finishing an on-air series on its final release date",
+      "body": "It took me a while to actually notice this, but the ending celebration screen of a series doesn't appear when you are finishing an on-air series on the release date of its final episode.\n\nThis seems to happen because the series status isn't updated from \"Airing\" to \"Ended\" until the following day. As a result, users who exclusively watch on-air series and are able to keep up with their release schedules will never see the cute celebration screen or have the opportunity to share it on their social media.\n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 4.0.7.0\nApp Version: 1.7.780-01a294d9",
+      "author_key": "Teal Panda",
+      "posted_at": "2026-12-21T15:12:29.107Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-21T16:38:48.558Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-21T16:38:48.558Z"
+      },
+      "tags": [
+        "🎨 UI",
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": []
+    },
+    {
+      "id": "1584585516719013970",
+      "title": "Award Notifications Incorrectly Appearing Under Releases",
+      "body": "Award wins and nominations notifications incorrectly appear under the notifications \"Releases\" tab. These aren't releases, they're award announcements. I also haven't selected anywhere that I want to receive these type of notifications.\n\nWhat you did right before it happened: It's not related to anything I did. These are new notifications that are being incorrectly displayed, and I'm unable to disable them.\n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 4.0.7.0\nApp Version: 1.7.780-01a294d9",
+      "author_key": "Sage Otter",
+      "posted_at": "2026-12-21T14:57:07.361Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-21T16:38:43.881Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-21T16:38:43.881Z"
+      },
+      "tags": [
+        "🔔 Notifications",
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": [
+        {
+          "url": "./assets/bugs/1584585516719013970/1584585516911820881.webp"
+        }
+      ]
+    },
+    {
+      "id": "1584577968704061450",
+      "title": "New episode release notifications aren't reflected in the notification bell count",
+      "body": "I've had in-app notifications for new releases enabled from the start, but I don't think I've ever seen them reflected in the notification bell count. The notification bell seems to only count \"Activity\" notifications (comments, reactions, follows and badge/challenge updates), while new episode releases are only indicated by a tiny grey dot on the \"Releases\" tab.\n\nI missed my chance to take a screenshot today, but I can try and take a screenshot tomorrow or Friday if needed. 😉 \n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 4.0.7.0\nApp Version: 1.7.780-01a294d9",
+      "author_key": "Velvet Fox",
+      "posted_at": "2026-12-21T14:27:07.774Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-21T16:38:39.545Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-21T16:38:39.545Z"
+      },
+      "tags": [
+        "🔔 Notifications",
+        "🎨 UI",
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": []
+    },
+    {
+      "id": "1584574276181164113",
+      "title": "Own activity notifications displaying default posters",
+      "body": "Notifications for my own activity display the default posters instead of my selected ones. However, when opening the activity itself through the notification, the correct selected poster is displayed. Since these are reactions to my own activity, the notification should display my selected poster rather than the default artwork.\n\nWhat you did right before it happened: Not something I've done at the moment, but every title that I hand picked the poster that same poster is not used in notifications of my activity, the poster used is the default one. However if I click that notification the poster I selected appears.\n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 4.0.7.0\nApp Version: 1.7.780-01a294d9",
+      "author_key": "Coral Fox",
+      "posted_at": "2026-12-21T14:12:27.408Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-21T16:38:35.082Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-21T16:38:35.082Z"
+      },
+      "tags": [
+        "🔔 Notifications",
+        "🎨 UI",
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": [
+        {
+          "url": "./assets/bugs/1584574276181164113/1584574276852261079.webp"
+        }
+      ]
+    },
+    {
+      "id": "1584570859765506098",
+      "title": "Unable to preserve a selected default poster when customizing artwork",
+      "body": "When customizing artwork, selecting the currently displayed default poster as my preferred choice doesn't preserve that specific artwork. Since that first option it's treated as the default poster, any future changes to the default artwork are automatically applied to my selection.\n\nAs shown in the attached image, this series has 7 different posters available. If I want to keep the current default poster as my personal choice, it doesn't get applied, because my selection will always follow whatever poster becomes the new default.\n\nI hope this makes sense, it was hard to put it into words! 😄 \n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 4.0.7.0\nApp Version: 1.7.780-01a294d9",
+      "author_key": "Lilac Sparrow",
+      "posted_at": "2026-12-21T13:58:52.871Z",
+      "status": "off_topic",
+      "resolved_at": "2026-12-21T16:38:30.706Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-21T16:38:30.706Z"
+      },
+      "tags": [
+        "🎨 UI",
+        "🌐 Web",
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": [
+        {
+          "url": "./assets/bugs/1584570859765506098/1584570860268683344.webp"
+        }
+      ]
+    },
+    {
+      "id": "1584566012878131332",
+      "title": "Incorrect notification symbol for badge upgrades",
+      "body": "The notification symbol displayed for a badge upgrade doesn't match the actual badge symbol. However, the correct symbol is displayed when someone reacts to that same activity.\n\nWhat you did right before it happened: Okay... It's not something I've done. It's that simple, the icons displayed in the notifications don't match.\n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 4.0.7.0\nApp Version: 1.7.780-01a294d9",
+      "author_key": "Amber Wren",
+      "posted_at": "2026-12-21T13:39:37.283Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-21T16:38:26.296Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-21T16:38:26.296Z"
+      },
+      "tags": [
+        "🔔 Notifications",
+        "🎨 UI",
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": [
+        {
+          "url": "./assets/bugs/1584566012878131332/1584566013381574708.webp"
+        }
+      ]
+    },
+    {
+      "id": "1584564224359932005",
+      "title": "Finale Night badge not counting eligible titles",
+      "body": "The Finale Night badge doesn't seem to be counting all series finished on the original broadcast date of their final episode. I recently noticed this with the series [A Love to Kill](https://www.themoviedb.org/tv/2619-a-love-to-kill). Its final episode originally aired on December 20, 2005, and I watched it on December 20, 2026. I'm not sure if I've other watched titles affected with this same issue.\n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 4.0.7.0\nApp Version: 1.7.780-01a294d9",
+      "author_key": "Amber Seal",
+      "posted_at": "2026-12-21T13:32:30.867Z",
+      "status": "off_topic",
+      "resolved_at": "2026-12-21T16:38:20.853Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-21T16:38:20.853Z"
+      },
+      "tags": [
+        "🎨 UI",
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": [
+        {
+          "url": "./assets/bugs/1584564224359932005/1584564224842272928.webp"
+        }
+      ]
+    },
+    {
+      "id": "1584557859901931691",
+      "title": "Blocked users still appearing in certain areas",
+      "body": "I've blocked two users because they repeatedly spam unrelated GIFs in the comment sections of newly released episodes. While in the \"Today\" releases under the \"For You\" section, their comments aren't included in the total count, in the season overview and episode pages, comments from blocked users are still counted, even though I can't see them.\n\nI believe the comment count should only include comments visible to me. When a series has hundreds of comments it goes unnoticed, but when there are only a few or even a single comment, it's quite disappointing to open an apparently active comment section just to find it completely empty.\n\nI'm not adding screenshots or being too specific to be respectful, but if needed I'll send them through ModMail. 😉 \n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 4.0.7.0\nApp Version: 1.7.780-01a294d9",
+      "author_key": "Golden Finch",
+      "posted_at": "2026-12-21T13:07:13.462Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-21T16:38:16.363Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-21T16:38:16.363Z"
+      },
+      "tags": [
+        "🎨 UI",
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 4,
+      "activity_7d": 4,
+      "comments": [
+        {
+          "text": "my two cents: i don't think that's a bug. i would rather see the total amount of comments rather than the amount that is visible to me",
+          "date": "2026-12-21T13:11:15.268Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Lilac Robin",
+          "team_name": "Eli",
+          "reactions": []
+        },
+        {
+          "text": "It's a bug when the information isn't consistent in all the places. If it should be visible, then it needs to be visible everywhere.",
+          "date": "2026-12-21T13:12:00.721Z",
+          "is_team": false,
+          "author_key": "Golden Finch",
+          "reactions": []
+        },
+        {
+          "text": "indeed, this part is, i didn't read properly :)",
+          "date": "2026-12-21T13:13:35.872Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Lilac Robin",
+          "team_name": "Eli",
+          "reactions": [
+            {
+              "emoji": "💜",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "text": "But in my opinion, I don't want to see their comments being counted. Like I said a comment section with hundreds of comments goes unnoticed, a comment section with a single comment it's noticeable and disappointing.\n\nI'm being completely honest here, I know exactly who it's from and I'm not the only person that voiced our annoyance towards their type of comments. After a month of considering my options, blocking was the only option I had at my disposable to stop seeing their GIF spam. I'm pleased with this option, I just don't want to be mislead into believing I've something to read, when in fact I have nothing. 🙁",
+          "date": "2026-12-21T13:22:21.587Z",
+          "is_team": false,
+          "author_key": "Golden Finch",
+          "reactions": []
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "1584555800502730883",
+      "title": "HLTB/CSV import doesn't set start & finish dates on games already in the library",
+      "body": "[identity removed]\nDevice / OS: Web\n\nWhat happened\nMy games first came into Refract from my PSN, Steam and Xbox syncs. Then I imported my HowLongToBeat export. For games already in my library, the import changed the status (Completed/Dropped) but left start and finish dates empty. Games the HLTB import created itself got their dates.\n\nFrom my backup (format 4.6), 212 games are missing dates that are in my HLTB file (109 PSN, 66 Steam, 37 Xbox). All 80 games the HLTB import created have theirs.\n\nExamples\n• Final Fantasy XVI (synced from PSN): HLTB has 2026-10-15 → 2026-11-06. Refract shows Completed, no dates.\n• Gran Turismo 7: the finish date is the day I ran the import (2026-12-21) instead of HLTB's 2022-04-30.\n\nThe CSV import can't fix it either\nI tried the CSV template with status, started_date and finished_date:\n• Same status → \"already in the library\", nothing changed.\n• Different status (On Hold → Played, with finished_date) → the status changed, but the dates stayed empty.\n\nTo reproduce\n\nSync a store so a game is in the library with no dates.\nImport an HLTB export where that game has a Start and Completion date.\nThe status updates, but the dates stay empty.\nExpected: when an import matches a game that's already in the library, fill in empty start and finish dates from the file.",
+      "author_key": "Lilac Tern",
+      "posted_at": "2026-12-21T12:59:02.463Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-21T16:38:12.051Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-21T16:38:12.051Z"
+      },
+      "tags": [
+        "🔗 Import"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 1,
+      "comments": [
+        {
+          "text": "I skipped device and app version, because it's not related to the mobile app but the import ran in the web app.",
+          "date": "2026-12-21T13:00:39.459Z",
+          "is_team": false,
+          "author_key": "Lilac Tern",
+          "reactions": []
+        }
+      ],
+      "images": []
+    },
     {
       "id": "1584542272144543894",
       "title": "Muted titles still appear in the feed in grouped activities",
       "body": "Well, I've quite a big list of muted titles that I'm not interested in seeing in my feed, so I ended up noticing that I still see them in the feed when they're included in grouped activities, such as multiple ratings or multiple finished titles. They should be excluded regardless of whether the activity is displayed individually or grouped.\n\nNot attaching an image/video because I think it's easy to figure out. 😄 \n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 4.0.7.0\nApp Version: 1.7.780-01a294d9",
       "author_key": "Ivory Lynx",
       "posted_at": "2026-12-21T12:05:17.051Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
+      "status": "fixed",
+      "resolved_at": "2026-12-21T16:38:07.348Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-21T16:38:07.348Z"
+      },
       "tags": [
         "🎨 UI",
-        "⏳ Waiting on us",
         "🤖 Android"
       ],
       "status_tags": [],
@@ -31,12 +372,13 @@
       "body": "There seems to be a bug in the Continue section.\n\nWhen I mark an episode as watched by clicking the checkmark icon on a show card, the progress updates, but the poster for the next episode doesn't load.\n\nInstead, the next episode's artwork is missing or fails to update.",
       "author_key": "Golden Lynx",
       "posted_at": "2026-12-21T11:57:42.025Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
+      "status": "fixed",
+      "resolved_at": "2026-12-21T16:38:03.012Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-21T16:38:03.012Z"
+      },
       "tags": [
         "🌐 Web",
-        "⏳ Waiting on us",
         "🤖 Android"
       ],
       "status_tags": [],
@@ -129,7 +471,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.987878755608026,
+      "score": 0.9703734084241628,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -521,7 +863,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000020550022711191436,
+      "score": 0.000020185873487257335,
       "reactions": [],
       "comments_count": 8,
       "activity_7d": 0,
@@ -609,7 +951,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 0.0002818883164605515,
+      "score": 0.0002768932167899655,
       "reactions": [
         {
           "emoji": "👆",
@@ -673,7 +1015,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000001954266360963562,
+      "score": 0.00000191963649272902,
       "reactions": [
         {
           "emoji": "🤔",
@@ -797,7 +1139,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.000017266389872465844,
+      "score": 0.000016960427073272543,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -852,7 +1194,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000060301641019414196,
+      "score": 0.00005923308766121205,
       "reactions": [],
       "comments_count": 5,
       "activity_7d": 0,
@@ -944,7 +1286,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00008459188301801059,
+      "score": 0.00008309290323657407,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -1230,7 +1572,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.0009188688002850849,
+      "score": 0.0009025863189845231,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -1936,7 +2278,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.4940773565111818,
+      "score": 1.4676021006188946,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 1,
@@ -2093,7 +2435,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 10.538886613189563,
+      "score": 10.352136095428198,
       "reactions": [
         {
           "emoji": "👍🏽",
@@ -2474,7 +2816,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.110805921082409,
+      "score": 1.0911222876485973,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 2,
@@ -2588,7 +2930,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.2392743535231974,
+      "score": 1.2173142418279832,
       "reactions": [],
       "comments_count": 8,
       "activity_7d": 2,
@@ -2669,7 +3011,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 8.403974939274093,
+      "score": 8.255055349495152,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -2771,7 +3113,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 4.028492240990127,
+      "score": 3.957106805372953,
       "reactions": [
         {
           "emoji": "☝️",
@@ -2779,7 +3121,7 @@
         }
       ],
       "comments_count": 3,
-      "activity_7d": 1,
+      "activity_7d": 0,
       "comments": [
         {
           "text": "[mention removed]",
@@ -2892,7 +3234,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.28162192335139646,
+      "score": 0.27663154420328007,
       "reactions": [
         {
           "emoji": "💜",
@@ -2947,7 +3289,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.31879982658486644,
+      "score": 0.31315064988697444,
       "reactions": [
         {
           "emoji": "💜",
@@ -3099,7 +3441,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.604012178544505,
+      "score": 0.5933089998105971,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3334,7 +3676,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.9520590547594414,
+      "score": 0.9351884375926143,
       "reactions": [],
       "comments_count": 6,
       "activity_7d": 0,
@@ -3805,7 +4147,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.1940525610056389,
+      "score": 0.19061392298145072,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3837,7 +4179,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.07013559946096852,
+      "score": 0.06889278700899212,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3898,7 +4240,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.5522488546513884,
+      "score": 0.5424629291239047,
       "reactions": [
         {
           "emoji": {
@@ -3995,7 +4337,7 @@
         }
       ],
       "reactors_unique": 1,
-      "score": 0.4646878953987059,
+      "score": 0.4564535620911876,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4323,7 +4665,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.08768742187220106,
+      "score": 0.08613358871725488,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -4358,7 +4700,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.020912812771767996,
+      "score": 0.020542234858149842,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -4397,7 +4739,7 @@
         }
       ],
       "reactors_unique": 6,
-      "score": 0.3002165233986541,
+      "score": 0.2948966453846856,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4500,7 +4842,7 @@
         }
       ],
       "reactors_unique": 1,
-      "score": 1.4157454240444987,
+      "score": 1.3906582207503948,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4721,7 +5063,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.14636024219071955,
+      "score": 0.1437667186040261,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4805,7 +5147,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.31133064493142826,
+      "score": 0.30581382315794425,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4963,7 +5305,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.13523367078575455,
+      "score": 0.13283731157202108,
       "reactions": [
         {
           "emoji": "👍",
@@ -5835,7 +6177,7 @@
         }
       ],
       "reactors_unique": 4,
-      "score": 0.06037699055057048,
+      "score": 0.05930710198833077,
       "reactions": [
         {
           "emoji": "😂",
@@ -5950,7 +6292,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.004438024482603687,
+      "score": 0.004359382079436863,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -5983,7 +6325,7 @@
         }
       ],
       "reactors_unique": 0,
-      "score": 0.039251426447179244,
+      "score": 0.038555885781364624,
       "reactions": [],
       "comments_count": 19,
       "activity_7d": 0,
@@ -6378,7 +6720,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.0012186959588986986,
+      "score": 0.0011971004991816183,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6413,7 +6755,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.0011526813259147024,
+      "score": 0.001132255654557823,
       "reactions": [],
       "comments_count": 6,
       "activity_7d": 0,
@@ -6537,7 +6879,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.00003164537598731815,
+      "score": 0.00003108461557995322,
       "reactions": [
         {
           "emoji": "💜",
@@ -6781,7 +7123,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.0013696997907016511,
+      "score": 0.0013454285223523897,
       "reactions": [],
       "comments_count": 8,
       "activity_7d": 0,
@@ -6941,7 +7283,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00010004580394654609,
+      "score": 0.00009827297856445248,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -7011,7 +7353,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.00011741721329534322,
+      "score": 0.00011533656415451665,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -7082,7 +7424,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.0000010566786126221149,
+      "score": 0.0000010379541225258286,
       "reactions": [
         {
           "emoji": "‼️",
@@ -7153,7 +7495,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000010627117590086538,
+      "score": 0.000010438803607300574,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -7180,7 +7522,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000734374067709147,
+      "score": 0.0007213608584007215,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -7270,7 +7612,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000009251018346681182,
+      "score": 0.000009087089031425003,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -7413,7 +7755,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00006516440325360816,
+      "score": 0.00006400968108096507,
       "reactions": [],
       "comments_count": 7,
       "activity_7d": 0,
@@ -7575,7 +7917,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00003495543092176049,
+      "score": 0.000034336015886490926,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -7629,7 +7971,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.00004925866260564794,
+      "score": 0.00004838579234112459,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -7964,7 +8306,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000002794100992716631,
+      "score": 0.0000027445891394991985,
       "reactions": [
         {
           "emoji": "💜",
@@ -7990,7 +8332,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.00006545842006833727,
+      "score": 0.00006429848787736905,
       "reactions": [
         {
           "emoji": "👆",
@@ -8117,7 +8459,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.0004856316543801383,
+      "score": 0.00047702619478791764,
       "reactions": [],
       "comments_count": 5,
       "activity_7d": 0,
@@ -8236,10 +8578,10 @@
           "text": "there is a suggestion related to this here\nhttps://discord.com/channels/1490347491151970366/1514182910872129547",
           "date": "2026-07-18T05:55:58.499Z",
           "is_team": true,
-          "team_role": "mod",
           "author_key": "Misty Wren",
-          "team_name": "Eli",
-          "reactions": []
+          "reactions": [],
+          "team_role": "mod",
+          "team_name": "Eli"
         },
         {
           "text": "Ah that's nice.. but it feels like a bug or a problem that needs to be fixed instead of a suggestion for the section 😅😌",
@@ -8249,11 +8591,7 @@
           "reactions": []
         }
       ],
-      "images": [
-        {
-          "url": "./assets/bugs/1527805428392529971/1527805429114081340.webp"
-        }
-      ]
+      "images": []
     },
     {
       "id": "1525764143016054914",
@@ -8279,9 +8617,7 @@
           "text": "Can you DM me the files so we can fix this 😊",
           "date": "2026-07-12T07:22:43.844Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Lilac Wren",
-          "team_name": "J",
           "reactions": [
             {
               "emoji": {
@@ -8290,7 +8626,9 @@
               },
               "count": 1
             }
-          ]
+          ],
+          "team_role": "dev",
+          "team_name": "J"
         },
         {
           "text": "Omg didn’t expect such a fast reply thank you!! I’ll grab my laptop and DM the files now",
@@ -8317,15 +8655,15 @@
           "text": "I would recommend to reimport and send your usernames and we will try to bump you tomorrow or the day after when we have more time 🙏🏾",
           "date": "2026-07-13T19:25:01.546Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Lilac Wren",
-          "team_name": "J",
           "reactions": [
             {
               "emoji": "💜",
               "count": 1
             }
-          ]
+          ],
+          "team_role": "dev",
+          "team_name": "J"
         },
         {
           "text": "No rush from my side, not going to change the past and I have the backup. If you say the import will now consider the watch history, I’ll reimport and let it go through the normal process. If not, I can wait until Trakt import is fixed.\n\nThanks a lot, I really appreciate your work and the team.",
@@ -8345,9 +8683,7 @@
           "text": "hi, i think it will be done by the thursday probably, sorry for the delay 🥲",
           "date": "2026-07-14T21:46:59.289Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Lilac Wren",
-          "team_name": "J",
           "reactions": [
             {
               "emoji": {
@@ -8356,7 +8692,9 @@
               },
               "count": 1
             }
-          ]
+          ],
+          "team_role": "dev",
+          "team_name": "J"
         },
         {
           "text": "Okee thanks for letting me know! Queue hasn’t gone down much overnight but hopefully not too long of a wait again 🤞🏽",
@@ -8366,11 +8704,7 @@
           "reactions": []
         }
       ],
-      "images": [
-        {
-          "url": "./assets/bugs/1525764143016054914/1525764143704051802.webp"
-        }
-      ]
+      "images": []
     },
     {
       "id": "1499036207638905004",
@@ -8395,10 +8729,10 @@
           "text": "Hey what's your username?",
           "date": "2026-04-29T13:19:22.410Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "[identity removed]",
@@ -8418,15 +8752,15 @@
           "text": "Yeah I know this happens and I'm hunting this bug\nThanks to your report I'll be able to pinpoint it a bit better",
           "date": "2026-04-29T14:15:24.165Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "👍",
               "count": 1
             }
-          ]
+          ],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "happened to [name removed] for few times",
@@ -8439,24 +8773,24 @@
           "text": "Thanks [mention removed] ! Don't hesitate to screenshot and tell the exact date + username when it happens as I can see the logs \nI've investigated [name removed] and have some solutions, I hope they'll be enough",
           "date": "2026-04-29T16:16:03.693Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "👍",
               "count": 2
             }
-          ]
+          ],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "I've deployed a better monitoring now, if it happens again I'll catch it.\nJust report here with approximate datetime and username 🙏",
           "date": "2026-04-30T12:26:54.065Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "Exooo just happened to [name removed]. 1:09am BST",
@@ -8474,9 +8808,7 @@
           "text": "Ok thanks, telemetry caught it finally. My Auth provider (Clerk software) is disconnecting you for a reason I have yet to investigate. But now I know where it comes from.\nI'll investigate this tomorrow!",
           "date": "2026-05-04T00:22:43.251Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "❤️",
@@ -8490,29 +8822,29 @@
               "emoji": "🙏",
               "count": 1
             }
-          ]
+          ],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "I think it might come from the Clerk subscription, I have a free tier and might be needing to go to the Pro tier. \nIt's counter-intuitive as I thought I had \"7 days\" by default seeing this screen in the settings. \nI've sent an email to Clerk support to make sure the Pro tier will unlock everything relative to session lifetime.",
           "date": "2026-05-04T08:34:15.182Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "🧐",
               "count": 1
             }
-          ]
+          ],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "Alright they answered [name removed] and provided some logging enhancements and a fix. \nI'll be able to monitor iOS memory that might be one of the reasons here.\nKeep [name removed] posted if this happens after 6 may 11am UTC.",
           "date": "2026-05-05T23:36:46.658Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "💜",
@@ -8522,7 +8854,9 @@
               "emoji": "👍",
               "count": 1
             }
-          ]
+          ],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "I also got logged out just now",
@@ -8549,28 +8883,28 @@
           "text": "Logged out 2 min ago 13:34 CEST",
           "date": "2026-05-07T11:36:43.617Z",
           "is_team": true,
-          "team_role": "mod",
           "author_key": "Misty Sparrow",
-          "team_name": "giN",
-          "reactions": []
+          "reactions": [],
+          "team_role": "mod",
+          "team_name": "giN"
         },
         {
           "text": "Android",
           "date": "2026-05-07T11:36:47.969Z",
           "is_team": true,
-          "team_role": "mod",
           "author_key": "Misty Sparrow",
-          "team_name": "giN",
-          "reactions": []
+          "reactions": [],
+          "team_role": "mod",
+          "team_name": "giN"
         },
         {
           "text": "Thanks, [name removed] too, and J as well.\nI'm monitoring this right now.",
           "date": "2026-05-07T11:46:15.660Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "Just got logged out now",
@@ -8583,10 +8917,10 @@
           "text": "What exact phone do you have?",
           "date": "2026-05-07T21:43:48.698Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "iPhone 17 pro",
@@ -8604,15 +8938,15 @@
           "text": "Just got logged out!\n[identity removed]\nPhone: Moto g84",
           "date": "2026-05-10T11:59:06.348Z",
           "is_team": true,
-          "team_role": "mod",
           "author_key": "Azure Heron",
-          "team_name": "Ago",
           "reactions": [
             {
               "emoji": "👍🏼",
               "count": 1
             }
-          ]
+          ],
+          "team_role": "mod",
+          "team_name": "Ago"
         },
         {
           "text": "Logged out at like 7:05pm \nUser [mention removed]\nmodel: iPhone 16 pro",
@@ -8630,61 +8964,61 @@
           "text": "Just opened the app 11:29 BST and I’m logged out iPhone 15 iOS 26.4",
           "date": "2026-05-11T10:29:25.533Z",
           "is_team": true,
-          "team_role": "mod",
           "author_key": "Misty Seal",
-          "team_name": "Sage",
           "reactions": [
             {
               "emoji": "👍🏼",
               "count": 1
             }
-          ]
+          ],
+          "team_role": "mod",
+          "team_name": "Sage"
         },
         {
           "text": "Cool, will check the new monitoring",
           "date": "2026-05-11T10:31:32.286Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "Ok monitoring from server is up, I need to monitor now from client with a new OTA, I'm doing it on the next one 633 or 634",
           "date": "2026-05-11T11:12:46.318Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "💜",
               "count": 1
             }
-          ]
+          ],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "After that I will have the full picture",
           "date": "2026-05-11T11:12:57.607Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "Alright all monitoring is up and I could find one fix for some logouts on iOS. Some other unknown errors may happen, so when you have a specific time & username of loggout drop it here and I'll fix the others!",
           "date": "2026-05-11T18:29:45.722Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "💜",
               "count": 1
             }
-          ]
+          ],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "Hey! Just [name removed] again. 19:48 GMT+1",
@@ -8702,33 +9036,33 @@
           "text": "Let's check this",
           "date": "2026-05-11T18:56:04.295Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "I hope you had the last OTA",
           "date": "2026-05-11T18:56:14.008Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "Amazing [mention removed], lots of findings here. You actually are the only user to get both patterns of signouts. Don't know why yet, but I get closer thanks to your feedback.\nI'll push a new monitoring in production on the very precise part of the code that triggered something. I'll do it until I find the exact right pattern.",
           "date": "2026-05-11T20:07:34.994Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "😂",
               "count": 3
             }
-          ]
+          ],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "https://tenor.com/view/star-warrs-obi-wan-chosen-one-you-were-the-chosen-one-gif-5015340",
@@ -8769,9 +9103,7 @@
           "text": "Okay I've got logged out and found the thing. It might be one of them, other logouts may occur but this one will normally not happen again.\n\nExplanation for those who are technically interested:\n*When you reopen Refract after a long break, your login token (which lives for 5 minutes max) has expired. \n\nTwo things happen at once — the app tries to refresh your token, and Refract tries to fetch your latest data. \n\nIt's a race. Most of the time the token refresh wins. But sometimes the data fetch wins, hits the server with the old expired token, gets rejected, and the app thinks \"guess they're logged out\" → boom, login screen.\n\nThe fix: when you come back to the app, we now wait for a fresh token before fetching anything else. Takes less than a second usually, completely invisible. In rare cases (slow network), you might see a brief \"loading\" moment instead of being logged out. \n\nMuch better tradeoff.*",
           "date": "2026-05-13T10:32:39.883Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "💜",
@@ -8781,16 +9113,18 @@
               "emoji": "🔥",
               "count": 6
             }
-          ]
+          ],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "https://tenor.com/view/cry-crying-tears-funny-kurt-angle-gif-9281422",
           "date": "2026-05-13T10:47:08.167Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Golden Panda",
-          "team_name": "J",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "J"
         },
         {
           "text": "Got logged out again\nUser [mention removed]\nModel: OnePlus 13r",
@@ -8822,29 +9156,29 @@
           "text": "Thanks\nGot a new findings thanks to you! \nWill update the app later",
           "date": "2026-05-14T10:07:27.903Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "💜",
               "count": 2
             }
-          ]
+          ],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "Logged out at 2:34 PM CEST time. [mention removed]",
           "date": "2026-05-14T12:37:46.683Z",
           "is_team": true,
-          "team_role": "mod",
           "author_key": "Misty Sparrow",
-          "team_name": "giN",
           "reactions": [
             {
               "emoji": "👍🏼",
               "count": 1
             }
-          ]
+          ],
+          "team_role": "mod",
+          "team_name": "giN"
         },
         {
           "text": "logged out \n@[name removed] \nxiaomi mi 11 lite / android 14\nhyper OS 2.0.6.0",
@@ -8862,24 +9196,24 @@
           "text": "Logout update pushed tonight \nSome issues will be fixed",
           "date": "2026-05-14T22:00:26.192Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "💜",
               "count": 1
             }
-          ]
+          ],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "[identity removed]\nThe time of the logouts was 1 hour ago (16 pm).",
           "date": "2026-05-15T15:01:53.125Z",
           "is_team": true,
-          "team_role": "mod",
           "author_key": "Lilac Wren",
-          "team_name": "megtortem",
-          "reactions": []
+          "reactions": [],
+          "team_role": "mod",
+          "team_name": "megtortem"
         },
         {
           "text": "Logged out right now, 02:35 GMT+1",
@@ -8918,33 +9252,33 @@
           "text": "Thanks guys. It's helping",
           "date": "2026-05-16T19:36:46.249Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "I'm going to deploy a release tomorrow or Monday when I have a steady amount of time to test if this breaks anything before releasing.",
           "date": "2026-05-16T19:37:19.256Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "👍",
               "count": 2
             }
-          ]
+          ],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "Normally I'll be able to push an update this afternoon",
           "date": "2026-05-17T11:05:50.654Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "I am definitely don't remember but i have been using TV Time for 5 years now so there's that, but apparently on 18 October 2020 it's all just blank without a rating for most series I've watched on TV Time, so like The Boys Season 1 until Season 2 it's watched without a rating unfortunately 🙁💔\n\nI just open both apps side by side on my tablet to rate them on Refract, if you're curious how i rate it fast.",
@@ -8957,24 +9291,24 @@
           "text": "Loged out right now!",
           "date": "2026-05-17T15:07:04.780Z",
           "is_team": true,
-          "team_role": "mod",
           "author_key": "Azure Heron",
-          "team_name": "Ago",
-          "reactions": []
+          "reactions": [],
+          "team_role": "mod",
+          "team_name": "Ago"
         },
         {
           "text": "For today it might be ok, just you synchronizing with the new authentication system. \nLet's check if this happens again now you've downloaded the new update.",
           "date": "2026-05-17T15:08:00.305Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "❤️",
               "count": 1
             }
-          ]
+          ],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "I just got randomly logout",
@@ -8999,19 +9333,19 @@
           "text": "Just opened app at 12:24 and was logged out",
           "date": "2026-05-18T11:24:40.995Z",
           "is_team": true,
-          "team_role": "mod",
           "author_key": "Misty Seal",
-          "team_name": "Sage",
-          "reactions": []
+          "reactions": [],
+          "team_role": "mod",
+          "team_name": "Sage"
         },
         {
           "text": "Thanks! 🔥",
           "date": "2026-05-18T11:45:02.953Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "logged out now",
@@ -9038,10 +9372,10 @@
           "text": "Yeah [name removed] too\nI almost don't have any logouts this is why it's hard to debug and thank you for your feedbacks",
           "date": "2026-05-18T16:15:56.948Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "Logged out right now. \niPhone 12 Mini\niOS 26.2",
@@ -9054,10 +9388,10 @@
           "text": "Let's see if it happens again now you have the new update!",
           "date": "2026-05-19T15:58:43.882Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "Hello It logged [name removed] out again 🙁\nOppo reno 15F 5G\nAndroid 16",
@@ -9077,10 +9411,10 @@
           "text": "Yeah it happened at the very same second I released the new version so maybe this one is specific",
           "date": "2026-05-20T23:16:45.728Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "Logged out just now version 649",
@@ -9100,24 +9434,24 @@
           "text": "Yeah \n95% of logouts have stopped according to statistics 🔥",
           "date": "2026-05-21T12:43:24.831Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "The last ones are the « Sage » ones (as she's reported it first), and [name removed] just had the same. Normally these will be vanquished with 1.6 as I'll upgrade some packages!",
           "date": "2026-05-21T12:43:59.187Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "🔥",
               "count": 5
             }
-          ]
+          ],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "I’m on 1.5.650 and I just was logged out",
@@ -9137,10 +9471,10 @@
           "text": "Thanks, confirmed they're both cases that need package upgrade.",
           "date": "2026-05-23T08:46:13.242Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "Logged out @ 10:29 BST",
@@ -9153,10 +9487,10 @@
           "text": "Hey [mention removed], what's your username? [name removed]?",
           "date": "2026-05-23T09:54:56.374Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "Got logged out, tried to log back in and it was an entirely new account Exooo",
@@ -9183,33 +9517,33 @@
           "text": "Thanks guys, I'll have a look",
           "date": "2026-05-23T15:08:01.517Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "[mention removed] Hey, I checked your logs carefully.\n\nYou tapped the \"Delete Account\" button in Settings 3 times this morning between 7:57 and 10:42 EDT. Each time, Clerk creates a fresh new user when you sign back in after a deletion — that's the standard behavior, deleted accounts can't be revived.\n\nThe fatal moment was your second Delete tap at 7:58 EDT — you had just re-signed in to your original account (10 days of history, the library and diary you'd built). By tapping Delete then, you erased all of that, and unfortunately it's irrecoverable from our side.\n\nDoes it ring a bell of your experience? Or am I reading the logs wrongfully?",
           "date": "2026-05-23T15:44:28.198Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "😢",
               "count": 1
             }
-          ]
+          ],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "It's indeed something related to multi device! I need to upgrade this soon! Does it happen a lot?",
           "date": "2026-05-23T15:46:58.208Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "This sounds like it could've happened because when I was logged out, I signed back in and it showed [name removed] a entirely different account so I clicked delete account Exooo",
@@ -9236,19 +9570,19 @@
           "text": "Ahhh if so, maybe it's just that it expired the old 7 day token",
           "date": "2026-05-23T17:28:55.084Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "I've upgraded to 365 days lol\nBut I needed to take a premium package to do so\nAnd it's more $$ every month..",
           "date": "2026-05-23T17:29:21.247Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "Yes @[name removed]",
@@ -9261,15 +9595,15 @@
           "text": "Logged out just now!\n[identity removed]",
           "date": "2026-05-24T20:21:48.745Z",
           "is_team": true,
-          "team_role": "mod",
           "author_key": "Azure Heron",
-          "team_name": "Ago",
           "reactions": [
             {
               "emoji": "👍🏼",
               "count": 1
             }
-          ]
+          ],
+          "team_role": "mod",
+          "team_name": "Ago"
         },
         {
           "text": "My phone got logout, not sure when exactly, i just rate a newest episode of Euphoria on my tablet and wanted to double-check it on my phone. v651.\nMost of the time it's fine, but sometimes this happened i guess",
@@ -9289,10 +9623,10 @@
           "text": "Just opened app and I’m logged out Exooo",
           "date": "2026-05-25T11:32:06.320Z",
           "is_team": true,
-          "team_role": "mod",
           "author_key": "Misty Seal",
-          "team_name": "Sage",
-          "reactions": []
+          "reactions": [],
+          "team_role": "mod",
+          "team_name": "Sage"
         },
         {
           "text": "logged out now",
@@ -9305,10 +9639,10 @@
           "text": "Yeah the exact afternoon I'm pushing lots of server updates you guys are getting loggedout, when I need nothing for days it calmed down a lot. I think there is something around there.",
           "date": "2026-05-25T12:59:58.373Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "logout 04:08h Portugal time, or 05:08h France time",
@@ -9356,9 +9690,7 @@
           "text": "Thanks for this precious feedback and sorry for this. \nI will make a deep analysis when I upgrade the package to 1.6\nThanks for the workaround as well",
           "date": "2026-05-31T20:44:49.372Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "💜",
@@ -9368,7 +9700,9 @@
               "emoji": "🫶",
               "count": 1
             }
-          ]
+          ],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "Logged out 19:35 BST",
@@ -9403,10 +9737,10 @@
           "text": "Ahahaha [name removed] too, forgot it even existed",
           "date": "2026-06-29T14:45:25.696Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "Logged out and also getting logged out immediately after logging in",
@@ -9419,15 +9753,15 @@
           "text": "Looking at it",
           "date": "2026-06-29T14:53:40.290Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "💜",
               "count": 1
             }
-          ]
+          ],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "Yup, Same for [name removed]",
@@ -9468,9 +9802,7 @@
           "text": "I pushed a new update to remove this behavior from the auth system to ever happen again, users who have signin issues should : \nkill app and reopen twice (it allows the new update to download in the background) ; if it doesnt work :\nyou can simply uninstall & reinstall, kill and reopen, if you have \"Refract v1.6.0-embedded\" it won't work, you need to kill it and open it back and you'll have v1.6.675\nEverything will be back to normal.\n\nAll users who didnt update the last OTA won't have issue, only if you used it during the last hour. Sorry again for this.\n\niOS and Android fixed.",
           "date": "2026-06-29T15:27:11.106Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "💜",
@@ -9487,7 +9819,9 @@
               },
               "count": 1
             }
-          ]
+          ],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "logged out today",
@@ -9500,15 +9834,15 @@
           "text": "Please refer to message above, it's my fault this time sorry!",
           "date": "2026-06-29T15:41:49.498Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "💜",
               "count": 1
             }
-          ]
+          ],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "I'm having same issue, not able to login. it is showing v1.6.675 but still issue facing",
@@ -9521,10 +9855,10 @@
           "text": "[mention removed] did you use \"Continue with\" or password?\n[mention removed] did you uninstall/reinstall ?",
           "date": "2026-06-29T16:41:00.763Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "yup, did a reinstall",
@@ -9537,19 +9871,19 @@
           "text": "so you killed the app to have the 675, then same question than [name removed]: did you use \"Continue with\" or password?",
           "date": "2026-06-29T16:41:56.666Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "I can't explain why but you need to reset password to clear this and connect again\nI will fix it so next time (hopefully never happens again) you won't have to password reset",
           "date": "2026-06-29T16:42:36.194Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "I use password",
@@ -9574,24 +9908,24 @@
           "text": "Yeah, sorry for that :/",
           "date": "2026-06-29T16:43:36.953Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "At least you account is more secured ahah but yeah, I understand the pain",
           "date": "2026-06-29T16:43:55.162Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "👍🏽",
               "count": 1
             }
-          ]
+          ],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "I think by accident I kind of did a new sign in. I personally would suggest the workflow is new or existing user first, as I went on auto pilot 🙂\nI'll try a password reset now",
@@ -9611,29 +9945,29 @@
           "text": "I've already fixed the issue of password reset, won't happen next time, but for this time you need to go through it sorry.........",
           "date": "2026-06-29T16:44:50.063Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "💜",
               "count": 1
             }
-          ]
+          ],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "Thansk for understanding guys",
           "date": "2026-06-29T16:45:05.265Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "💜",
               "count": 1
             }
-          ]
+          ],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "Sure, thanks for quick fix",
@@ -9682,10 +10016,10 @@
           "text": "did you did the uninstall first?",
           "date": "2026-06-29T17:03:07.468Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "No but I did sign in through password and it work , did not kick [name removed] back now",
@@ -9703,24 +10037,24 @@
           "text": "Promise I won't ahah",
           "date": "2026-06-29T17:04:12.310Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "Pinky swear",
           "date": "2026-06-29T17:04:21.300Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "😭",
               "count": 1
             }
-          ]
+          ],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "Google sign in will work in future?",
@@ -9733,19 +10067,19 @@
           "text": "Can you try loging out killing app and logging in back with SSO? now you've logging correctly with username?",
           "date": "2026-06-29T17:07:43.854Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "It will help [name removed] to have this info, whatever it's good or not",
           "date": "2026-06-29T17:07:55.803Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "SSO ? Means log with Google?",
@@ -9772,10 +10106,10 @@
           "text": "Crazy ok thanks",
           "date": "2026-06-29T17:13:56.939Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "Only logging with password work",
@@ -9793,10 +10127,10 @@
           "text": "[mention removed] can you give [name removed] your refract username? I'll investigate",
           "date": "2026-06-29T17:19:02.635Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "@[name removed] \n\nAlso i tried password logging was not working so I tried Google logging it worked ,idk what's happening",
@@ -9814,19 +10148,19 @@
           "text": "the auth was maybe getting corrupted, and I think the google one healed itself when you logged in",
           "date": "2026-06-29T17:21:11.130Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "now you have the update, it should be fixed hence Google is healed",
           "date": "2026-06-29T17:21:26.383Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "Yeah it's working fine now thanks",
@@ -9851,19 +10185,19 @@
           "text": "can you show [name removed] your screenshot login?",
           "date": "2026-06-29T17:37:45.278Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "can you try [mention removed] solution?",
           "date": "2026-06-29T17:38:25.681Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "[identity removed]",
@@ -9918,10 +10252,10 @@
           "text": "Can you use [name removed] method just above on Google? Just to try if it's only iOS/Apple?",
           "date": "2026-06-29T17:58:05.514Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "I don't have the time to click on \"update\". I get logged out immediately.",
@@ -9967,15 +10301,15 @@
           "text": "Yeah, basically the \"apply\" installs the new update asap, but the time you had (2 seconds) did it in the background",
           "date": "2026-06-29T18:07:10.086Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "❤️",
               "count": 1
             }
-          ]
+          ],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "I Just opened the app and i lt logged [name removed] out, i tried twice before i was able to log in",
@@ -9993,10 +10327,10 @@
           "text": "Great! Keeps healing by itself now",
           "date": "2026-06-29T18:21:13.609Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "What if add Update button on account login page? Maybe will be helpful?",
@@ -10049,19 +10383,19 @@
           "text": "Hey, sorry for this. You can bypass this by using this method and clicking really fast on Apply.",
           "date": "2026-06-29T19:48:38.506Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "this",
           "date": "2026-06-29T19:48:49.545Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "I did that and a message appeared, but the problem still exists.",
@@ -10074,10 +10408,10 @@
           "text": "Can you now kill the app and try again? \nIf this doesnt work, the safe method is: \n* uninstall & reinstall, \n* open abd see if you have \"Refract v1.6.0-embedded\" on the bottom\n* kill and reopen the app and you'll have v1.6.675\nNormally the logging should work fine",
           "date": "2026-06-29T19:58:52.721Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "i got logged out also and I've tried logging back it but it keeps kicking [name removed] out.",
@@ -10090,10 +10424,10 @@
           "text": "[name removed] said: *I fixed mine on ios by spamming the “apply” updates button just before it logged [name removed] out again and it worked fine when i relaunched the app.*\n\nWould it work to you?",
           "date": "2026-06-29T20:05:26.709Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "thank you, i followed the instructions and force stopped the app and it ended up working. if it logs [name removed] out again, then I'd do this. appreciate the help",
@@ -10111,10 +10445,10 @@
           "text": "Thanks a lot, an update will come tonight to put more protection for next time",
           "date": "2026-06-29T20:07:27.585Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "I wonder why change icon causes bug total app, I had to wait 1 hour, still issue continues, so I uninstalled\nand install, login, then force logout, then try login + tap update button quick as possible, then logout, then restart\napp, then worked all fine :SweatHD:",
@@ -10134,10 +10468,10 @@
           "text": "The auth provider is changing its system and hence provoking disconnections. Will release some patches tomorrow when it'll be more stable",
           "date": "2026-06-30T00:53:41.635Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "Was just reading through this to see if it was [name removed]. Glad it’s known already",
@@ -10171,10 +10505,10 @@
           "text": "https://discord.com/channels/1490347491151970366/1499036207638905004/1521243579622756615 if the pinned message doesn't work. Sorry for this.",
           "date": "2026-06-30T08:25:29.016Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "Both [name removed] and my gf also have this problem...",
@@ -10194,10 +10528,10 @@
           "text": "Yes, could you manage to login? 🙂 \n* Simple but skilled way: https://discord.com/channels/1490347491151970366/1499036207638905004/1521245232128196620\n* Long but sure way: https://discord.com/channels/1490347491151970366/1499036207638905004/1521243579622756615\nIf yes, it will download the new update and you won't have logouts anymore. To make sure you have it, you'll see 1.6.677 at the very bottom of the Settings screen. Sorry for this.",
           "date": "2026-06-30T10:18:27.318Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "Now it works. Thanks Exooo",
@@ -10227,10 +10561,10 @@
           "text": "This is due to the inflow of users signing in, the first paid tier I use with the provider has some concurrency issues but should handle these amounts of people on a normal and harmonized day",
           "date": "2026-07-02T06:34:33.981Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "logged out",
@@ -10386,15 +10720,15 @@
           "text": "Can you try uninstalling and installing the app again?",
           "date": "2026-07-07T16:21:39.934Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Golden Panda",
-          "team_name": "J",
           "reactions": [
             {
               "emoji": "❤️",
               "count": 1
             }
-          ]
+          ],
+          "team_role": "dev",
+          "team_name": "J"
         },
         {
           "text": "Happened to [name removed] 4 times in past one hour",
@@ -10414,19 +10748,19 @@
           "text": "It's due to high traffic but we are on it",
           "date": "2026-07-07T18:00:10.688Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Golden Panda",
-          "team_name": "J",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "J"
         },
         {
           "text": "Sorry for that",
           "date": "2026-07-07T18:00:15.546Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Golden Panda",
-          "team_name": "J",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "J"
         },
         {
           "text": "Hi, logged out 5 minutes ago [mention removed] is the username\nAlso says that the password is incorrect... And it's not 😅",
@@ -10491,17 +10825,13 @@
           "text": "Sorry for that, I don't understand it happens only to you. Let [name removed] check some logs.",
           "date": "2026-07-27T23:09:02.844Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Teal Robin",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         }
       ],
-      "images": [
-        {
-          "url": "./assets/bugs/1499036207638905004/1499036207873523833.webp"
-        }
-      ]
+      "images": []
     },
     {
       "id": "1531751347920048318",
@@ -10552,15 +10882,15 @@
           "text": "no tags please, there's a lot going on already, share your username and a written list of the items on which this issue applies to and they will investigate when they can!",
           "date": "2026-07-29T20:20:54.893Z",
           "is_team": true,
-          "team_role": "mod",
           "author_key": "Ivory Sparrow",
-          "team_name": "Eli",
           "reactions": [
             {
               "emoji": "💜",
               "count": 1
             }
-          ]
+          ],
+          "team_role": "mod",
+          "team_name": "Eli"
         },
         {
           "text": "alright, will do that.\n\nthank you",
@@ -10573,15 +10903,15 @@
           "text": "Investigating and try to fix for next update thanks [name removed]",
           "date": "2026-07-30T06:29:24.883Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Coral Wren",
-          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "💜",
               "count": 1
             }
-          ]
+          ],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "1. \nnot sure if it's fixed, saw it in announcement but titles are still in different languages\n\nshows in hindi characters and if I click the arrow to see more, it is in english letters\n\n2.\nas for journal dates, the ratings goes to a day before",
@@ -10601,19 +10931,19 @@
           "text": "~~can you show me a visual example? I'll fix this~~ -- nevermind it's in last message thanks",
           "date": "2026-08-04T17:19:44.041Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Coral Wren",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "For the titles I'll clean it once and for all, this is a redundant topic I'm sorry it happens",
           "date": "2026-08-04T17:19:59.676Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Coral Wren",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "the English, Indian characters are good now, but the rated dates and watched is not, will this be part of next update?",
@@ -10631,10 +10961,10 @@
           "text": "[mention removed] can you go in Library/Collection (4th tab) > click on 📖 book icon -> you're on My Journal page, are the dates correct there for you?",
           "date": "2026-08-04T17:27:20.190Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Coral Wren",
-          "team_name": "Exooo",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "Exooo"
         },
         {
           "text": "it seems to be correct after July 29th, ad you can see one of the indian title showed different days and anything ager that showed right",
@@ -10661,11 +10991,7 @@
           ]
         }
       ],
-      "images": [
-        {
-          "url": "./assets/bugs/1531751347920048318/1531751348398194739.webp"
-        }
-      ]
+      "images": []
     },
     {
       "id": "1523208859248885891",
@@ -10694,11 +11020,7 @@
           "reactions": []
         }
       ],
-      "images": [
-        {
-          "url": "./assets/bugs/1523208859248885891/1523208859802669156.webp"
-        }
-      ]
+      "images": []
     },
     {
       "id": "1525868455612518522",
