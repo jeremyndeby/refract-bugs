@@ -1,24 +1,51 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-21T09:30:06.203Z",
+  "generated_at": "2026-12-21T09:40:04.631Z",
   "bugs": [
+    {
+      "id": "1584484673709539419",
+      "title": "Trailers fail to load in phone app",
+      "body": "Whenever the user clicks on trailers, they do not load in the phone app.\n\n📱 via app · SM-S916U · samsung/dm2qsqw/dm2q:17/CP2A.260605.016/S916USQU8GZIF:user/release-keys 17 · v1.7.780-01a294d9\n[identity removed]",
+      "author_key": "Velvet Wren",
+      "posted_at": "2026-12-21T08:16:24.514Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "General"
+      ],
+      "status_tags": [
+        {
+          "tag": "💬 Waiting on user",
+          "applied_at": "2026-12-21T08:49:23.472Z"
+        }
+      ],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": []
+    },
     {
       "id": "1584497014685827123",
       "title": "Crash when opening the submenu (list, etc.) of the \"...\" button on a movie page (macOS/iPadOS).",
       "body": "Hi ! The app crashes when i try to add a movie to a list on a movie detail page. When i click on the 3 dots button. \nThe \"list of lists\" doesn't open and the app becomes unresponsive.\nThe problem is the same for all the submenus of the \"...\" button when a movie is not on the watchlist : informations, private notes and visuals\" all crash the app.\n\nI have to force-close the app to be able to use it again.\nIt doesn't matter if the movie has already been watched or not.\nThis problem is present for a few weeks now, i thought i already reported it, but no. My bad. \nIt does that on the Apple Silicon version, not the web app, and not the Android (phone, idk for tablet) version.\n- MacBook Pro M1 Pro (2021) macOS Golden Gate v.27.3 \n- iPadOS 27.3 \n-> app version 1.7.780, and since at least 2 or 3 weeks.\n\nEdit : Sometimes the \"list of lists\" briefly flashes for half a second and is closed right away, before the app freeze.",
       "author_key": "Sage Tern",
       "posted_at": "2026-12-21T09:05:26.832Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
+      "status": "fixed",
+      "resolved_at": "2026-12-21T09:38:32.590Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-21T09:38:32.590Z"
+      },
       "tags": [
-        "⏳ Waiting on us",
         "📱 iOS",
         "💥 Crash"
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.999492749084974,
+      "score": 0.9988074876184796,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -55,32 +82,6 @@
           "url": "./assets/bugs/1584497014685827123/1584497015453122580.webp"
         }
       ]
-    },
-    {
-      "id": "1584484673709539419",
-      "title": "Trailers fail to load in phone app",
-      "body": "Whenever the user clicks on trailers, they do not load in the phone app.\n\n📱 via app · SM-S916U · samsung/dm2qsqw/dm2q:17/CP2A.260605.016/S916USQU8GZIF:user/release-keys 17 · v1.7.780-01a294d9\n[identity removed]",
-      "author_key": "Velvet Wren",
-      "posted_at": "2026-12-21T08:16:24.514Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "General"
-      ],
-      "status_tags": [
-        {
-          "tag": "💬 Waiting on user",
-          "applied_at": "2026-12-21T08:49:23.472Z"
-        }
-      ],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": []
     },
     {
       "id": "1584216107244589097",
@@ -436,7 +437,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000020791618988430927,
+      "score": 0.000020777364062287818,
       "reactions": [],
       "comments_count": 8,
       "activity_7d": 0,
@@ -524,7 +525,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 0.0002852023355646324,
+      "score": 0.00028500679820741236,
       "reactions": [
         {
           "emoji": "👆",
@@ -588,7 +589,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000001977241687277247,
+      "score": 0.000001975886072101974,
       "reactions": [
         {
           "emoji": "🤔",
@@ -712,7 +713,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.00001746938213058547,
+      "score": 0.00001745740496073757,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -767,7 +768,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000061010577072014774,
+      "score": 0.00006096874765648951,
       "reactions": [],
       "comments_count": 5,
       "activity_7d": 0,
@@ -859,7 +860,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00008558638722411564,
+      "score": 0.0000855277084060102,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -1145,7 +1146,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.0009296714784397676,
+      "score": 0.0009290340870817455,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -1851,7 +1852,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.5116424722443331,
+      "score": 1.510606076194143,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 1,
@@ -2008,7 +2009,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 10.662787000443608,
+      "score": 10.655476495126257,
       "reactions": [
         {
           "emoji": "👍🏽",
@@ -2389,7 +2390,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.1238651073928445,
+      "score": 1.1230945750879942,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 2,
@@ -2503,7 +2504,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.253843878554747,
+      "score": 1.2529842316030708,
       "reactions": [],
       "comments_count": 8,
       "activity_7d": 2,
@@ -2584,7 +2585,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 8.502776244162051,
+      "score": 8.49694666218291,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -2686,7 +2687,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 4.075853197325299,
+      "score": 4.073058754702506,
       "reactions": [
         {
           "emoji": "☝️",
@@ -2807,7 +2808,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.28493281060572917,
+      "score": 0.2847374580373121,
       "reactions": [
         {
           "emoji": "💜",
@@ -2862,7 +2863,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.32254779574139514,
+      "score": 0.3223266539915159,
       "reactions": [
         {
           "emoji": "💜",
@@ -3014,7 +3015,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.6111132458179837,
+      "score": 0.6106942609284917,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3249,7 +3250,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.9632519340362511,
+      "score": 0.9625915196075066,
       "reactions": [],
       "comments_count": 6,
       "activity_7d": 0,
@@ -3720,7 +3721,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.19633393932753376,
+      "score": 0.19619933096413203,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3752,7 +3753,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.07096014841499496,
+      "score": 0.07091149748139886,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3813,7 +3814,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.5587413665706527,
+      "score": 0.5583582883256153,
       "reactions": [
         {
           "emoji": {
@@ -3910,7 +3911,7 @@
         }
       ],
       "reactors_unique": 1,
-      "score": 0.47015099717646963,
+      "score": 0.46982865730747747,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4238,7 +4239,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.08871831877108953,
+      "score": 0.08865749267176906,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -4273,7 +4274,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.02115867418921133,
+      "score": 0.021144167606630078,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -4312,7 +4313,7 @@
         }
       ],
       "reactors_unique": 6,
-      "score": 0.3037460180098406,
+      "score": 0.3035377669325478,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4415,7 +4416,7 @@
         }
       ],
       "reactors_unique": 1,
-      "score": 1.432389630660473,
+      "score": 1.43140757109096,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4636,7 +4637,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.14808092591677186,
+      "score": 0.1479794002653388,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4720,7 +4721,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.31499080267738794,
+      "score": 0.3147748420717982,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4878,7 +4879,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.1368235450101504,
+      "score": 0.13672973752311224,
       "reactions": [
         {
           "emoji": "👍",
@@ -5750,7 +5751,7 @@
         }
       ],
       "reactors_unique": 4,
-      "score": 0.061086812449696624,
+      "score": 0.06104493076649175,
       "reactions": [
         {
           "emoji": "😂",
@@ -5865,7 +5866,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.004490200103446721,
+      "score": 0.004487121580755528,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -5898,7 +5899,7 @@
         }
       ],
       "reactors_unique": 0,
-      "score": 0.039712885718502386,
+      "score": 0.039685658197010955,
       "reactions": [],
       "comments_count": 19,
       "activity_7d": 0,
@@ -6293,7 +6294,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.0012330235540986992,
+      "score": 0.0012321781817539,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6328,7 +6329,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.0011662328202900756,
+      "score": 0.001165433240289683,
       "reactions": [],
       "comments_count": 6,
       "activity_7d": 0,
@@ -6452,7 +6453,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0000320174147503808,
+      "score": 0.000031995463314909897,
       "reactions": [
         {
           "emoji": "💜",
@@ -6696,7 +6697,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.0013858026619743458,
+      "score": 0.0013848525428611415,
       "reactions": [],
       "comments_count": 8,
       "activity_7d": 0,
@@ -6856,7 +6857,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00010122199212534344,
+      "score": 0.00010115259339200727,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -6926,7 +6927,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.00011879762839340283,
+      "score": 0.00011871617964139978,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6997,7 +6998,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.0000010691014514012233,
+      "score": 0.00000106836846556507,
       "reactions": [
         {
           "emoji": "‼️",
@@ -7068,7 +7069,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000010752055264542418,
+      "score": 0.000010744683556078157,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -7095,7 +7096,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0007430077341217464,
+      "score": 0.0007424983211520514,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -7185,7 +7186,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000009359777914718801,
+      "score": 0.000009353360764473576,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -7328,7 +7329,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00006593050835508984,
+      "score": 0.0000658853057892048,
       "reactions": [],
       "comments_count": 7,
       "activity_7d": 0,
@@ -7490,7 +7491,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00003536638433522807,
+      "score": 0.00003534213681525722,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -7544,7 +7545,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.00004983777191732973,
+      "score": 0.00004980360268028215,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -7879,7 +7880,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0000028269498322317337,
+      "score": 0.0000028250116492989296,
       "reactions": [
         {
           "emoji": "💜",
@@ -7905,7 +7906,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.00006622798177757462,
+      "score": 0.00006618257526116176,
       "reactions": [
         {
           "emoji": "👆",
@@ -8032,7 +8033,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.0004913409813943623,
+      "score": 0.0004910041134763429,
       "reactions": [],
       "comments_count": 5,
       "activity_7d": 0,
@@ -8137,7 +8138,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 9,
-      "score": 0.0000019193421482421824,
+      "score": 0.0000019180262295260027,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -8185,7 +8186,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 2.830398488543649e-7,
+      "score": 2.828457941180204e-7,
       "reactions": [],
       "comments_count": 9,
       "activity_7d": 0,
@@ -8301,7 +8302,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00004297816578560932,
+      "score": 0.00004294869955792483,
       "reactions": [],
       "comments_count": 229,
       "activity_7d": 0,
@@ -10432,7 +10433,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0000010886425709731088,
+      "score": 0.0000010878961875647648,
       "reactions": [
         {
           "emoji": "👆",
@@ -10596,7 +10597,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.0000021539669529370366,
+      "score": 0.00000215249017328626,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -10629,7 +10630,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.0000014947821842800361,
+      "score": 0.0000014937573477991059,
       "reactions": [],
       "comments_count": 9,
       "activity_7d": 0,
