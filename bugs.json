@@ -1,7 +1,186 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-20T18:20:04.579Z",
+  "generated_at": "2026-12-21T00:20:04.202Z",
   "bugs": [
+    {
+      "id": "1584364096353210368",
+      "title": "Duplicate game entry persists after marking as abandoned",
+      "body": "The game ROB RUN appeared duplicated in the Continue menu. After marking it as abandoned, the duplicate entry still appears.\n\n📱 via app · CPH2399 · Android 14 · v1.7.780-01a294d9\n[identity removed]",
+      "author_key": "Azure Fox",
+      "posted_at": "2026-12-21T00:17:16.632Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "⏳ Waiting on us"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": [
+        {
+          "url": "./assets/bugs/1584364096353210368/1584364096541949962.webp"
+        }
+      ]
+    },
+    {
+      "id": "1584363893466337423",
+      "title": "Rewatches from Jellyfin and Stremio integrations not registered",
+      "body": "Rewatches through connections/integrations like Jellyfin and Stremio are not being registered in the app.\n\n📱 via app · NX809J · Android 16 · v1.7.779-embedded\n[identity removed]",
+      "author_key": "Misty Robin",
+      "posted_at": "2026-12-21T00:16:28.260Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "⏳ Waiting on us"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": []
+    },
+    {
+      "id": "1584330257631289676",
+      "title": "Incorrect Data in Yearly Platform Stats Graph",
+      "body": "As shown in the screenshot, this graph goes as far as the first title I've marked as watched, but it appears to be associating each title with platform existing on the present date.\n\nIn this case, the graph is displaying information for platforms that weren't around at the the time, but also platforms that I've never used. I believe platform statistics should reflect actual platform usage over time, based on selected platforms and our watch dates, rather than this odd situation.\n\nI also think the graph should reflect how my platform usage increases, decreases, or stays the same over time, rather than the number of platforms each title is available on based on the data from what I believe is JustWatch.\n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 4.0.7.0\nApp Version: 1.7.780-01a294d9",
+      "author_key": "Silver Robin",
+      "posted_at": "2026-12-20T22:02:48.852Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "🎨 UI",
+        "⏳ Waiting on us",
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": [
+        {
+          "url": "./assets/bugs/1584330257631289676/1584330257903910972.webp"
+        }
+      ]
+    },
+    {
+      "id": "1584321402926928023",
+      "title": "Titles Incorrectly Listed Under Platforms in Platform Stats",
+      "body": "The platform statistics is listing titles under platforms where they aren't actually available. Sometimes incorrectly identifies a different titles as the same one simply because they share the same title, others the title is simply not available.\n\nThe attached printscreens is just a few examples of these, the issue happens both on web and mobile.\n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 4.0.7.0\nApp Version: 1.7.780-01a294d9",
+      "author_key": "Lilac Finch",
+      "posted_at": "2026-12-20T21:27:37.726Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "🎨 UI",
+        "🌐 Web",
+        "⏳ Waiting on us",
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": [
+        {
+          "url": "./assets/bugs/1584321402926928023/1584321404059385856.webp"
+        }
+      ]
+    },
+    {
+      "id": "1584320320700162291",
+      "title": "Streak reset after latest update",
+      "body": "After installing the latest update, my streak was unexpectedly reset to zero, despite having maintained it before the update (plus 1 freeze)\nI didn’t intentionally reset my streak or miss any days, and seems that the update may have caused a bug that resulted in my streak progress being lost. This is the 2nd time it happens. \nCould you please resolve this issue and, if possible, restore my previous streak?\n\nThank you for your help!",
+      "author_key": "Teal Fox",
+      "posted_at": "2026-12-20T21:23:19.703Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "📱 iOS"
+      ],
+      "status_tags": [
+        {
+          "tag": "💬 Waiting on user",
+          "applied_at": "2026-12-20T21:24:18.869Z"
+        }
+      ],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": []
+    },
+    {
+      "id": "1584303737541885992",
+      "title": "Game progress bar always shows full regardless of actual progress",
+      "body": "The progress bar displayed on game title cards/posters always appears full, even when the game has just been started. This differs from the correct behavior for movies and shows, where the progress bar accurately reflects viewing progress. The user reports that games like Unpacking, Dramatical Murder, and Echoes of Wisdom show full progress bars despite being newly started, while shows like One Piece and Fire Force display accurate progress bars.\n\n📱 via app · SM-S901U1 · samsung/r0quew/r0q:16/BP2A.250605.031.A3/S901U1UEU8GYJ1:user/release-keys 16 · v1.7.779-embedded\n[identity removed]",
+      "author_key": "Lilac Otter",
+      "posted_at": "2026-12-20T20:17:25.970Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "⏳ Waiting on us"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": [
+        {
+          "url": "./assets/bugs/1584303737541885992/1584303738057924741.webp"
+        }
+      ]
+    },
+    {
+      "id": "1584299048574390473",
+      "title": "Default Background doesn't appear like the Preview",
+      "body": "When editing Background for Games the Preview is wrong for some of them.\n\n[name removed]\nNothing Phone 3A\nAndroid 17\nRefract v1.7.780-01a294d9 | native 1.7.2 (89) | runtime 1.7.2 | state ota-applied",
+      "author_key": "Velvet Finch",
+      "posted_at": "2026-12-20T19:58:48.033Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "🎨 UI",
+        "⏳ Waiting on us",
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": [
+        {
+          "url": "./assets/bugs/1584299048574390473/1584299049568174202.webp"
+        }
+      ]
+    },
     {
       "id": "1584273650373107835",
       "title": "Same Poster Displayed for All Seasons on TV Show Pages (Web Version)",
@@ -688,7 +867,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.6092599871204971,
+      "score": 1.569912073458136,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 1,
@@ -812,7 +991,7 @@
       "score": 0,
       "reactions": [],
       "comments_count": 1,
-      "activity_7d": 1,
+      "activity_7d": 0,
       "comments": [
         {
           "text": "[identity removed]\napp version: 1.7.778-01a2679b\n\nThanks!",
@@ -845,7 +1024,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 11.351359058816504,
+      "score": 11.073807699948764,
       "reactions": [
         {
           "emoji": "👍🏽",
@@ -853,7 +1032,7 @@
         }
       ],
       "comments_count": 8,
-      "activity_7d": 6,
+      "activity_7d": 4,
       "comments": [
         {
           "text": "Done",
@@ -1226,7 +1405,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.1964410774744725,
+      "score": 1.167186972733569,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 2,
@@ -1340,7 +1519,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.3348135031283954,
+      "score": 1.3021760630026207,
       "reactions": [],
       "comments_count": 8,
       "activity_7d": 2,
@@ -1421,7 +1600,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 9.051861032227613,
+      "score": 8.83053455345454,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1523,7 +1702,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 4.33906005174256,
+      "score": 4.232965970203091,
       "reactions": [
         {
           "emoji": "☝️",
@@ -1644,7 +1823,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.30333295044614794,
+      "score": 0.29591617575428414,
       "reactions": [
         {
           "emoji": "💜",
@@ -1699,7 +1878,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.34337700292972706,
+      "score": 0.33498111365574146,
       "reactions": [
         {
           "emoji": "💜",
@@ -1851,7 +2030,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.6505771782358706,
+      "score": 0.6346699570007658,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -2086,10 +2265,10 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.0254559682088757,
+      "score": 1.0003826095070076,
       "reactions": [],
       "comments_count": 6,
-      "activity_7d": 4,
+      "activity_7d": 1,
       "comments": [
         {
           "text": "[mention removed]\nPoco X6 Pro, Android 16 (but this also happens on pc)\nRefract v1.7.778-01a2679b | native 1.7.1 (86) | runtime 1.7.1 | state ota-applied",
@@ -2557,7 +2736,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.20901261936921467,
+      "score": 0.20390206509762074,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -2589,7 +2768,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.07554255031934946,
+      "score": 0.07369546422288907,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -2650,7 +2829,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.5948232739426779,
+      "score": 0.5802792878777916,
       "reactions": [
         {
           "emoji": {
@@ -2747,7 +2926,7 @@
         }
       ],
       "reactors_unique": 1,
-      "score": 0.5005119937769275,
+      "score": 0.48827400682905675,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3075,7 +3254,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.09444749214471605,
+      "score": 0.09213816251726001,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -3110,7 +3289,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.022525040397061182,
+      "score": 0.021974282065978405,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -3149,7 +3328,7 @@
         }
       ],
       "reactors_unique": 6,
-      "score": 0.3233610605718746,
+      "score": 0.31545457983229047,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3252,7 +3431,7 @@
         }
       ],
       "reactors_unique": 1,
-      "score": 1.5248892254038398,
+      "score": 1.4876042558737035,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3473,7 +3652,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.15764356539930433,
+      "score": 0.15378903260137045,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3557,7 +3736,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.3353320010300397,
+      "score": 0.32713281958617224,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3715,7 +3894,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.14565921527324366,
+      "score": 0.14209771105853045,
       "reactions": [
         {
           "emoji": "👍",
@@ -4587,7 +4766,7 @@
         }
       ],
       "reactors_unique": 4,
-      "score": 0.06503162276862884,
+      "score": 0.06344153869364859,
       "reactions": [
         {
           "emoji": "😂",
