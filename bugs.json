@@ -1,7 +1,120 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-22T06:20:04.353Z",
+  "generated_at": "2026-12-22T12:20:05.081Z",
   "bugs": [
+    {
+      "id": "1584898161686876301",
+      "title": "Nuvio connection marks movies as watched too early",
+      "body": "Refract name: [mention removed]\nDevice and os: galaxy s26 ultra oneui 9 Android 17\nApp version: Refract v1.7.781-01a29901\n\nI'm not sure if this from nuvio or refract. The problem is I was watching the hunger games second movie in nuvio and I didn't finish it , I was at I think 1 hour 50 minutes out of 2 hour 20 min and it was marked as watched in refract even though it's clearly still not finished and was still in continue watching in nuvio. If this is from refract I would appreciate if the mark as watched threshold was increased especially for movies, I have not tested this for anything else I just recently added the add on connection to nuvio, so I do not have more information currently to provide. Also, once I actually finished the movie it was counted again but as a rewatch, I have removed the original watch and rewatch and manually marked it as watched.",
+      "author_key": "Amber Sparrow",
+      "posted_at": "2026-12-22T11:39:27.730Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "⏳ Waiting on us",
+        "🐌 Performance"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": []
+    },
+    {
+      "id": "1584893394210263130",
+      "title": "Letterboxd Import Date Mismatch",
+      "body": "1. [mention removed]\n2. Imported my Letterboxd CSV. All my movies there have a dated diary entry. However, out of 815 diary entries, 248 appeared on my Refract journal as having been dated today (22 December 2026), which is incorrect. From what I see, there’s no pattern (like ratings or rewatch numbers) between a correctly dated movie and an incorrectly dated one.\n3. iPhone 13 mini, iOS 27.2.1\n4. Refract v1.7.781-01a2990a | native 1.7.2 (39) | runtime 1.7.2 | state ota-applied\n5. Screenshots provided",
+      "author_key": "Sage Seal",
+      "posted_at": "2026-12-22T11:20:31.075Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "🔗 Import",
+        "📱 iOS",
+        "⏳ Waiting on us"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": [
+        {
+          "url": "./assets/bugs/1584893394210263130/1584893394897862706.webp"
+        }
+      ]
+    },
+    {
+      "id": "1584870010554294272",
+      "title": "Sessions saved for Fortnite but not for Hollow Knight: Silksong",
+      "body": "​I don't understand why my play sessions are being saved properly when I play Fortnite, while sessions for Hollow Knight: Silksong are not being tracked/saved at all. Both games are played on the same setup, so I'm not sure what is causing the difference.\n\n[identity removed]\nDevice: Samsung Galaxy A54\nOS: One ui 9.0 Android 17\nApp Version: 1.7.2",
+      "author_key": "Ochre Lynx",
+      "posted_at": "2026-12-22T09:47:35.977Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "🔗 Import",
+        "🤖 Android"
+      ],
+      "status_tags": [
+        {
+          "tag": "💬 Waiting on user",
+          "applied_at": "2026-12-22T09:48:30.223Z"
+        }
+      ],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 1,
+      "comments": [
+        {
+          "text": "do you have the same amount of playtime on both refract and the platform you play it on? or is one higher than the other?",
+          "date": "2026-12-22T10:46:12.067Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Lilac Otter",
+          "team_name": "Eli",
+          "reactions": []
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "1584856437555863703",
+      "title": "Date mismatch between Refract and Trakt",
+      "body": "I logged the movie \"Il corsetto\" (Iron Boy) as watched on December 12 at 18:00 on Trakt, which is the correct date and time. However, on Refract it shows up as watched on December 11 at 18:30 (a day earlier and with a different time). Other recent movies like Hellboy and Puella Magi Madoka Magica have the correct dates on both apps. \n[identity removed]\nDevice: Samsung Galaxy A54\nOS: One ui 9.0 Android 17\nApp Version: 1.7.2",
+      "author_key": "Coral Lynx",
+      "posted_at": "2026-12-22T08:53:39.922Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "🔗 Import",
+        "⏳ Waiting on us",
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": [
+        {
+          "url": "./assets/bugs/1584856437555863703/1584856437857976341.webp"
+        }
+      ]
+    },
     {
       "id": "1584726485963382784",
       "title": "Posts not counting as activity on streaks",
@@ -196,7 +309,7 @@
         }
       ],
       "reactors_unique": 1,
-      "score": 1.3144134081610184,
+      "score": 1.2822731455700442,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -414,7 +527,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000009866481369657957,
+      "score": 0.000009625224471256854,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -440,7 +553,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000029380357370464865,
+      "score": 0.000028661943821850416,
       "reactions": [
         {
           "emoji": "💜",
@@ -587,7 +700,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000019079154296284318,
+      "score": 0.000018612627535914303,
       "reactions": [],
       "comments_count": 8,
       "activity_7d": 0,
@@ -675,7 +788,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 0.0002617121528114781,
+      "score": 0.00025531272226521015,
       "reactions": [
         {
           "emoji": "👆",
@@ -773,7 +886,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.0008531007417881526,
+      "score": 0.0008322405758103978,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -1295,7 +1408,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.9171713077476265,
+      "score": 0.8947444772779356,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1688,7 +1801,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0000018143896948861439,
+      "score": 0.0000017700239261912062,
       "reactions": [
         {
           "emoji": "🤔",
@@ -1790,7 +1903,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.00001603054756417241,
+      "score": 0.000015638565859641237,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1845,7 +1958,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00005598554948077952,
+      "score": 0.000054616581201515104,
       "reactions": [],
       "comments_count": 5,
       "activity_7d": 0,
@@ -1937,7 +2050,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00007853721677080741,
+      "score": 0.0000766168112465595,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -2835,7 +2948,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.3871387305055072,
+      "score": 1.3532201758318045,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 1,
@@ -2992,7 +3105,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 9.784565527248084,
+      "score": 9.5453116491061,
       "reactions": [
         {
           "emoji": "👍🏽",
@@ -3373,7 +3486,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.031299958126848,
+      "score": 1.0060824342805021,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 2,
@@ -3487,7 +3600,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.1505732591439186,
+      "score": 1.1224392440392066,
       "reactions": [],
       "comments_count": 8,
       "activity_7d": 2,
@@ -3568,7 +3681,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 7.802460212425766,
+      "score": 7.611673114146052,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3670,7 +3783,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 3.740152803109903,
+      "score": 3.6486979438731098,
       "reactions": [
         {
           "emoji": "☝️",
@@ -3791,7 +3904,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.26146482679610283,
+      "score": 0.25507144390807557,
       "reactions": [
         {
           "emoji": "💜",
@@ -3846,7 +3959,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.29598172062987016,
+      "score": 0.2887443247207081,
       "reactions": [
         {
           "emoji": "💜",
@@ -3998,7 +4111,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.560779991012346,
+      "score": 0.5470677022795968,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4233,7 +4346,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.8839154029273991,
+      "score": 0.8623017515587327,
       "reactions": [],
       "comments_count": 6,
       "activity_7d": 0,
@@ -4704,7 +4817,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.18016324385857854,
+      "score": 0.17575786125147494,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4736,7 +4849,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.06511564208877862,
+      "score": 0.06352342321569114,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4797,7 +4910,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.5127216283854538,
+      "score": 0.5001844709964128,
       "reactions": [
         {
           "emoji": {
@@ -4853,7 +4966,7 @@
         }
       ],
       "reactors_unique": 1,
-      "score": 0.43142784708939746,
+      "score": 0.42087849921420173,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5185,7 +5298,7 @@
         }
       ],
       "reactors_unique": 6,
-      "score": 0.27872851785694625,
+      "score": 0.2719130002276421,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5285,7 +5398,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.13588450401456423,
+      "score": 0.13256183276520245,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5369,7 +5482,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.28904714584931207,
+      "score": 0.2819793153546688,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5499,7 +5612,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.1255543172499365,
+      "score": 0.1224842415029999,
       "reactions": [
         {
           "emoji": "👍",
@@ -6371,7 +6484,7 @@
         }
       ],
       "reactors_unique": 4,
-      "score": 0.056055505867265605,
+      "score": 0.054684827002414095,
       "reactions": [
         {
           "emoji": "😂",
@@ -6490,7 +6603,7 @@
         }
       ],
       "reactors_unique": 0,
-      "score": 0.0364420045690339,
+      "score": 0.03555091840929293,
       "reactions": [],
       "comments_count": 19,
       "activity_7d": 0,
@@ -6805,7 +6918,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 9.810468131902187e-7,
+      "score": 9.570580878818805e-7,
       "reactions": [
         {
           "emoji": "‼️",
@@ -7023,7 +7136,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 9,
-      "score": 0.0000017612589483315583,
+      "score": 0.0000017181923417840215,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -7071,7 +7184,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 2.5972777547021376e-7,
+      "score": 2.533768672597885e-7,
       "reactions": [],
       "comments_count": 9,
       "activity_7d": 0,
@@ -7187,7 +7300,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00003943834565510222,
+      "score": 0.00003847399244808336,
       "reactions": [],
       "comments_count": 229,
       "activity_7d": 0,
@@ -9318,7 +9431,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 9.989784632287076e-7,
+      "score": 9.745512701313558e-7,
       "reactions": [
         {
           "emoji": "👆",
@@ -9482,7 +9595,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.0000019765592985832396,
+      "score": 0.000001928228130863355,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -9515,7 +9628,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.0000013716671101507082,
+      "score": 0.0000013381268701973398,
       "reactions": [],
       "comments_count": 9,
       "activity_7d": 0,
@@ -9605,7 +9718,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.0000017099314924365826,
+      "score": 0.0000016681199536632704,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -9680,7 +9793,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000005360555001780285,
+      "score": 0.000005229477789450549,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -9742,7 +9855,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 8,
-      "score": 0.000004147909566179479,
+      "score": 0.00000404648416848277,
       "reactions": [
         {
           "emoji": "‼️",
@@ -9857,7 +9970,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.00001174846736891338,
+      "score": 0.00001146119182536374,
       "reactions": [
         {
           "emoji": "👍",
@@ -10062,7 +10175,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.0000012125125324184323,
+      "score": 0.0000011828639675568661,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
