@@ -1,7 +1,78 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-24T18:20:04.179Z",
+  "generated_at": "2026-12-25T00:20:04.967Z",
   "bugs": [
+    {
+      "id": "1585813386237583522",
+      "title": "Game time not accumulating when Steam hours are lower than app-tracked hours",
+      "body": "Games released outside Steam before coming to Steam (e.g., Wuthering Waves) create a tracking issue. The app tracks total playtime including pre-Steam sessions, but Steam only tracks post-release hours on its platform. When Steam hours are lower than the app's recorded hours, new Steam sessions don't accumulate to the total because the app waits for Steam's value to exceed the previously registered amount. This prevents accurate total playtime tracking for games with split play history across platforms.\n\n📱 via app · SM-S942B · Android 17 · v1.7.783-01a2a78f\n[identity removed]",
+      "author_key": "Silver Seal",
+      "posted_at": "2026-12-25T00:16:14.267Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "⏳ Waiting on us"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": [
+        {
+          "url": "./assets/bugs/1585813386237583522/1585813386686369863.webp"
+        }
+      ]
+    },
+    {
+      "id": "1585753163774959837",
+      "title": "Web app missing third-party ratings on movie details",
+      "body": "When viewing details for a released movie on the web version, third-party ratings (Metacritic, Rotten Tomatoes, Letterboxd, etc.) that appear on the iOS app are not displayed. Only Refract community ratings are shown. Tested in Safari on macOS 27.3 with all content blockers disabled.\n\n📱 via app · Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.3 Safari/605.1.15 · unknown · web\n[identity removed]",
+      "author_key": "Amber Sparrow",
+      "posted_at": "2026-12-24T20:16:56.113Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "⏳ Waiting on us"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": []
+    },
+    {
+      "id": "1585752983444914217",
+      "title": "Rating or reviewing movies does not open related modals in web app",
+      "body": "Attempting to rate movies or review them does not open the associated modals in the web app.\n\n📱 via app · Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0 · unknown · web\n[identity removed]",
+      "author_key": "Silver Otter",
+      "posted_at": "2026-12-24T20:16:13.119Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "⏳ Waiting on us"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": [
+        {
+          "url": "./assets/bugs/1585752983444914217/1585752983855960096.webp"
+        }
+      ]
+    },
     {
       "id": "1585643288571158608",
       "title": "[Tablet] \"Watched On · Context · Platform\" section does not persist expanded/collapsed state",
@@ -86,7 +157,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 1.6424671547182825,
+      "score": 1.6023051553454282,
       "reactions": [
         {
           "emoji": "❤️",
@@ -958,7 +1029,7 @@
         }
       ],
       "reactors_unique": 1,
-      "score": 1.026174821536925,
+      "score": 1.0010825495723907,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1176,7 +1247,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000007702854136942769,
+      "score": 0.000007514502106810321,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1202,7 +1273,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000022937519348276828,
+      "score": 0.000022376645643719654,
       "reactions": [
         {
           "emoji": "💜",
@@ -1349,7 +1420,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000014895273917250387,
+      "score": 0.000014531051119854047,
       "reactions": [],
       "comments_count": 8,
       "activity_7d": 0,
@@ -1437,7 +1508,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 0.00020432112152683068,
+      "score": 0.00019932501263597807,
       "reactions": [
         {
           "emoji": "👆",
@@ -1535,7 +1606,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.0006660237152345248,
+      "score": 0.0006497379441877719,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -2057,7 +2128,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.7160442043599514,
+      "score": 0.6985353203595448,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -2450,7 +2521,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0000014165109772831373,
+      "score": 0.000001381874112358405,
       "reactions": [
         {
           "emoji": "🤔",
@@ -2552,7 +2623,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.000012515198174080574,
+      "score": 0.000012209173557530612,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -2607,7 +2678,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000043708441263897786,
+      "score": 0.000042639672012965575,
       "reactions": [],
       "comments_count": 5,
       "activity_7d": 0,
@@ -2699,7 +2770,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.0000613147385011438,
+      "score": 0.00005981545586273267,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -3597,7 +3668,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.0829521597888858,
+      "score": 1.0564715547811512,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 1,
@@ -3754,7 +3825,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 7.638901673856134,
+      "score": 7.452113424633987,
       "reactions": [
         {
           "emoji": "👍🏽",
@@ -4101,7 +4172,7 @@
       "score": 0,
       "reactions": [],
       "comments_count": 1,
-      "activity_7d": 1,
+      "activity_7d": 0,
       "comments": [
         {
           "text": "<#1511125404868546610>",
@@ -4135,7 +4206,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.8051455074263919,
+      "score": 0.7854578970705783,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -4249,7 +4320,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.8982632872857395,
+      "score": 0.8762987387241484,
       "reactions": [],
       "comments_count": 8,
       "activity_7d": 0,
@@ -4330,7 +4401,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 6.091453545986752,
+      "score": 5.9425038681859474,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4432,7 +4503,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 2.9199722183463646,
+      "score": 2.8485723598681627,
       "reactions": [
         {
           "emoji": "☝️",
@@ -4553,7 +4624,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.20412803179713568,
+      "score": 0.19913664438249679,
       "reactions": [
         {
           "emoji": "💜",
@@ -4608,7 +4679,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.23107569312648207,
+      "score": 0.2254253750572483,
       "reactions": [
         {
           "emoji": "💜",
@@ -5035,7 +5106,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.1406551268164196,
+      "score": 0.1372157940426944,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5071,7 +5142,7 @@
         }
       ],
       "reactors_unique": 1,
-      "score": 0.336819748828055,
+      "score": 0.3285837518388078,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5403,7 +5474,7 @@
         }
       ],
       "reactors_unique": 6,
-      "score": 0.21760595661396717,
+      "score": 0.21228500376084392,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5503,7 +5574,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.10608630115229103,
+      "score": 0.10349225356472912,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5587,7 +5658,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.225661805841332,
+      "score": 0.22014386943776904,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5717,7 +5788,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.09802142788348725,
+      "score": 0.09562458450438291,
       "reactions": [
         {
           "emoji": "👍",
@@ -6587,7 +6658,7 @@
         }
       ],
       "reactors_unique": 4,
-      "score": 0.04376305686806926,
+      "score": 0.042692952143332075,
       "reactions": [
         {
           "emoji": "😂",
@@ -6706,7 +6777,7 @@
         }
       ],
       "reactors_unique": 0,
-      "score": 0.028450613256750253,
+      "score": 0.027754932062461185,
       "reactions": [],
       "comments_count": 19,
       "activity_7d": 0,
@@ -7021,7 +7092,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 7.659124079184036e-7,
+      "score": 7.4718413468742e-7,
       "reactions": [
         {
           "emoji": "‼️",
@@ -7239,7 +7310,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 9,
-      "score": 0.000001375031307321423,
+      "score": 0.0000013414087131991221,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -7287,7 +7358,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 2.0277189960670195e-7,
+      "score": 1.9781367266046238e-7,
       "reactions": [],
       "comments_count": 9,
       "activity_7d": 0,
@@ -7403,7 +7474,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000030789884722005454,
+      "score": 0.000030037003102824743,
       "reactions": [],
       "comments_count": 229,
       "activity_7d": 0,
@@ -9534,7 +9605,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 7.799118145463789e-7,
+      "score": 7.608412244790447e-7,
       "reactions": [
         {
           "emoji": "👆",
@@ -9698,7 +9769,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000001543118301203706,
+      "score": 0.000001505385603738707,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -9731,7 +9802,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000001070873321306337,
+      "score": 0.0000010446880709436968,
       "reactions": [],
       "comments_count": 9,
       "activity_7d": 0,
@@ -9821,7 +9892,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.0000013349594832165042,
+      "score": 0.0000013023167349133134,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -9896,7 +9967,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0000041850353459091335,
+      "score": 0.000004082701861519555,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -9958,7 +10029,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 8,
-      "score": 0.000003238311730843285,
+      "score": 0.000003159127758530895,
       "reactions": [
         {
           "emoji": "‼️",
@@ -10073,7 +10144,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.000009172138180250658,
+      "score": 0.000008947858865571672,
       "reactions": [
         {
           "emoji": "👍",
@@ -10278,7 +10349,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 9.466198563103412e-7,
+      "score": 9.234728813670352e-7,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
