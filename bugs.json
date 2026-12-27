@@ -1,7 +1,97 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-27T12:20:04.349Z",
+  "generated_at": "2026-12-27T18:20:04.447Z",
   "bugs": [
+    {
+      "id": "1586774771117330624",
+      "title": "\"Last watched\" sort doesn't match actual watch dates",
+      "body": "Sorting movies by \"Last watched\" puts some of them in the wrong place, both in my collection and in a list. The dates on the movie page and in my journal are correct, only the sort order is wrong.\n\n**What I'm seeing**\n1. Many imported movies sort as if they had no watch date, so they end up at the bottom. Example: The Great Gatsby (watched Jun 15, 2026) was 72nd of 78 in my list, and moved to 39th after I re-saved the same date.\n2. Some older rewatches seem to sort by the first watch instead of the latest one. Example: The Hunger Games: Mockingjay - Part 1 (first watch Nov 19, 2024, rewatch Apr 26, 2026) was near the bottom of my 2026 list. Newer rewatches sort fine.\n\n**How much is affected**\n13 of 78 movies in my 2026 list, and many more in my full collection (750+ movies).\n\n**Workarounds**\n- Imported movies: editing the watch date and saving the same date again fixes the position.\n- Rewatches: re-saving the date did nothing on the one I tried. Deleting the rewatch and adding it back with the same date and time fixed all 4 I had.\n\nIt looks like the sort uses a stored \"last watched\" value that isn't in sync with the real watch dates. Could it be recalculated for existing entries? I'd rather not re-save hundreds of movies by hand.\n\n[identity removed]\n**Platform** Refract v1.7.784-01a2b28b | native 1.7.2 (89) | runtime 1.7.2 | state ota-applied & web (getrefract.app), Windows 11",
+      "author_key": "Ivory Lynx",
+      "posted_at": "2026-12-27T15:56:26.284Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "🌐 Web",
+        "⏳ Waiting on us",
+        "🤖 Android",
+        "🐌 Performance"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 1,
+      "comments": [
+        {
+          "text": "I have a Samstung S22 with One UI: 8.0 and Android 16 but it's also on the web. A screenshot won't due much, as you can't see the watched date on a list form.",
+          "date": "2026-12-27T15:59:34.202Z",
+          "is_team": false,
+          "author_key": "Ivory Lynx",
+          "reactions": []
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "1586768887133905028",
+      "title": "[Tablet] image viewer opens poster images over-zoomed and locked",
+      "body": "On the tablet app, the image viewer opens poster, 1:1, and 9:16 images over-zoomed and locked so they can't be zoomed out—especially in Landscape mode, with inconsistencies still appearing on open/transition in Portrait.\nBanners/Background (16:9 image) load at their normal size with zoom in/out working for both Landscape & Potrait mode (Check screen record) \n\nImage viewer for Web Refract on tablet is working completely normal.\n\n[identity removed]\nDevice: Xiaomi Pad 7 \nOS: Android 16\nVersion: Refract v1.7.784-01a2b28b | native 1.7.2 (89) | runtime 1.7.2 | state ota-applied",
+      "author_key": "Lilac Lynx",
+      "posted_at": "2026-12-27T15:33:03.433Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "⏳ Waiting on us",
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": []
+    },
+    {
+      "id": "1586739040907165758",
+      "title": "Original title feature doesn't work despite being activated",
+      "body": "Hello,\n\nIn Settings > Language and region > Title language, I selected Original Title (screenshot 1). But, in my collection, movies are all displayed with their english titles, see examples in screenshots.\n\nI have the same problem on the desktop app than the iOS app.\n\nThanks for your help!",
+      "author_key": "Sage Tern",
+      "posted_at": "2026-12-27T13:34:27.538Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "🎨 UI",
+        "🌐 Web",
+        "📱 iOS",
+        "⏳ Waiting on us"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 1,
+      "comments": [
+        {
+          "text": "[identity removed]\nDevice and OS version: iPhone Air, iOS 27.2.1\nApp version: v1.7.784",
+          "date": "2026-12-27T13:39:23.579Z",
+          "is_team": false,
+          "author_key": "Sage Tern",
+          "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1586739040907165758/1586739041255297054.webp"
+        }
+      ]
+    },
     {
       "id": "1586707010681049170",
       "title": "Crew stats don’t match",
@@ -19,12 +109,19 @@
       "reactors_unique": 0,
       "score": 0,
       "reactions": [],
-      "comments_count": 1,
-      "activity_7d": 1,
+      "comments_count": 2,
+      "activity_7d": 2,
       "comments": [
         {
           "text": "I look at the shows included in crew stats and the shows included on the actors “you’ve seen them in” page",
           "date": "2026-12-27T12:07:27.051Z",
+          "is_team": false,
+          "author_key": "Azure Seal",
+          "reactions": []
+        },
+        {
+          "text": "Also I think Charlotte Ritchie should be in my top actors as I have watched 11 things with her in (9 shows and 2 films) but she isn’t. Is the crew stats counting everyone/all shows or just some?",
+          "date": "2026-12-27T14:17:56.829Z",
           "is_team": false,
           "author_key": "Azure Seal",
           "reactions": []
@@ -115,16 +212,30 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0,
+      "score": 1.9839588303519218,
       "reactions": [],
-      "comments_count": 1,
-      "activity_7d": 1,
+      "comments_count": 3,
+      "activity_7d": 4,
       "comments": [
         {
           "text": "Here it is:\n\nRefract v1.7.783-01a2a78f | native 1.7.2 (89) | runtime 1.7.2 | state ota-applied",
           "date": "2026-12-26T08:08:55.627Z",
           "is_team": false,
           "author_key": "Coral Otter",
+          "reactions": []
+        },
+        {
+          "text": "Hi, I think I have the same issue, here a video and some infos",
+          "date": "2026-12-27T16:01:10.631Z",
+          "is_team": false,
+          "author_key": "Lilac Seal",
+          "reactions": []
+        },
+        {
+          "text": "[identity removed]\nPhone : Pixel 8\nAndroid 17 version : CP4A.261205.008.B2\nRefract version : Refract v1.7.784-01a2b28b | native 1.7.2 (89) | runtime 1.7.2 | state ota-applied",
+          "date": "2026-12-27T16:20:20.670Z",
+          "is_team": false,
+          "author_key": "Lilac Seal",
           "reactions": []
         }
       ],
@@ -141,20 +252,24 @@
       "terminal_attribution": null,
       "tags": [
         "🎨 UI",
+        "⏳ Waiting on us",
         "📱 iOS"
       ],
-      "status_tags": [
-        {
-          "tag": "💬 Waiting on user",
-          "applied_at": "2026-12-26T01:41:02.825Z"
-        }
-      ],
+      "status_tags": [],
       "reactors_unique": 0,
       "score": 0,
       "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
+      "comments_count": 1,
+      "activity_7d": 1,
+      "comments": [
+        {
+          "text": "[identity removed]\n\niOS 27.3.1 and iOS 27.4 public beta\n\nRefract v1.7.784-01a2b298 | native 1.7.2 (39) | runtime 1.7.2 | state ota-applied",
+          "date": "2026-12-27T15:24:32.525Z",
+          "is_team": false,
+          "author_key": "Amber Tern",
+          "reactions": []
+        }
+      ],
       "images": [
         {
           "url": "./assets/bugs/1586196893724057640/1586196893929570405.webp"
@@ -181,7 +296,7 @@
         }
       ],
       "reactors_unique": 2,
-      "score": 3.299356290793381,
+      "score": 3.218682187623129,
       "reactions": [
         {
           "emoji": "💜",
@@ -386,7 +501,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 1.2509352333999373,
+      "score": 1.220348031175002,
       "reactions": [
         {
           "emoji": "❤️",
@@ -542,7 +657,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.8609896473855765,
+      "score": 1.8154857194736707,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 2,
@@ -1464,7 +1579,7 @@
         }
       ],
       "reactors_unique": 1,
-      "score": 0.7815548921029166,
+      "score": 0.7624447280461683,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1682,7 +1797,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0000058666449493140326,
+      "score": 0.000005723196870904042,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1708,7 +1823,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000017469665093226033,
+      "score": 0.000017042506144671907,
       "reactions": [
         {
           "emoji": "💜",
@@ -1855,7 +1970,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000011344533070694842,
+      "score": 0.000011067142588824983,
       "reactions": [],
       "comments_count": 8,
       "activity_7d": 0,
@@ -1943,7 +2058,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 0.00015561497781643139,
+      "score": 0.00015180996324124592,
       "reactions": [
         {
           "emoji": "👆",
@@ -2041,7 +2156,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.0005072567382997056,
+      "score": 0.0004948535666405582,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -2563,7 +2678,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.5453533249249808,
+      "score": 0.5320186358154702,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -2621,7 +2736,7 @@
       "score": 0,
       "reactions": [],
       "comments_count": 1,
-      "activity_7d": 1,
+      "activity_7d": 0,
       "comments": [
         {
           "text": "[identity removed]\nDevice: Chrome v158.0.8127.38 Windows 11\nApp version: There is none listed on the site",
@@ -2831,7 +2946,7 @@
       "score": 0,
       "reactions": [],
       "comments_count": 1,
-      "activity_7d": 1,
+      "activity_7d": 0,
       "comments": [
         {
           "text": "[identity removed]\nDevice: OPPO K13 Turbo Pro 5G, ColorOS 17 (Android)\nApp version: 1.7.2",
@@ -2869,7 +2984,7 @@
       "score": 0,
       "reactions": [],
       "comments_count": 3,
-      "activity_7d": 2,
+      "activity_7d": 0,
       "comments": [
         {
           "text": "Movie and Series Pages Lag/Freeze/Crash",
@@ -2956,7 +3071,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0000010788425722188545,
+      "score": 0.0000010524632881086442,
       "reactions": [
         {
           "emoji": "🤔",
@@ -3058,7 +3173,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.000009531820654048475,
+      "score": 0.00000929875365095128,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3113,7 +3228,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00003328920704254789,
+      "score": 0.00003247523707789136,
       "reactions": [],
       "comments_count": 5,
       "activity_7d": 0,
@@ -3205,7 +3320,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00004669850870225789,
+      "score": 0.00004555666163364768,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -4311,7 +4426,7 @@
         }
       ],
       "reactors_unique": 1,
-      "score": 0.25652853386051405,
+      "score": 0.25025603474772495,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4643,7 +4758,7 @@
         }
       ],
       "reactors_unique": 6,
-      "score": 0.1657329690545925,
+      "score": 0.16168055474531293,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4743,7 +4858,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.08079740986676796,
+      "score": 0.07882179462397969,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4827,7 +4942,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.17186846199551334,
+      "score": 0.16766602587989027,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4957,7 +5072,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.07465504403870826,
+      "score": 0.07282961865444026,
       "reactions": [
         {
           "emoji": "👍",
@@ -5827,7 +5942,7 @@
         }
       ],
       "reactors_unique": 4,
-      "score": 0.033330803359013186,
+      "score": 0.03251581630337575,
       "reactions": [
         {
           "emoji": "😂",
@@ -5946,7 +6061,7 @@
         }
       ],
       "reactors_unique": 0,
-      "score": 0.021668545658563628,
+      "score": 0.0211387179182598,
       "reactions": [],
       "comments_count": 19,
       "activity_7d": 0,
@@ -6261,7 +6376,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 5.833339278724584e-7,
+      "score": 5.690705572837132e-7,
       "reactions": [
         {
           "emoji": "‼️",
@@ -6479,7 +6594,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 9,
-      "score": 0.0000010472508411599685,
+      "score": 0.0000010216440212355425,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6527,7 +6642,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.5443505998448138e-7,
+      "score": 1.506588961318358e-7,
       "reactions": [],
       "comments_count": 9,
       "activity_7d": 0,
@@ -6643,7 +6758,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000023450180735994988,
+      "score": 0.00002287678940346876,
       "reactions": [],
       "comments_count": 229,
       "activity_7d": 0,
@@ -8774,7 +8889,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 5.939961508260922e-7,
+      "score": 5.794720732391408e-7,
       "reactions": [
         {
           "emoji": "👆",
@@ -8938,7 +9053,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.0000011752691959377825,
+      "score": 0.0000011465321393699666,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -8971,7 +9086,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 8.155981471421737e-7,
+      "score": 7.956555755406704e-7,
       "reactions": [],
       "comments_count": 9,
       "activity_7d": 0,
@@ -9061,7 +9176,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.0000010167313531474113,
+      "score": 9.918707794927472e-7,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -9136,7 +9251,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0000031874050888523197,
+      "score": 0.000003109468356859778,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -9198,7 +9313,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 8,
-      "score": 0.0000024663617955508025,
+      "score": 0.000002406055630222547,
       "reactions": [
         {
           "emoji": "‼️",
@@ -9313,7 +9428,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.0000069856805247690305,
+      "score": 0.0000068148703843358205,
       "reactions": [
         {
           "emoji": "👍",
@@ -9518,7 +9633,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 7.20964268596105e-7,
+      "score": 7.033356342018473e-7,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
