@@ -1,7 +1,37 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-27T11:10:04.511Z",
+  "generated_at": "2026-12-27T11:40:04.050Z",
   "bugs": [
+    {
+      "id": "1586707010681049170",
+      "title": "Crew stats don’t match",
+      "body": "In my crew stats, the shows I have seen some actors in don’t always match the “you’ve seen them in” section on their page i.e some shows are missing. For example I’ve attached screenshots of Tom Allen (from the crew stats and his page), but he’s not the only one. \n\nAlso I only watched celebrity parlour games yesterday so that’s not the first time I’ve seen him. \n\n[mention removed]\niOS 26.6.2, iPhone 15\nRefract v1.7.784-01a2b298 | native 1.7.2 (39) | runtime 1.7.2 | state ota-applied",
+      "author_key": "Azure Seal",
+      "posted_at": "2026-12-27T11:27:10.937Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "📱 iOS"
+      ],
+      "status_tags": [
+        {
+          "tag": "💬 Waiting on user",
+          "applied_at": "2026-12-27T11:28:14.657Z"
+        }
+      ],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": [
+        {
+          "url": "./assets/bugs/1586707010681049170/1586707011008208966.webp"
+        }
+      ]
+    },
     {
       "id": "1586460955787923528",
       "title": "Bottom sheets hidden behind keyboard",
@@ -53,33 +83,6 @@
       "images": [
         {
           "url": "./assets/bugs/1586455401417941064/1586455401614807071.webp"
-        }
-      ]
-    },
-    {
-      "id": "1586433327567741119",
-      "title": "Upcoming titles become unidentifiable when hiding title names",
-      "body": "I just came across an odd scenario. I decided to toggle off title names, but then I opened a list containing only upcoming series, and since TMDB doesn't provide placeholder posters with the title names on them, none of these series are identifiable, they all look the same.\n\nI think there should be a condition to check whether a title has an identifiable poster before hiding its name. Otherwise, it becomes difficult to tell what's what. Or maybe, which would be awesome, to look for a way to have placeholder posters with titles, just something basic.\n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 4.0.7.0\nApp Version: 1.7.784-01a2b28b",
-      "author_key": "Amber Heron",
-      "posted_at": "2026-12-26T17:19:39.798Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "🎨 UI",
-        "⏳ Waiting on us",
-        "🤖 Android"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": [
-        {
-          "url": "./assets/bugs/1586433327567741119/1586433328020594748.webp"
         }
       ]
     },
@@ -147,34 +150,6 @@
       ]
     },
     {
-      "id": "1586133245395996782",
-      "title": "Not Getting Notifications",
-      "body": "Hello. I have a problem with not getting all my notifications and just getting some of them. For example I open the app and see I have notifications while I didn't get any on my phone, then I will stay away from my phone and I will see that I get notifications both on phone and app. I check them and it's ok. Then I close the app, I will continue on my phone or I will close it to, I will return minutes hours later, I will open the app and notifications waiting for me without getting them on my phone. I'm attaching a video at 22:50 (no phone notifications only on the app) two pictures at 23:12 (notifications both on phone and app) and another video at 23:15 (no phone notifications only app).\nAlso I send a screenshot with my phone notifications for Refract being on. \n\n[identity removed]\nAndroid 16 \nSamsung A33 \nApp Version: v1.7.783-01a2a78f",
-      "author_key": "Sage Tern",
-      "posted_at": "2026-12-25T21:27:14.633Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "🔔 Notifications",
-        "⏳ Waiting on us",
-        "🤖 Android",
-        "💥 Crash"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": [
-        {
-          "url": "./assets/bugs/1586133245395996782/1586133246385590394.webp"
-        }
-      ]
-    },
-    {
       "id": "1586012921123708979",
       "title": "Blocked users still appears on lists suggestions under a movie",
       "body": "Hi! So, I recently discovered some users have stolen my lists and the lists I made with another user. They didn’t even bother to change the order or everything, so I blocked them both, but their lists still appear as suggestions for me. I know they’ve done it because this short movie was uploaded from scratch on TMDB. Thanks! \n\n[identity removed]\n• iPhone 17 Pro Max iOS 27.3\n• Refract v1.7.783-01a2a796 | native 1.7.2 (39) | runtime 1.7.2 | state ota-applied",
@@ -194,7 +169,7 @@
         }
       ],
       "reactors_unique": 2,
-      "score": 3.315275484081164,
+      "score": 3.308445073751152,
       "reactions": [
         {
           "emoji": "💜",
@@ -399,7 +374,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 1.2569709197629284,
+      "score": 1.2543812021976468,
       "reactions": [
         {
           "emoji": "❤️",
@@ -475,6 +450,71 @@
       ]
     },
     {
+      "id": "1586433327567741119",
+      "title": "Upcoming titles become unidentifiable when hiding title names",
+      "body": "I just came across an odd scenario. I decided to toggle off title names, but then I opened a list containing only upcoming series, and since TMDB doesn't provide placeholder posters with the title names on them, none of these series are identifiable, they all look the same.\n\nI think there should be a condition to check whether a title has an identifiable poster before hiding its name. Otherwise, it becomes difficult to tell what's what. Or maybe, which would be awesome, to look for a way to have placeholder posters with titles, just something basic.\n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 4.0.7.0\nApp Version: 1.7.784-01a2b28b",
+      "author_key": "Amber Heron",
+      "posted_at": "2026-12-26T17:19:39.798Z",
+      "status": "off_topic",
+      "resolved_at": "2026-12-27T11:31:39.193Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-27T11:31:39.193Z"
+      },
+      "tags": [
+        "🎨 UI",
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": [
+        {
+          "url": "./assets/bugs/1586433327567741119/1586433328020594748.webp"
+        }
+      ]
+    },
+    {
+      "id": "1586133245395996782",
+      "title": "Not Getting Notifications",
+      "body": "Hello. I have a problem with not getting all my notifications and just getting some of them. For example I open the app and see I have notifications while I didn't get any on my phone, then I will stay away from my phone and I will see that I get notifications both on phone and app. I check them and it's ok. Then I close the app, I will continue on my phone or I will close it to, I will return minutes hours later, I will open the app and notifications waiting for me without getting them on my phone. I'm attaching a video at 22:50 (no phone notifications only on the app) two pictures at 23:12 (notifications both on phone and app) and another video at 23:15 (no phone notifications only app).\nAlso I send a screenshot with my phone notifications for Refract being on. \n\n[identity removed]\nAndroid 16 \nSamsung A33 \nApp Version: v1.7.783-01a2a78f",
+      "author_key": "Sage Tern",
+      "posted_at": "2026-12-25T21:27:14.633Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-27T11:31:37.371Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-27T11:31:37.371Z"
+      },
+      "tags": [
+        "🔔 Notifications",
+        "🤖 Android",
+        "💥 Crash"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 1,
+      "comments": [
+        {
+          "text": "Oh ok thank you very much 🙏🏻",
+          "date": "2026-12-27T11:34:37.790Z",
+          "is_team": false,
+          "author_key": "Sage Tern",
+          "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1586133245395996782/1586133246385590394.webp"
+        }
+      ]
+    },
+    {
       "id": "1586027204914184313",
       "title": "Missing some item status in official lists",
       "body": "In official lists, saga lists in particular, movies on my watchlist aren't marked as such, whereas watched movies are. For example, as the screenshot shows, Prey is marked as \"watched\" and displays the purple bar, while Badlands and Killer of Killers, which are both on my watchlist, don't have the blue bar. Movies on my watchlist should display a blue bar, but they display nothing, so they look identical to movies that aren't on my watchlist.",
@@ -490,7 +530,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.8699688091650912,
+      "score": 1.866116141616874,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 2,
@@ -1412,7 +1452,7 @@
         }
       ],
       "reactors_unique": 1,
-      "score": 0.7853258468879803,
+      "score": 0.7837078523041928,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1630,7 +1670,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000005894951154121167,
+      "score": 0.0000058828058782756535,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1656,7 +1696,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0000175539551640098,
+      "score": 0.00001751778902419414,
       "reactions": [
         {
           "emoji": "💜",
@@ -1803,7 +1843,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000011399269752276044,
+      "score": 0.000011375784014742488,
       "reactions": [],
       "comments_count": 8,
       "activity_7d": 0,
@@ -1891,7 +1931,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 0.00015636581061289145,
+      "score": 0.00015604365257408,
       "reactions": [
         {
           "emoji": "👆",
@@ -1989,7 +2029,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.0005097042211878243,
+      "score": 0.0005086540855371468,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -2511,7 +2551,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.5479846215248179,
+      "score": 0.5468556173628643,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -2904,7 +2944,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0000010840479219660646,
+      "score": 0.000001081814474953899,
       "reactions": [
         {
           "emoji": "🤔",
@@ -3006,7 +3046,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.000009577811108550057,
+      "score": 0.000009558078093828088,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3061,7 +3101,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00003344982544038086,
+      "score": 0.00003338090928716156,
       "reactions": [],
       "comments_count": 5,
       "activity_7d": 0,
@@ -3153,7 +3193,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000046923826164441856,
+      "score": 0.000046827149737853495,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -4259,7 +4299,7 @@
         }
       ],
       "reactors_unique": 1,
-      "score": 0.25776626842278383,
+      "score": 0.25723519660355854,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4591,7 +4631,7 @@
         }
       ],
       "reactors_unique": 6,
-      "score": 0.16653262054294507,
+      "score": 0.1661895159843338,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4691,7 +4731,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.08118725245164139,
+      "score": 0.08101998362270883,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4775,7 +4815,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.1726977168638691,
+      "score": 0.172341910453542,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4905,7 +4945,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.07501525008231635,
+      "score": 0.07486069733352343,
       "reactions": [
         {
           "emoji": "👍",
@@ -5775,7 +5815,7 @@
         }
       ],
       "reactors_unique": 4,
-      "score": 0.033491622456541296,
+      "score": 0.03342262018958208,
       "reactions": [
         {
           "emoji": "😂",
@@ -5894,7 +5934,7 @@
         }
       ],
       "reactors_unique": 0,
-      "score": 0.021773095072510337,
+      "score": 0.021728236304599902,
       "reactions": [],
       "comments_count": 19,
       "activity_7d": 0,
@@ -6209,7 +6249,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 5.861484785698273e-7,
+      "score": 5.849408460089227e-7,
       "reactions": [
         {
           "emoji": "‼️",
@@ -6427,7 +6467,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 9,
-      "score": 0.00000105230376272765,
+      "score": 0.000001050135717711255,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6475,7 +6515,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.551801997492176e-7,
+      "score": 1.5486048440596178e-7,
       "reactions": [],
       "comments_count": 9,
       "activity_7d": 0,
@@ -6591,7 +6631,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00002356332643075107,
+      "score": 0.000023514779277117867,
       "reactions": [],
       "comments_count": 229,
       "activity_7d": 0,
@@ -8722,7 +8762,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 5.968621461002564e-7,
+      "score": 5.95632440337374e-7,
       "reactions": [
         {
           "emoji": "👆",
@@ -8886,7 +8926,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.0000011809397982754307,
+      "score": 0.0000011785067264429399,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -8919,7 +8959,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 8.195333585607589e-7,
+      "score": 8.178448867746336e-7,
       "reactions": [],
       "comments_count": 9,
       "activity_7d": 0,
@@ -9009,7 +9049,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.0000010216370200430006,
+      "score": 0.0000010195321572378632,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -9084,7 +9124,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0000032027841244046425,
+      "score": 0.0000031961854782670352,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -9146,7 +9186,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 8,
-      "score": 0.0000024782618410992464,
+      "score": 0.000002473155916912499,
       "reactions": [
         {
           "emoji": "‼️",
@@ -9261,7 +9301,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.000007019386008117677,
+      "score": 0.000007004924076694356,
       "reactions": [
         {
           "emoji": "👍",
@@ -9466,7 +9506,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 7.244428773105958e-7,
+      "score": 7.229503189586739e-7,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
