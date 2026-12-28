@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-28T08:50:04.850Z",
+  "generated_at": "2026-12-28T09:30:04.951Z",
   "bugs": [
     {
       "id": "1587021392530907216",
@@ -21,38 +21,6 @@
       "comments_count": 0,
       "activity_7d": 0,
       "comments": [],
-      "images": []
-    },
-    {
-      "id": "1586774771117330624",
-      "title": "\"Last watched\" sort doesn't match actual watch dates",
-      "body": "Sorting movies by \"Last watched\" puts some of them in the wrong place, both in my collection and in a list. The dates on the movie page and in my journal are correct, only the sort order is wrong.\n\n**What I'm seeing**\n1. Many imported movies sort as if they had no watch date, so they end up at the bottom. Example: The Great Gatsby (watched Jun 15, 2026) was 72nd of 78 in my list, and moved to 39th after I re-saved the same date.\n2. Some older rewatches seem to sort by the first watch instead of the latest one. Example: The Hunger Games: Mockingjay - Part 1 (first watch Nov 19, 2024, rewatch Apr 26, 2026) was near the bottom of my 2026 list. Newer rewatches sort fine.\n\n**How much is affected**\n13 of 78 movies in my 2026 list, and many more in my full collection (750+ movies).\n\n**Workarounds**\n- Imported movies: editing the watch date and saving the same date again fixes the position.\n- Rewatches: re-saving the date did nothing on the one I tried. Deleting the rewatch and adding it back with the same date and time fixed all 4 I had.\n\nIt looks like the sort uses a stored \"last watched\" value that isn't in sync with the real watch dates. Could it be recalculated for existing entries? I'd rather not re-save hundreds of movies by hand.\n\n[identity removed]\n**Platform** Refract v1.7.784-01a2b28b | native 1.7.2 (89) | runtime 1.7.2 | state ota-applied & web (getrefract.app), Windows 11",
-      "author_key": "Ivory Lynx",
-      "posted_at": "2026-12-27T15:56:26.284Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "🌐 Web",
-        "⏳ Waiting on us",
-        "🤖 Android",
-        "🐌 Performance"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 1,
-      "activity_7d": 1,
-      "comments": [
-        {
-          "text": "I have a Samstung S22 with One UI: 8.0 and Android 16 but it's also on the web. A screenshot won't do much, as you can't see the watched date on a list form.",
-          "date": "2026-12-27T15:59:34.202Z",
-          "is_team": false,
-          "author_key": "Ivory Lynx",
-          "reactions": []
-        }
-      ],
       "images": []
     },
     {
@@ -108,7 +76,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.8687478223597649,
+      "score": 1.863614521413495,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 4,
@@ -256,6 +224,39 @@
       "comments_count": 0,
       "activity_7d": 0,
       "comments": [],
+      "images": []
+    },
+    {
+      "id": "1586774771117330624",
+      "title": "\"Last watched\" sort doesn't match actual watch dates",
+      "body": "Sorting movies by \"Last watched\" puts some of them in the wrong place, both in my collection and in a list. The dates on the movie page and in my journal are correct, only the sort order is wrong.\n\n**What I'm seeing**\n1. Many imported movies sort as if they had no watch date, so they end up at the bottom. Example: The Great Gatsby (watched Jun 15, 2026) was 72nd of 78 in my list, and moved to 39th after I re-saved the same date.\n2. Some older rewatches seem to sort by the first watch instead of the latest one. Example: The Hunger Games: Mockingjay - Part 1 (first watch Nov 19, 2024, rewatch Apr 26, 2026) was near the bottom of my 2026 list. Newer rewatches sort fine.\n\n**How much is affected**\n13 of 78 movies in my 2026 list, and many more in my full collection (750+ movies).\n\n**Workarounds**\n- Imported movies: editing the watch date and saving the same date again fixes the position.\n- Rewatches: re-saving the date did nothing on the one I tried. Deleting the rewatch and adding it back with the same date and time fixed all 4 I had.\n\nIt looks like the sort uses a stored \"last watched\" value that isn't in sync with the real watch dates. Could it be recalculated for existing entries? I'd rather not re-save hundreds of movies by hand.\n\n[identity removed]\n**Platform** Refract v1.7.784-01a2b28b | native 1.7.2 (89) | runtime 1.7.2 | state ota-applied & web (getrefract.app), Windows 11",
+      "author_key": "Ivory Lynx",
+      "posted_at": "2026-12-27T15:56:26.284Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-28T09:29:03.742Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-28T09:29:03.742Z"
+      },
+      "tags": [
+        "🌐 Web",
+        "🤖 Android",
+        "🐌 Performance"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 1,
+      "comments": [
+        {
+          "text": "I have a Samstung S22 with One UI: 8.0 and Android 16 but it's also on the web. A screenshot won't do much, as you can't see the watched date on a list form.",
+          "date": "2026-12-27T15:59:34.202Z",
+          "is_team": false,
+          "author_key": "Ivory Lynx",
+          "reactions": []
+        }
+      ],
       "images": []
     },
     {
@@ -564,7 +565,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.7100581589134418,
+      "score": 1.7053607657926073,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 2,
@@ -612,7 +613,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 3.0317692267444585,
+      "score": 3.023441198931231,
       "reactions": [
         {
           "emoji": "💜",
@@ -754,7 +755,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 1.1494808717249358,
+      "score": 1.1463233396192427,
       "reactions": [
         {
           "emoji": "❤️",
@@ -1661,7 +1662,7 @@
         }
       ],
       "reactors_unique": 1,
-      "score": 0.7181685947350132,
+      "score": 0.7161958429903296,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1879,7 +1880,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000005390843562787533,
+      "score": 0.000005376035346274355,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1905,7 +1906,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000016052826176720215,
+      "score": 0.000016008730345909187,
       "reactions": [
         {
           "emoji": "💜",
@@ -2052,7 +2053,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00001042445956851992,
+      "score": 0.000010395824411048605,
       "reactions": [],
       "comments_count": 8,
       "activity_7d": 0,
@@ -2140,7 +2141,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 0.0001429941659471186,
+      "score": 0.00014260137239916924,
       "reactions": [
         {
           "emoji": "👆",
@@ -2238,7 +2239,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.0004661167917897121,
+      "score": 0.00046483640620759235,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -2760,7 +2761,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.5011236382151217,
+      "score": 0.4997470916230837,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -2768,7 +2769,7 @@
         }
       ],
       "comments_count": 3,
-      "activity_7d": 3,
+      "activity_7d": 0,
       "comments": [
         {
           "text": "[identity removed]",
@@ -3153,7 +3154,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 9.913454088247152e-7,
+      "score": 9.8862226219984e-7,
       "reactions": [
         {
           "emoji": "🤔",
@@ -3255,7 +3256,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.000008758763221307748,
+      "score": 0.00000873470359860524,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3310,7 +3311,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00003058935883218984,
+      "score": 0.000030505332307711635,
       "reactions": [],
       "comments_count": 5,
       "activity_7d": 0,
@@ -3402,7 +3403,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00004291112845661143,
+      "score": 0.000042793255015542356,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -4055,7 +4056,7 @@
         }
       ],
       "reactors_unique": 1,
-      "score": 0.2357233491000639,
+      "score": 0.23507583589549194,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4387,7 +4388,7 @@
         }
       ],
       "reactors_unique": 6,
-      "score": 0.15229155967144128,
+      "score": 0.1518732269258366,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4487,7 +4488,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.07424451294280252,
+      "score": 0.07404056919823489,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4571,7 +4572,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.15792944689844296,
+      "score": 0.15749562732711944,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4701,7 +4702,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.06860031023911695,
+      "score": 0.06841187066837796,
       "reactions": [
         {
           "emoji": "👍",
@@ -5571,7 +5572,7 @@
         }
       ],
       "reactors_unique": 4,
-      "score": 0.030627581570533437,
+      "score": 0.030543450051247215,
       "reactions": [
         {
           "emoji": "😂",
