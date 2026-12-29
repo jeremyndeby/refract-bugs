@@ -1,7 +1,192 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-28T18:20:03.495Z",
+  "generated_at": "2026-12-29T00:20:07.649Z",
   "bugs": [
+    {
+      "id": "1587263476588482694",
+      "title": "Android navbar obscures 'Reorder by hand' option on Samsung S23",
+      "body": "The 'Reorder by hand' option at the bottom of the list reordering interface is unreachable because the Android navigation bar overlaps it on Samsung S23 SM-S911U1.\n\n📱 via app · SM-S911U1 · samsung/dm1quew/dm1q:17/CP2A.260605.016/S911U1UEU8GZIF:user/release-keys 17 · v1.7.785-01a2b93e\n[identity removed]",
+      "author_key": "Teal Tern",
+      "posted_at": "2026-12-29T00:18:22.748Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "⏳ Waiting on us"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": [
+        {
+          "url": "./assets/bugs/1587263476588482694/1587263477045796894.webp"
+        }
+      ]
+    },
+    {
+      "id": "1587256653957308517",
+      "title": "Progress bar incorrectly shows 100% in custom list",
+      "body": "The progress bar inside this custom list shows that I've watched 100% of it's content and it's also in purple, even though I still have two TV shows currently in progress.\n\nI think the bar should be yellow, and the completion percentage should be below 100% until all titles are completed.\n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 4.0.7.0\nApp Version: 1.7.786-01a2bd5c",
+      "author_key": "Ivory Heron",
+      "posted_at": "2026-12-28T23:51:16.106Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "🎨 UI",
+        "⏳ Waiting on us",
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": [
+        {
+          "url": "./assets/bugs/1587256653957308517/1587256654217347083.webp"
+        }
+      ]
+    },
+    {
+      "id": "1587253241694130196",
+      "title": "“Show more” action doesn’t allow for the comment/review page to open",
+      "body": "When clicking on a longer comment/review, there is no way to open its page because the show more action is performed instead regardless of where you click on the text. This adds several extra steps to get to your own review in order to be able to interact with it, meanwhile with shorter bodies of text you can get to the same page with much less hassle (first screen recording showcases the issue, the second one is for comparison with the feature working correctly). One option to fix this without removing the “click anywhere to expand text” action would be to simply move the “open your review page” action to the three dots menu located on the top right of the review where “share” and “copy link” currently live\n\n[identity removed]\nDevice: iPhone 17, iOS27.3.1\nRefract v1.7.786-01a2bd7a | native 1.7.2 (39) | runtime 1.7.2 | state ota-applied",
+      "author_key": "Teal Sparrow",
+      "posted_at": "2026-12-28T23:37:42.559Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "⏳ Waiting on us",
+        "📱 iOS"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 1,
+      "comments": [
+        {
+          "text": "I haven’t tested if this also happens for feed posts, sorry",
+          "date": "2026-12-28T23:38:19.704Z",
+          "is_team": false,
+          "author_key": "Teal Sparrow",
+          "reactions": []
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "1587235889011106004",
+      "title": "Borken Profile Picture for Gene Wilder",
+      "body": "On the Character Page for Gene Wilder the Profile Picture seems to be broken.\n\n[name removed]\nNothing Phone 3A\nAndroid 17\nRefract v1.7.786-01a2bd72 | native 1.7.2 (89) | runtime 1.7.2 | state ota-applied",
+      "author_key": "Velvet Lynx",
+      "posted_at": "2026-12-28T22:28:45.357Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "🎨 UI",
+        "⏳ Waiting on us",
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": [
+        {
+          "url": "./assets/bugs/1587235889011106004/1587235889287926032.webp"
+        }
+      ]
+    },
+    {
+      "id": "1587202230480801832",
+      "title": "Smart lists \"games\" filter not behaving correctly",
+      "body": "[identity removed]\ndevice: motorola razr 60 ultra \nos: android 17 \napp version: Refract v1.7.786-01a2bd72 | native 1.7.2 (89) | runtime 1.7.2 | state ota-applied\n\non a created smart list, games appear if the list includes \"any\" media type but filtering by games doesn't seem to do anything as movies, shows, and anime will stay visible.\n\nthat being said, it does look like the media \"pill button\" shows the correct amount of games present in the list (in my example it shows 6)",
+      "author_key": "Lilac Fox",
+      "posted_at": "2026-12-28T20:15:00.538Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "⏳ Waiting on us",
+        "🤖 Android",
+        "🐌 Performance"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 1,
+      "comments": [
+        {
+          "text": "octobot 🫵🏼 you're torturing me tonight, buddy",
+          "date": "2026-12-28T20:18:05.116Z",
+          "is_team": false,
+          "author_key": "Lilac Fox",
+          "reactions": []
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "1587200172411064441",
+      "title": "\"Games\" media filter not available for smart lists",
+      "body": "[identity removed]\ndevice: motorola razr 60 ultra \nos: android 17 \napp version: Refract v1.7.786-01a2bd72 | native 1.7.2 (89) | runtime 1.7.2 | state ota-applied\n\nwhen creating a new smart list, games don't appear as a media type filter you can select.\n\n(edit: splitting the rest on a separate post as octobot ordered)",
+      "author_key": "Teal Heron",
+      "posted_at": "2026-12-28T20:06:49.856Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "⏳ Waiting on us",
+        "🤖 Android",
+        "🐌 Performance"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 3,
+      "activity_7d": 3,
+      "comments": [
+        {
+          "text": "bro 😭 okay, one second",
+          "date": "2026-12-28T20:09:09.149Z",
+          "is_team": false,
+          "author_key": "Teal Heron",
+          "reactions": []
+        },
+        {
+          "text": "screen recording no longer needed, I'm adding the following screenshot instead",
+          "date": "2026-12-28T20:11:18.611Z",
+          "is_team": false,
+          "author_key": "Teal Heron",
+          "reactions": []
+        },
+        {
+          "text": "\"Games\" media filter not available for smart lists",
+          "date": "2026-12-28T20:12:03.531Z",
+          "is_team": false,
+          "author_key": "Teal Heron",
+          "reactions": []
+        }
+      ],
+      "images": []
+    },
     {
       "id": "1586460955787923528",
       "title": "Bottom sheets hidden behind keyboard",
@@ -62,7 +247,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.7969204221309993,
+      "score": 1.7529749320990236,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 4,
@@ -165,7 +350,19 @@
           "team_role": "mod",
           "author_key": "Misty Tern",
           "team_name": "Eli",
-          "reactions": []
+          "reactions": [
+            {
+              "emoji": "💜",
+              "count": 1
+            },
+            {
+              "emoji": {
+                "name": "thank_you",
+                "id": "1526362398884237332"
+              },
+              "count": 1
+            }
+          ]
         }
       ],
       "images": []
@@ -355,8 +552,8 @@
       "reactors_unique": 0,
       "score": 0,
       "reactions": [],
-      "comments_count": 2,
-      "activity_7d": 2,
+      "comments_count": 5,
+      "activity_7d": 5,
       "comments": [
         {
           "text": "I look at the shows included in crew stats and the shows included on the actors “you’ve seen them in” page",
@@ -368,6 +565,29 @@
         {
           "text": "Also I think Charlotte Ritchie should be in my top actors as I have watched 11 things with her in (9 shows and 2 films) but she isn’t. Is the crew stats counting everyone/all shows or just some?",
           "date": "2026-12-27T14:17:56.829Z",
+          "is_team": false,
+          "author_key": "Azure Seal",
+          "reactions": []
+        },
+        {
+          "text": "Was this meant to be fixed in the most recent update or is it still to come?",
+          "date": "2026-12-28T18:29:33.412Z",
+          "is_team": false,
+          "author_key": "Azure Seal",
+          "reactions": []
+        },
+        {
+          "text": "i would assume so since the message was posted before the update. is it still a bug?",
+          "date": "2026-12-28T19:20:51.566Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Golden Lynx",
+          "team_name": "Eli",
+          "reactions": []
+        },
+        {
+          "text": "Yes it is. As far as I can see. Nothing has changed since the most recent update",
+          "date": "2026-12-28T20:03:37.768Z",
           "is_team": false,
           "author_key": "Azure Seal",
           "reactions": []
@@ -408,6 +628,42 @@
       ]
     },
     {
+      "id": "1586196893724057640",
+      "title": "Sheets can be unreadable in iPhone Duo safe area",
+      "body": "what’s new (info, close), filters (reset all), share popups are at risk of being clipped on the closed iPhone Duo screen\nthe app should respect the safe area and avoid rendering these popup sheets in the right strip",
+      "author_key": "Amber Tern",
+      "posted_at": "2026-12-26T01:40:09.577Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-28T08:48:56.024Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-28T08:48:56.024Z"
+      },
+      "tags": [
+        "🎨 UI",
+        "📱 iOS"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 1,
+      "comments": [
+        {
+          "text": "[identity removed]\n\niOS 27.3.1 and iOS 27.4 public beta\n\nRefract v1.7.784-01a2b298 | native 1.7.2 (39) | runtime 1.7.2 | state ota-applied",
+          "date": "2026-12-27T15:24:32.525Z",
+          "is_team": false,
+          "author_key": "Amber Tern",
+          "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1586196893724057640/1586196893929570405.webp"
+        }
+      ]
+    },
+    {
       "id": "1586012921123708979",
       "title": "Blocked users still appears on lists suggestions under a movie",
       "body": "Hi! So, I recently discovered some users have stolen my lists and the lists I made with another user. They didn’t even bother to change the order or everything, so I blocked them both, but their lists still appear as suggestions for me. I know they’ve done it because this short movie was uploaded from scratch on TMDB. Thanks! \n\n[identity removed]\n• iPhone 17 Pro Max iOS 27.3\n• Refract v1.7.783-01a2a796 | native 1.7.2 (39) | runtime 1.7.2 | state ota-applied",
@@ -424,7 +680,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 2.9152398057893896,
+      "score": 2.843944694304037,
       "reactions": [
         {
           "emoji": "💜",
@@ -593,7 +849,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 1.1052992964257928,
+      "score": 1.0782680942561242,
       "reactions": [
         {
           "emoji": "❤️",
@@ -606,42 +862,6 @@
       "images": [
         {
           "url": "./assets/bugs/1585002982842310726/1585002983207469178.webp"
-        }
-      ]
-    },
-    {
-      "id": "1586196893724057640",
-      "title": "Sheets can be unreadable in iPhone Duo safe area",
-      "body": "what’s new (info, close), filters (reset all), share popups are at risk of being clipped on the closed iPhone Duo screen\nthe app should respect the safe area and avoid rendering these popup sheets in the right strip",
-      "author_key": "Amber Tern",
-      "posted_at": "2026-12-26T01:40:09.577Z",
-      "status": "fixed",
-      "resolved_at": "2026-12-28T08:48:56.024Z",
-      "terminal_attribution": {
-        "applied_at": "2026-12-28T08:48:56.024Z"
-      },
-      "tags": [
-        "🎨 UI",
-        "📱 iOS"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 1,
-      "activity_7d": 1,
-      "comments": [
-        {
-          "text": "[identity removed]\n\niOS 27.3.1 and iOS 27.4 public beta\n\nRefract v1.7.784-01a2b298 | native 1.7.2 (39) | runtime 1.7.2 | state ota-applied",
-          "date": "2026-12-27T15:24:32.525Z",
-          "is_team": false,
-          "author_key": "Amber Tern",
-          "reactions": []
-        }
-      ],
-      "images": [
-        {
-          "url": "./assets/bugs/1586196893724057640/1586196893929570405.webp"
         }
       ]
     },
@@ -726,7 +946,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.6443301723306192,
+      "score": 1.6041164298034254,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 2,
@@ -774,7 +994,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.8772819436207846,
+      "score": 0.8558271343627879,
       "reactions": [
         {
           "emoji": "✅",
@@ -1151,7 +1371,7 @@
       "score": 0,
       "reactions": [],
       "comments_count": 2,
-      "activity_7d": 2,
+      "activity_7d": 0,
       "comments": [
         {
           "text": "Blank Background for Games (Web)",
@@ -1712,7 +1932,7 @@
         }
       ],
       "reactors_unique": 1,
-      "score": 0.6905649863355537,
+      "score": 0.6736765274201325,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1930,7 +2150,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000005183640496904598,
+      "score": 0.0000050568693728300475,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1956,7 +2176,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000015435817955064026,
+      "score": 0.000015058319555176512,
       "reactions": [
         {
           "emoji": "💜",
@@ -2103,7 +2323,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000010023783875075549,
+      "score": 0.000009778642193262811,
       "reactions": [],
       "comments_count": 8,
       "activity_7d": 0,
@@ -2191,7 +2411,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 0.00013749802619783313,
+      "score": 0.00013413537414865248,
       "reactions": [
         {
           "emoji": "👆",
@@ -2289,7 +2509,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.0004482010746679917,
+      "score": 0.000437239868141225,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -2811,7 +3031,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.48186239403038167,
+      "score": 0.47007796619882886,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3204,7 +3424,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 9.532419458573652e-7,
+      "score": 9.299294586076179e-7,
       "reactions": [
         {
           "emoji": "🤔",
@@ -3306,7 +3526,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.000008422110418891917,
+      "score": 0.000008216139266856879,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3361,7 +3581,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000029413622816183925,
+      "score": 0.000028694283188032726,
       "reactions": [],
       "comments_count": 5,
       "activity_7d": 0,
@@ -3453,7 +3673,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00004126179152573067,
+      "score": 0.00004025269305600265,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -4106,7 +4326,7 @@
         }
       ],
       "reactors_unique": 1,
-      "score": 0.2266630600998631,
+      "score": 0.22111978777374483,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4438,7 +4658,7 @@
         }
       ],
       "reactors_unique": 6,
-      "score": 0.14643806425750644,
+      "score": 0.14285677461670057,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4525,7 +4745,7 @@
       "id": "1557455379045285962",
       "title": "Widget Misalignment in OnePlus 12 phone.",
       "body": "Widget is not aligned well in my phone, it's not covering the whole area allocated to the widget as per the screenshot provided. \n\nDevice: OnePlus 12\nVersion: CPH2573_16.0.2.400(EX01B40P02)\nAndroid Version: 16",
-      "author_key": "Coral Lynx",
+      "author_key": "Golden Panda",
       "posted_at": "2026-10-07T18:11:38.486Z",
       "status": "fixed",
       "resolved_at": "2026-11-23T09:23:02.867Z",
@@ -4538,7 +4758,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.07318015254662809,
+      "score": 0.06964490793107053,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4552,55 +4772,59 @@
           "text": "[identity removed]\nApp version: 1.6.5",
           "date": "2026-10-07T18:13:08.176Z",
           "is_team": false,
-          "author_key": "Coral Lynx",
+          "author_key": "Golden Panda",
           "reactions": []
         },
         {
           "text": "same thing here\n\n[identity removed]\ndevice: Poco X5 PRO 5g \nversion: 2.0.17.0\nandroid version: 14\napp version: Refract v1.6.741-01a11748 | native 1.6.5 (74) | runtime 1.6.5 | state ota-applied",
           "date": "2026-10-07T18:16:53.853Z",
           "is_team": false,
-          "author_key": "Teal Lynx",
+          "author_key": "Golden Lynx",
           "reactions": []
         },
         {
           "text": "got a similar problem on redmi",
           "date": "2026-10-07T19:07:27.098Z",
           "is_team": false,
-          "author_key": "Teal Robin",
+          "author_key": "Velvet Panda",
           "reactions": []
         },
         {
           "text": "Adding a case here:\n[identity removed]\nDevice: Moto g84\nandroid: 15\nRefract v1.6.741-01a11748 | native 1.6.5 (74) | runtime 1.6.5 | state ota-applied",
           "date": "2026-10-07T21:07:53.043Z",
           "is_team": true,
-          "author_key": "Lilac Sparrow",
-          "reactions": [],
           "team_role": "mod",
-          "team_name": "Ago"
+          "author_key": "Misty Seal",
+          "team_name": "Ago",
+          "reactions": []
         },
         {
           "text": "same here\n\n[identity removed]\ndevice: Poco X5 \nandroid version: 15\napp version: Refract v1.6.741-01a11748 | native 1.6.5 (74) | runtime 1.6.5 | state ota-applied",
           "date": "2026-10-08T10:39:14.339Z",
           "is_team": false,
-          "author_key": "Misty Panda",
+          "author_key": "Velvet Tern",
           "reactions": []
         },
         {
           "text": "Same issue on my tablet (pic 1) but perfectly fine on my phone (pic 2)\n\n[identity removed]\nXiaomi Pad 7, Android 16/HyperOS 3\nRefract v1.6.741-01a11748 | native 1.6.5 (74) | runtime 1.6.5 | state ota-applied",
           "date": "2026-10-08T11:43:13.007Z",
           "is_team": false,
-          "author_key": "Ivory Otter",
+          "author_key": "Azure Panda",
           "reactions": []
         },
         {
           "text": "yep, still happening to me\n\n[identity removed]\ndevice: Poco X5 \nandroid version: 15\napp version: Refract v1.6.759-01a1baa6 | native 1.6.5 (74) | runtime 1.6.5 | state ota-applied",
           "date": "2026-11-09T22:01:23.595Z",
           "is_team": false,
-          "author_key": "Misty Panda",
+          "author_key": "Velvet Tern",
           "reactions": []
         }
       ],
-      "images": []
+      "images": [
+        {
+          "url": "./assets/bugs/1557455379045285962/1557455379582025798.webp"
+        }
+      ]
     },
     {
       "id": "1557438639187828757",
