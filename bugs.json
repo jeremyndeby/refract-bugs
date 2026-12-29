@@ -1,7 +1,69 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-29T12:20:07.195Z",
+  "generated_at": "2026-12-29T18:20:05.737Z",
   "bugs": [
+    {
+      "id": "1587454587114225685",
+      "title": "Combined journal filters not displayed in overview",
+      "body": "When selecting two or more filters in the journal, such as \"Watches\" and \"Ratings\", the selection isn't reflected in the overview page. Only individual selections are displayed, making it unclear which filters are currently active.\n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 4.0.7.0\nApp Version: 1.7.786-01a2bd72",
+      "author_key": "Silver Otter",
+      "posted_at": "2026-12-29T12:57:47.048Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "🎨 UI",
+        "⏳ Waiting on us",
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": [
+        {
+          "url": "./assets/bugs/1587454587114225685/1587454587844173845.webp"
+        }
+      ]
+    },
+    {
+      "id": "1587452499093225514",
+      "title": "Journal filter names are inconsistent between overview and bottom sheet",
+      "body": "The filter names in the journal don't match between the overview page and the respective bottom sheet.\n\nOn the overview page, the categories are named All, Watched & Played, Rated, Social and Status. However, when opening the filters, the corresponding sections are named Watches, Ratings, Reviews & Comments and Status Changes.\n\nThese names should be clear, consistent across both places.\n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 4.0.7.0\nApp Version: 1.7.786-01a2bd72",
+      "author_key": "Velvet Badger",
+      "posted_at": "2026-12-29T12:49:29.225Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "🎨 UI",
+        "⏳ Waiting on us",
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 1,
+      "comments": [
+        {
+          "text": "Journal filter names are inconsistent between overview and bottom sheet",
+          "date": "2026-12-29T12:58:04.015Z",
+          "is_team": false,
+          "author_key": "Velvet Badger",
+          "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1587452499093225514/1587452499260874863.webp"
+        }
+      ]
+    },
     {
       "id": "1587444330505830433",
       "title": "Italian localization: inverted strings for mark as watched action",
@@ -170,11 +232,12 @@
       "terminal_attribution": null,
       "tags": [
         "⏳ Waiting on us",
-        "📱 iOS"
+        "📱 iOS",
+        "🤖 Android"
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.9971465278513238,
+      "score": 1.9483168388207524,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 2,
@@ -191,7 +254,12 @@
           "date": "2026-12-29T11:59:21.419Z",
           "is_team": false,
           "author_key": "Sage Finch",
-          "reactions": []
+          "reactions": [
+            {
+              "emoji": "💜",
+              "count": 1
+            }
+          ]
         }
       ],
       "images": []
@@ -367,7 +435,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.6682986142746947,
+      "score": 1.6275091672265554,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 4,
@@ -442,6 +510,78 @@
       ]
     },
     {
+      "id": "1586707010681049170",
+      "title": "Crew stats don’t match",
+      "body": "In my crew stats, the shows I have seen some actors in don’t always match the “you’ve seen them in” section on their page i.e some shows are missing. For example I’ve attached screenshots of Tom Allen (from the crew stats and his page), but he’s not the only one. \n\nAlso I only watched celebrity parlour games yesterday so that’s not the first time I’ve seen him. \n\n[mention removed]\niOS 26.6.2, iPhone 15\nRefract v1.7.784-01a2b298 | native 1.7.2 (39) | runtime 1.7.2 | state ota-applied",
+      "author_key": "Azure Seal",
+      "posted_at": "2026-12-27T11:27:10.937Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-28T08:48:54.122Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-28T08:48:54.122Z"
+      },
+      "tags": [
+        "📱 iOS"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 6,
+      "activity_7d": 6,
+      "comments": [
+        {
+          "text": "I look at the shows included in crew stats and the shows included on the actors “you’ve seen them in” page",
+          "date": "2026-12-27T12:07:27.051Z",
+          "is_team": false,
+          "author_key": "Azure Seal",
+          "reactions": []
+        },
+        {
+          "text": "Also I think Charlotte Ritchie should be in my top actors as I have watched 11 things with her in (9 shows and 2 films) but she isn’t. Is the crew stats counting everyone/all shows or just some?",
+          "date": "2026-12-27T14:17:56.829Z",
+          "is_team": false,
+          "author_key": "Azure Seal",
+          "reactions": []
+        },
+        {
+          "text": "Was this meant to be fixed in the most recent update or is it still to come?",
+          "date": "2026-12-28T18:29:33.412Z",
+          "is_team": false,
+          "author_key": "Azure Seal",
+          "reactions": []
+        },
+        {
+          "text": "i would assume so since the message was posted before the update. is it still a bug?",
+          "date": "2026-12-28T19:20:51.566Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Golden Lynx",
+          "team_name": "Eli",
+          "reactions": []
+        },
+        {
+          "text": "Yes it is. As far as I can see. Nothing has changed since the most recent update",
+          "date": "2026-12-28T20:03:37.768Z",
+          "is_team": false,
+          "author_key": "Azure Seal",
+          "reactions": []
+        },
+        {
+          "text": "This has changed with the most recent update but I wouldn’t say it’s fixed. For example in crew stats it says I’ve seen Tom Allen in 7 tv shows but on his actor page it now says I’ve seen him in 13 shows. Similarly on the profile I’ve seen Katy Wix in 9 shows but in crew stats it only counts 6. There’s also still this https://discord.com/channels/1490347491151970366/1576281278091763722 which means the crew stats are incorrect too (not sure if it’s a bug or a data issue)",
+          "date": "2026-12-29T18:02:46.791Z",
+          "is_team": false,
+          "author_key": "Azure Seal",
+          "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1586707010681049170/1586707011008208966.webp"
+        }
+      ]
+    },
+    {
       "id": "1587154632881344682",
       "title": "Drag & drop no longer available for organizing",
       "body": "I used to be able to press and hold these titles and drag them to a new position to organize them. There was even a bug where the titles snapped back to their original position after the 3 row.\n\nToday I tried to organize a few titles and this functionality is no longer available. Almost feels like I dreamed of this or I'm completely lost. 😂 \n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 4.0.7.0\nApp Version: 1.7.786-01a2bd5c",
@@ -486,71 +626,6 @@
         }
       ],
       "images": []
-    },
-    {
-      "id": "1586707010681049170",
-      "title": "Crew stats don’t match",
-      "body": "In my crew stats, the shows I have seen some actors in don’t always match the “you’ve seen them in” section on their page i.e some shows are missing. For example I’ve attached screenshots of Tom Allen (from the crew stats and his page), but he’s not the only one. \n\nAlso I only watched celebrity parlour games yesterday so that’s not the first time I’ve seen him. \n\n[mention removed]\niOS 26.6.2, iPhone 15\nRefract v1.7.784-01a2b298 | native 1.7.2 (39) | runtime 1.7.2 | state ota-applied",
-      "author_key": "Azure Seal",
-      "posted_at": "2026-12-27T11:27:10.937Z",
-      "status": "fixed",
-      "resolved_at": "2026-12-28T08:48:54.122Z",
-      "terminal_attribution": {
-        "applied_at": "2026-12-28T08:48:54.122Z"
-      },
-      "tags": [
-        "📱 iOS"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 5,
-      "activity_7d": 5,
-      "comments": [
-        {
-          "text": "I look at the shows included in crew stats and the shows included on the actors “you’ve seen them in” page",
-          "date": "2026-12-27T12:07:27.051Z",
-          "is_team": false,
-          "author_key": "Azure Seal",
-          "reactions": []
-        },
-        {
-          "text": "Also I think Charlotte Ritchie should be in my top actors as I have watched 11 things with her in (9 shows and 2 films) but she isn’t. Is the crew stats counting everyone/all shows or just some?",
-          "date": "2026-12-27T14:17:56.829Z",
-          "is_team": false,
-          "author_key": "Azure Seal",
-          "reactions": []
-        },
-        {
-          "text": "Was this meant to be fixed in the most recent update or is it still to come?",
-          "date": "2026-12-28T18:29:33.412Z",
-          "is_team": false,
-          "author_key": "Azure Seal",
-          "reactions": []
-        },
-        {
-          "text": "i would assume so since the message was posted before the update. is it still a bug?",
-          "date": "2026-12-28T19:20:51.566Z",
-          "is_team": true,
-          "team_role": "mod",
-          "author_key": "Golden Lynx",
-          "team_name": "Eli",
-          "reactions": []
-        },
-        {
-          "text": "Yes it is. As far as I can see. Nothing has changed since the most recent update",
-          "date": "2026-12-28T20:03:37.768Z",
-          "is_team": false,
-          "author_key": "Azure Seal",
-          "reactions": []
-        }
-      ],
-      "images": [
-        {
-          "url": "./assets/bugs/1586707010681049170/1586707011008208966.webp"
-        }
-      ]
     },
     {
       "id": "1585813386237583522",
@@ -840,7 +915,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 8.850098188858017e-7,
+      "score": 8.633715696924936e-7,
       "reactions": [
         {
           "emoji": "🤔",
@@ -866,7 +941,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00000930629122059053,
+      "score": 0.000009078754933196394,
       "reactions": [],
       "comments_count": 8,
       "activity_7d": 0,
@@ -978,7 +1053,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 1.0261830528917635,
+      "score": 1.001093156550979,
       "reactions": [
         {
           "emoji": "❤️",
@@ -1112,7 +1187,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 2.7065697892782423,
+      "score": 2.6403948945937823,
       "reactions": [
         {
           "emoji": "💜",
@@ -1245,7 +1320,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.5266306254430528,
+      "score": 1.4893049221632177,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 2,
@@ -1293,7 +1368,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.8144869593808137,
+      "score": 0.7945729749077717,
       "reactions": [
         {
           "emoji": "✅",
@@ -2231,7 +2306,7 @@
         }
       ],
       "reactors_unique": 1,
-      "score": 0.6411350194372931,
+      "score": 0.6254594427136293,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -2449,7 +2524,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000004812600575616195,
+      "score": 0.000004694933801416848,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -2475,7 +2550,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.00001433093718980086,
+      "score": 0.000013980549676047671,
       "reactions": [
         {
           "emoji": "💜",
@@ -2579,7 +2654,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 0.00012765605184636696,
+      "score": 0.00012453489612363952,
       "reactions": [
         {
           "emoji": "👆",
@@ -2677,7 +2752,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00041611927972764074,
+      "score": 0.00040594527659598917,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -2992,7 +3067,7 @@
         }
       ],
       "reactors_unique": 1,
-      "score": 0.2104387397542173,
+      "score": 0.20529356984360528,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3324,7 +3399,7 @@
         }
       ],
       "reactors_unique": 6,
-      "score": 0.13595617071797994,
+      "score": 0.13263207934793472,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3424,7 +3499,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.06628075579698611,
+      "score": 0.06466020935778209,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3508,7 +3583,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.14098931608714316,
+      "score": 0.13754216568272346,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3605,10 +3680,8 @@
       "author_key": "Ochre Seal",
       "posted_at": "2026-11-12T16:16:04.889Z",
       "status": "off_topic",
-      "resolved_at": "2026-11-14T15:32:32.708Z",
-      "terminal_attribution": {
-        "applied_at": "2026-11-14T15:32:32.708Z"
-      },
+      "resolved_at": "2026-11-14T15:32:40.426Z",
+      "terminal_attribution": null,
       "tags": [
         "General"
       ],
@@ -3635,7 +3708,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.06124197237389488,
+      "score": 0.05974462281794943,
       "reactions": [
         {
           "emoji": "👍",
@@ -4505,7 +4578,7 @@
         }
       ],
       "reactors_unique": 4,
-      "score": 0.02734234725592061,
+      "score": 0.026673834307444598,
       "reactions": [
         {
           "emoji": "😂",
@@ -4624,7 +4697,7 @@
         }
       ],
       "reactors_unique": 0,
-      "score": 0.01777541613820734,
+      "score": 0.017340812051670186,
       "reactions": [],
       "comments_count": 19,
       "activity_7d": 0,
@@ -4939,7 +5012,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 4.785278845592494e-7,
+      "score": 4.6682800802559064e-7,
       "reactions": [
         {
           "emoji": "‼️",
@@ -5171,10 +5244,10 @@
           "text": "there is a suggestion related to this here\nhttps://discord.com/channels/1490347491151970366/1514182910872129547",
           "date": "2026-07-18T05:55:58.499Z",
           "is_team": true,
-          "team_role": "mod",
           "author_key": "Silver Robin",
-          "team_name": "Eli",
-          "reactions": []
+          "reactions": [],
+          "team_role": "mod",
+          "team_name": "Eli"
         },
         {
           "text": "Ah that's nice.. but it feels like a bug or a problem that needs to be fixed instead of a suggestion for the section 😅😌",
@@ -5184,11 +5257,7 @@
           "reactions": []
         }
       ],
-      "images": [
-        {
-          "url": "./assets/bugs/1527805428392529971/1527805429114081340.webp"
-        }
-      ]
+      "images": []
     },
     {
       "id": "1525764143016054914",
