@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-30T05:00:09.915Z",
+  "generated_at": "2026-12-30T06:20:05.227Z",
   "bugs": [
     {
       "id": "1587663444554031258",
@@ -194,11 +194,16 @@
         "🤖 Android"
       ],
       "status_tags": [],
-      "reactors_unique": 0,
-      "score": 1.9618953210528343,
-      "reactions": [],
+      "reactors_unique": 1,
+      "score": 2.9267140801418923,
+      "reactions": [
+        {
+          "emoji": "💜",
+          "count": 1
+        }
+      ],
       "comments_count": 3,
-      "activity_7d": 3,
+      "activity_7d": 4,
       "comments": [
         {
           "text": "[mention removed], Android 17, Refract v1.7.787-01a2c2e2 | native 1.7.2 (89) | runtime 1.7.2 | state ota-applied",
@@ -463,7 +468,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.8644231590448208,
+      "score": 1.854204775815408,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 2,
@@ -668,7 +673,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.5574293269320276,
+      "score": 1.5488934912564662,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 4,
@@ -813,6 +818,40 @@
           "url": "./assets/bugs/1586707010681049170/1586707011008208966.webp"
         }
       ]
+    },
+    {
+      "id": "1545011639315603550",
+      "title": "Returning series not updating Completed status to In progress.",
+      "body": "I have found an edge case of interest. I had the italian series \"Le ricette di Arturo & kiwi\" (also known as \"Arturo & kiwi\") added, with the entire first season watched. At the time, the series had 4 seasons, but all episodes of seasons 2 through 4 had no air date added on TMDB. This meant that having watched the entire season 1, the series counted as completed (purple line in the library). I knew there was a season 5 that came out in 2025 (4th season aired in 2010 and we all thought it ended there), so I took care of updating TMDB and also added all original air dates. Refract now reads all episodes and dates correctly, but the series never reverted to In progress (yellow line) and it still says I have completed it despite me not having marked any episode from seasons 3 to 5 as watched. My guess is that this may also happen if someone has effectively completed a series but an unexpected season is added.\n[identity removed]",
+      "author_key": "Azure Heron",
+      "posted_at": "2026-09-03T10:04:39.741Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-30T05:12:32.139Z",
+      "terminal_attribution": null,
+      "tags": [
+        "General"
+      ],
+      "status_tags": [],
+      "reactors_unique": 1,
+      "score": 0.000013305229140011065,
+      "reactions": [
+        {
+          "emoji": "💜",
+          "count": 1
+        }
+      ],
+      "comments_count": 1,
+      "activity_7d": 0,
+      "comments": [
+        {
+          "text": "It's not the same issue reported by the bot",
+          "date": "2026-09-07T21:07:48.250Z",
+          "is_team": false,
+          "author_key": "Azure Heron",
+          "reactions": []
+        }
+      ],
+      "images": []
     },
     {
       "id": "1587625334939848877",
@@ -1172,7 +1211,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 8.261951636007279e-7,
+      "score": 8.216670183870187e-7,
       "reactions": [
         {
           "emoji": "🤔",
@@ -1198,7 +1237,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000008687827675394372,
+      "score": 0.00000864021211548909,
       "reactions": [],
       "comments_count": 8,
       "activity_7d": 0,
@@ -1310,7 +1349,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.9579865185400908,
+      "score": 0.952736061674886,
       "reactions": [
         {
           "emoji": "❤️",
@@ -1444,7 +1483,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 2.52670063329328,
+      "score": 2.5128524919785056,
       "reactions": [
         {
           "emoji": "💜",
@@ -1577,7 +1616,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.4251760968412013,
+      "score": 1.4173651042259932,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 2,
@@ -1625,7 +1664,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.7603590065288562,
+      "score": 0.7561916909261966,
       "reactions": [
         {
           "emoji": "✅",
@@ -2544,360 +2583,6 @@
       ]
     },
     {
-      "id": "1561354065127018496",
-      "title": "Android - Widgets feedback",
-      "body": "If you have weird patterns with the widgets (bad sizing, etc.)\nI need: your full device name and full android version + screenshot 🙏",
-      "author_key": "Sage Tern",
-      "posted_at": "2026-10-18T12:23:37.682Z",
-      "status": "fixed",
-      "resolved_at": "2026-11-23T09:23:36.052Z",
-      "terminal_attribution": {
-        "applied_at": "2026-11-23T09:23:36.052Z"
-      },
-      "tags": [
-        "General"
-      ],
-      "status_tags": [
-        {
-          "tag": "🔍 Investigating"
-        }
-      ],
-      "reactors_unique": 1,
-      "score": 0.5985274298323934,
-      "reactions": [
-        {
-          "emoji": "🛠️",
-          "count": 1
-        }
-      ],
-      "comments_count": 24,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "When i Touch an Episode or a Series on the Widget nothing happens.\nNothing Phone 3A\nAndroid 16",
-          "date": "2026-10-18T16:42:41.374Z",
-          "is_team": false,
-          "author_key": "Velvet Seal",
-          "reactions": []
-        },
-        {
-          "text": "Here is a Video of it: https://discord.com/channels/1490347491151970366/1557438639187828757",
-          "date": "2026-10-18T16:45:12.719Z",
-          "is_team": false,
-          "author_key": "Velvet Seal",
-          "reactions": []
-        },
-        {
-          "text": "Scrolling in the Widget Sometimes works.",
-          "date": "2026-10-18T16:46:51.933Z",
-          "is_team": false,
-          "author_key": "Velvet Seal",
-          "reactions": []
-        },
-        {
-          "text": "This is how it is in my oneplus 12r in android 16",
-          "date": "2026-10-18T17:24:44.880Z",
-          "is_team": false,
-          "author_key": "Golden Heron",
-          "reactions": [
-            {
-              "emoji": "👆🏾",
-              "count": 1
-            }
-          ]
-        },
-        {
-          "text": "This is how it is in my honor magicpad 2, magicos 10",
-          "date": "2026-10-18T17:28:14.367Z",
-          "is_team": false,
-          "author_key": "Golden Heron",
-          "reactions": []
-        },
-        {
-          "text": "https://discord.com/channels/1490347491151970366/1557455379045285962/1557499731951751258",
-          "date": "2026-10-18T17:54:56.911Z",
-          "is_team": true,
-          "team_role": "mod",
-          "author_key": "Azure Tern",
-          "team_name": "Ago",
-          "reactions": []
-        },
-        {
-          "text": "Having the same \"tap and nothing opens\" glitch as others in addition to it cutting off at the bottom oddly",
-          "date": "2026-10-19T14:04:22.762Z",
-          "is_team": false,
-          "author_key": "Coral Sparrow",
-          "reactions": []
-        },
-        {
-          "text": "Qutezelpretzel\nAndroid 16\nSamsung Galaxy s22+",
-          "date": "2026-10-19T14:04:49.648Z",
-          "is_team": false,
-          "author_key": "Coral Sparrow",
-          "reactions": []
-        },
-        {
-          "text": "I added here too",
-          "date": "2026-10-19T17:35:35.624Z",
-          "is_team": false,
-          "author_key": "Velvet Robin",
-          "reactions": []
-        },
-        {
-          "text": "Yes its still Happening v1.6.750-01a16dac | native 1.6.5 (74) | runtime 1.6.5 | state ota-applied",
-          "date": "2026-10-24T16:10:46.455Z",
-          "is_team": false,
-          "author_key": "Velvet Seal",
-          "reactions": [
-            {
-              "emoji": "💜",
-              "count": 2
-            }
-          ]
-        },
-        {
-          "text": "My feedback was only about the size of the widget not being fully covered by the widget itself 😅\nI'll let the others answer about the \"tap and nothing opens\"",
-          "date": "2026-10-24T17:03:55.793Z",
-          "is_team": true,
-          "team_role": "mod",
-          "author_key": "Azure Tern",
-          "team_name": "Ago",
-          "reactions": [
-            {
-              "emoji": "💯",
-              "count": 1
-            }
-          ]
-        },
-        {
-          "text": "Alas, it is still happening. Refract v1.6.750-01a16dac | native 1.6.5 (74) | runtime 1.6.5 | state ota-applied",
-          "date": "2026-10-24T17:42:01.896Z",
-          "is_team": false,
-          "author_key": "Coral Sparrow",
-          "reactions": []
-        },
-        {
-          "text": "episode not changing to the next\nRefract v1.6.750-01a16dac | native 1.6.5 (74) | runtime 1.6.5 | state ota-applied",
-          "date": "2026-10-24T18:11:38.940Z",
-          "is_team": false,
-          "author_key": "Velvet Robin",
-          "reactions": []
-        },
-        {
-          "text": "For it is not properly fitting on either of my screens, I haven't used it to open it yes",
-          "date": "2026-10-24T19:01:48.655Z",
-          "is_team": false,
-          "author_key": "Golden Heron",
-          "reactions": []
-        },
-        {
-          "text": "Is there any News to this Bug because its sadly still happening.",
-          "date": "2026-11-06T05:45:15.627Z",
-          "is_team": false,
-          "author_key": "Velvet Seal",
-          "reactions": []
-        },
-        {
-          "text": "1. Is the search bar widget supposed to work yet?\n\n2. Like the others, when clicking on the shows in the widget nothing happens, but I can mark episodes as watched. \n\n3. The widget is set to size 4x2 and so it can't be resized past the 4 width but the length can be extended past 2. My home screen grid is set 5x6.\n\nGalaxy S23, Android 14\nRefract v1.6.756-01a1aca7 | native 1.6.5 (74) | runtime 1.6.5 | state ota-applied\n[mention removed]",
-          "date": "2026-11-06T14:42:43.396Z",
-          "is_team": false,
-          "author_key": "Amber Fox",
-          "reactions": []
-        },
-        {
-          "text": "Widget layout problem \nOnePlus Nord Ce4 \nAndroid 16\nRefract v1.6.759-01a1baa6 | native 1.6.5 (74) | runtime 1.6.5 | state ota-applied",
-          "date": "2026-11-12T15:27:32.281Z",
-          "is_team": false,
-          "author_key": "Silver Heron",
-          "reactions": []
-        },
-        {
-          "text": "Widget issue here.\nSamsung S25, one ui 9, android 17\nRefract 1.6.6",
-          "date": "2026-11-22T05:52:03.584Z",
-          "is_team": false,
-          "author_key": "Azure Wren",
-          "reactions": []
-        },
-        {
-          "text": "Hi, I've got a Pixel 10 Pro XL running the latest beta android",
-          "date": "2026-11-22T14:31:42.106Z",
-          "is_team": false,
-          "author_key": "Silver Sparrow",
-          "reactions": []
-        },
-        {
-          "text": "Samsung S24Ultra and tapping episodes doesn't do anything even after the update 1.7",
-          "date": "2026-11-22T19:23:28.786Z",
-          "is_team": false,
-          "author_key": "Silver Seal",
-          "reactions": []
-        },
-        {
-          "text": "Hi I have got the OnePlus 12r with the latest android and all the widgets are not occupying the entire space which I have given them",
-          "date": "2026-11-22T23:43:10.422Z",
-          "is_team": false,
-          "author_key": "Golden Heron",
-          "reactions": []
-        },
-        {
-          "text": "Yep, exactly the same issue here, but I'm in Samsung one ui 9",
-          "date": "2026-11-23T04:22:37.655Z",
-          "is_team": false,
-          "author_key": "Azure Wren",
-          "reactions": []
-        },
-        {
-          "text": "Same issue with nothing happening when tapping episodes just recently (before & after 1.7 update, tried with adding new widget too). Samsung S23+, Android 17, OneUI 9.0",
-          "date": "2026-11-23T07:48:19.778Z",
-          "is_team": false,
-          "author_key": "Lilac Heron",
-          "reactions": []
-        },
-        {
-          "text": "In my case widgets just don't update themselves unless I open the main app. I mean episodes marked as watched don't disappear or new episodes don't come up unless I open the app.\n\nPixel 6a, Android 17 latest build",
-          "date": "2026-11-23T08:38:18.755Z",
-          "is_team": false,
-          "author_key": "Amber Finch",
-          "reactions": []
-        }
-      ],
-      "images": [
-        {
-          "url": "./assets/bugs/1561354065127018496/1561354065382739968.webp"
-        }
-      ]
-    },
-    {
-      "id": "1542611852591366216",
-      "title": "Mismatch between dates in heatmap and on episode page",
-      "body": "There are multiple occasions where shows I watched are showing in the heatmap on days different to the date I watched them. This has only started happening recently. It all seems to be dates after my tv time export and I spent a lot of time fixing all my dates so I am wondering if one of the recent updates has changed the heatmaps to showing the date the episode was marked as watched rather than the date it was actually watched. \n\nI have attached some screen recordings showing the episodes appearing in the heatmap on one day but then when I go into the episode page it shows I watched them on a different date (the correct date). But a full list of all the dates and shows (at least the ones I’ve found so far) are:\n- 10/07/2026 - call the midwife, taskmaster, the great British bake off x2\n- 11/07/2026 - death in paradise\n- 13/07/2026 - amandaland\n- 19/07/2026 - strictly come dancing\n- 20/07/2026 - motherland, taskmaster\n- 02/08/2026 - bad education\n\niPhone 15\niOS 18.7.8\n[mention removed]\nRefract v1.6.717-01a04235",
-      "author_key": "Velvet Fox",
-      "posted_at": "2026-08-27T19:08:46.000Z",
-      "status": "fixed",
-      "resolved_at": "2026-12-22T05:19:18.674Z",
-      "terminal_attribution": null,
-      "tags": [
-        "📱 iOS"
-      ],
-      "status_tags": [],
-      "reactors_unique": 1,
-      "score": 0.0000044927719840690785,
-      "reactions": [
-        {
-          "emoji": "🛠️",
-          "count": 1
-        }
-      ],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": []
-    },
-    {
-      "id": "1545011639315603550",
-      "title": "Returning series not updating Completed status to In progress.",
-      "body": "I have found an edge case of interest. I had the italian series \"Le ricette di Arturo & kiwi\" (also known as \"Arturo & kiwi\") added, with the entire first season watched. At the time, the series had 4 seasons, but all episodes of seasons 2 through 4 had no air date added on TMDB. This meant that having watched the entire season 1, the series counted as completed (purple line in the library). I knew there was a season 5 that came out in 2025 (4th season aired in 2010 and we all thought it ended there), so I took care of updating TMDB and also added all original air dates. Refract now reads all episodes and dates correctly, but the series never reverted to In progress (yellow line) and it still says I have completed it despite me not having marked any episode from seasons 3 to 5 as watched. My guess is that this may also happen if someone has effectively completed a series but an unexpected season is added.\n[identity removed]",
-      "author_key": "Azure Heron",
-      "posted_at": "2026-09-03T10:04:39.741Z",
-      "status": "fixed",
-      "resolved_at": "2026-12-22T05:19:14.937Z",
-      "terminal_attribution": null,
-      "tags": [
-        "General"
-      ],
-      "status_tags": [],
-      "reactors_unique": 1,
-      "score": 0.00001337855325829677,
-      "reactions": [
-        {
-          "emoji": "💜",
-          "count": 1
-        }
-      ],
-      "comments_count": 1,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "It's not the same issue reported by the bot",
-          "date": "2026-09-07T21:07:48.250Z",
-          "is_team": false,
-          "author_key": "Azure Heron",
-          "reactions": []
-        }
-      ],
-      "images": []
-    },
-    {
-      "id": "1534283828909178911",
-      "title": "Freeze after manually adding watched episodes - issue on iOS (latest version)",
-      "body": "I believe the video is quite clear, but if it’s not, feel free to ping me for clarification. I hope this helps!",
-      "author_key": "Ochre Badger",
-      "posted_at": "2026-08-04T19:36:10.427Z",
-      "status": "fixed",
-      "resolved_at": "2026-12-22T05:18:44.168Z",
-      "terminal_attribution": null,
-      "tags": [
-        "📱 iOS",
-        "🐌 Performance"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": []
-    },
-    {
-      "id": "1544443606541008926",
-      "title": "Navigation bar covers or overlaps menus/pages",
-      "body": "Certain menus/screens are covered or cut off by the navigation bar when the navigation bar setting is using buttons vs using gestures.\n\nI noticed when trying to preview the banner color options and realized the options were hiding underneath my navigation bar.\n\n[identity removed]\nDevice: Galaxy S23, Android 14\nRefract v1.6.719-01a05d02",
-      "author_key": "Silver Seal",
-      "posted_at": "2026-09-01T20:27:30.174Z",
-      "status": "fixed",
-      "resolved_at": "2026-10-08T01:46:57.891Z",
-      "terminal_attribution": null,
-      "tags": [
-        "🎨 UI",
-        "🤖 Android"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 3,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "Hi [name removed]!\nWhile that post is similar, it's for ios and not android.\n\n[identity removed]",
-          "date": "2026-09-01T21:11:03.780Z",
-          "is_team": false,
-          "author_key": "Silver Seal",
-          "reactions": []
-        },
-        {
-          "text": "The profile banner page looks fixed! But the badges page is still a smidgen covered by the full navigation bar but is only a small amount.",
-          "date": "2026-10-02T12:52:59.973Z",
-          "is_team": false,
-          "author_key": "Silver Seal",
-          "reactions": []
-        },
-        {
-          "text": "This is fixed! Thank you :octolove: 🙇🏾‍♀️",
-          "date": "2026-10-08T01:46:57.891Z",
-          "is_team": false,
-          "author_key": "Silver Seal",
-          "reactions": []
-        }
-      ],
-      "images": [
-        {
-          "url": "./assets/bugs/1544443606541008926/1544443608034443264.webp"
-        }
-      ]
-    },
-    {
       "id": "1536743717786878044",
       "title": "Activity tab is lacking activities",
       "body": "What title says, yesterday night I watched 3 episodes, rated them all and comment on the first one, yet the Activity tab only shows 1 episode watched and thats it.\n\n[identity removed]\nDevice: Pixel 9A / Android 16\nRefract version: Refract v1.6.710-019ff08f\n\nHope screenshots helps! 🖖🏼\n\n(and as always, amazing work, thank you <3)",
@@ -2911,7 +2596,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 0.0001191724773998713,
+      "score": 0.00011851932629596928,
       "reactions": [
         {
           "emoji": "👆",
@@ -2957,100 +2642,6 @@
       "images": [
         {
           "url": "./assets/bugs/1536743717786878044/1536743718202376232.webp"
-        }
-      ]
-    },
-    {
-      "id": "1538670168564301834",
-      "title": "Series moved to Plan to Watch incorrectly shows amount of chapters watched",
-      "body": "Hi everyone, I'm a Time Out user 😛 meaning lot of my series has been imported from TV Time.\n\nI'm [mention removed] in the app\nRefract v1.6.713-01a001cf\nAndroid motorola edge 50 fusion\nAndroid Version 16\n\nGot some series Paused (On Hold) or Dropped and when moving one to Plan to Watch (Watchlist) appears as never saw any episodes.\n\nBut if I mark one of them, or a season it automatically updates all the one I watched.\n\nExample I had Snowpiercer in Plan to Watch.\nWhen I Marked S1 completed, it automatically fills S2 and S3 (because was there where I left in the past) and is not appearing in my activity journal because seems to be updated something in the backend.\n\nAnother example, I know I watched several seasons of Silicon Valley, here is an image showing like I never saw anything.\nAnd after marking I saw Episode 1 Season 1 is automatically updating from where I left before\n\nThis is the same with several of the plan to watch series I have in that least that I know I watched at least lot of episodes / seasons",
-      "author_key": "Golden Tern",
-      "posted_at": "2026-08-16T22:05:55.295Z",
-      "status": "fixed",
-      "resolved_at": "2026-12-22T05:18:05.921Z",
-      "terminal_attribution": null,
-      "tags": [
-        "🔗 Import"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 1,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "Seems that those are not the same issue\n\nI'm [mention removed] in the app\nRefract v1.6.713-01a001cf\nAndroid motorola edge 50 fusion\nAndroid Version 16",
-          "date": "2026-08-17T00:04:48.326Z",
-          "is_team": false,
-          "author_key": "Golden Tern",
-          "reactions": []
-        }
-      ],
-      "images": [
-        {
-          "url": "./assets/bugs/1538670168564301834/1538670169206038669.webp"
-        }
-      ]
-    },
-    {
-      "id": "1535948269862264842",
-      "title": "Watch / Unwatched flag keeps changing",
-      "body": "Hi, I’ve noticed with one show (I’m not sure if it happens with more, but I’m gonna keep an eye in case it does) that the watch /unwatched flag keeps changing pretty randomly. For instance, S4 I’m up to date, but when I go there it appears watched only ep. 11 and 12, then I switch to S3 and back to S4 (without clicking watched to any other S4 episode) and it shows the episodes from 1-10 and 12 watched, missing 11. To reiterate , the only thing I did between 1st and 2nd screenshot was to move from S4 to S3 and back again to S4. \n\nI’ve checked on search and I couldn’t find the same or similar issue.\n\nRefract: [mention removed]\nIphone 16e iOS 26.6 \nRefract v1.6.707-019fe2c0\n\nThanks in advance!",
-      "author_key": "Lilac Finch",
-      "posted_at": "2026-08-09T09:50:04.074Z",
-      "status": "fixed",
-      "resolved_at": "2026-12-22T05:16:31.388Z",
-      "terminal_attribution": null,
-      "tags": [
-        "🎨 UI",
-        "📱 iOS",
-        "🐌 Performance"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0.000388465448693917,
-      "reactions": [],
-      "comments_count": 4,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "iPhone 16e",
-          "date": "2026-08-09T16:56:52.108Z",
-          "is_team": false,
-          "author_key": "Lilac Finch",
-          "reactions": []
-        },
-        {
-          "text": "Sometimes I have to scroll down and then the episodes I've watched are suddenly correct",
-          "date": "2026-09-20T00:27:52.995Z",
-          "is_team": false,
-          "author_key": "Amber Tern",
-          "reactions": []
-        },
-        {
-          "text": "I logged a bug for this as it is still happening, and was suggested this thread as a match. Just forwarding my thread for another example.",
-          "date": "2026-09-27T21:32:45.138Z",
-          "is_team": false,
-          "author_key": "Velvet Robin",
-          "reactions": []
-        },
-        {
-          "text": "Just tested this, and this also works for me, probably some state refresh that happens by scrolling to the bottom.",
-          "date": "2026-09-27T21:34:30.614Z",
-          "is_team": false,
-          "author_key": "Velvet Robin",
-          "reactions": [
-            {
-              "emoji": "👍",
-              "count": 1
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "./assets/bugs/1535948269862264842/1535948270331887656.webp"
         }
       ]
     },
@@ -3324,7 +2915,7 @@
         }
       ],
       "reactors_unique": 1,
-      "score": 0.19645371758480046,
+      "score": 0.1953770095620612,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3656,7 +3247,7 @@
         }
       ],
       "reactors_unique": 6,
-      "score": 0.12692099941928903,
+      "score": 0.12622538082775064,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3756,7 +3347,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.06187596873016949,
+      "score": 0.06153684380667309,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3840,7 +3431,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.13161965956176896,
+      "score": 0.1308982889247426,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3965,7 +3556,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.05717204521909414,
+      "score": 0.05685870118814074,
       "reactions": [
         {
           "emoji": "👍",
@@ -4835,7 +4426,7 @@
         }
       ],
       "reactors_unique": 4,
-      "score": 0.025525270547589466,
+      "score": 0.02538537366032739,
       "reactions": [
         {
           "emoji": "😂",
@@ -4954,7 +4545,7 @@
         }
       ],
       "reactors_unique": 0,
-      "score": 0.01659412419047099,
+      "score": 0.016503176424931775,
       "reactions": [],
       "comments_count": 19,
       "activity_7d": 0,
@@ -5269,7 +4860,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 4.4672659606046096e-7,
+      "score": 4.442782122077018e-7,
       "reactions": [
         {
           "emoji": "‼️",
@@ -5440,7 +5031,7 @@
       "id": "1535713088995725354",
       "title": "Cannot Remove duplicates from \"Plan To Watch\"",
       "body": "No written description was provided.",
-      "author_key": "Silver Wren",
+      "author_key": "Teal Lynx",
       "posted_at": "2026-08-08T18:15:32.586Z",
       "status": "fixed",
       "resolved_at": "2026-09-08T04:35:28.678Z",
@@ -5460,14 +5051,14 @@
           "text": "@[name removed]\nOnePlus Nord Ce4, Android 16\nRefract v1.6.706-019fe0a3",
           "date": "2026-08-08T18:18:13.037Z",
           "is_team": false,
-          "author_key": "Silver Wren",
+          "author_key": "Teal Lynx",
           "reactions": []
         },
         {
           "text": "It's fixed now ty",
           "date": "2026-09-08T04:35:28.678Z",
           "is_team": false,
-          "author_key": "Silver Wren",
+          "author_key": "Teal Lynx",
           "reactions": []
         }
       ],
@@ -5477,7 +5068,7 @@
       "id": "1527805428392529971",
       "title": "Plan to Watch shudnt contain unreleased movies",
       "body": "The app has many things done in a right way and many in wrong ways like \n\nThe 'plan to watch' tab or section shudnt contain the unreleased titles (move them to an upcoming tab maybe)... \n\nIt makes browsing thru my movies watchlist unnecessarily tiresome... \n\nAlso, not sure which of these tags is correct please check and correct it if you wud like to...",
-      "author_key": "Teal Wren",
+      "author_key": "Azure Wren",
       "posted_at": "2026-07-17T22:33:19.381Z",
       "status": "duplicate",
       "resolved_at": "2026-08-31T05:11:22.723Z",
@@ -5487,7 +5078,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 9,
-      "score": 8.590940894710731e-7,
+      "score": 7.976061552608521e-7,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5501,26 +5092,30 @@
           "text": "there is a suggestion related to this here\nhttps://discord.com/channels/1490347491151970366/1514182910872129547",
           "date": "2026-07-18T05:55:58.499Z",
           "is_team": true,
-          "author_key": "Silver Robin",
-          "reactions": [],
           "team_role": "mod",
-          "team_name": "Eli"
+          "author_key": "Ochre Fox",
+          "team_name": "Eli",
+          "reactions": []
         },
         {
           "text": "Ah that's nice.. but it feels like a bug or a problem that needs to be fixed instead of a suggestion for the section 😅😌",
           "date": "2026-07-19T06:28:24.977Z",
           "is_team": false,
-          "author_key": "Teal Wren",
+          "author_key": "Azure Wren",
           "reactions": []
         }
       ],
-      "images": []
+      "images": [
+        {
+          "url": "./assets/bugs/1527805428392529971/1527805429114081340.webp"
+        }
+      ]
     },
     {
       "id": "1525764143016054914",
       "title": "Trakt Import only added shows to watchlist",
       "body": "iPhone 16 Pro\niOS 26.5\nRefract v1.6.689-019f4c97\n[identity removed]\n\nTrakt import did not mark any shows/episodes as watched. It only added shows to the watchlist.\n\nAre devs please able to assist in fixing the import data so show episodes are marked off correctly? I can DM the zip file if needed.\n\nThanks!",
-      "author_key": "Azure Badger",
+      "author_key": "Sage Badger",
       "posted_at": "2026-07-12T07:21:59.022Z",
       "status": "duplicate",
       "resolved_at": "2026-08-30T17:43:54.024Z",
@@ -5531,7 +5126,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.298635446732491e-7,
+      "score": 1.1762067843771314e-7,
       "reactions": [],
       "comments_count": 9,
       "activity_7d": 0,
@@ -5540,7 +5135,9 @@
           "text": "Can you DM me the files so we can fix this 😊",
           "date": "2026-07-12T07:22:43.844Z",
           "is_team": true,
-          "author_key": "Ochre Lynx",
+          "team_role": "dev",
+          "author_key": "Misty Wren",
+          "team_name": "J",
           "reactions": [
             {
               "emoji": {
@@ -5549,64 +5146,64 @@
               },
               "count": 1
             }
-          ],
-          "team_role": "dev",
-          "team_name": "J"
+          ]
         },
         {
           "text": "Omg didn’t expect such a fast reply thank you!! I’ll grab my laptop and DM the files now",
           "date": "2026-07-12T07:23:11.934Z",
           "is_team": false,
-          "author_key": "Azure Badger",
+          "author_key": "Sage Badger",
           "reactions": []
         },
         {
           "text": "i have DMed the file, thank you so much for your help :PI_AngelPray:",
           "date": "2026-07-12T07:27:01.885Z",
           "is_team": false,
-          "author_key": "Azure Badger",
+          "author_key": "Sage Badger",
           "reactions": []
         },
         {
           "text": "Got the same situation. One thing I noticed, just in case it is important, I tried to do a new import but only with the “watch history” files in the zip. But the app says “Couldn’t find any Trakt data in this zip” gives the impression these files are being skipped from the import process.",
           "date": "2026-07-12T13:19:04.134Z",
           "is_team": false,
-          "author_key": "Teal Seal",
+          "author_key": "Sage Robin",
           "reactions": []
         },
         {
           "text": "I would recommend to reimport and send your usernames and we will try to bump you tomorrow or the day after when we have more time 🙏🏾",
           "date": "2026-07-13T19:25:01.546Z",
           "is_team": true,
-          "author_key": "Ochre Lynx",
+          "team_role": "dev",
+          "author_key": "Misty Wren",
+          "team_name": "J",
           "reactions": [
             {
               "emoji": "💜",
               "count": 1
             }
-          ],
-          "team_role": "dev",
-          "team_name": "J"
+          ]
         },
         {
           "text": "No rush from my side, not going to change the past and I have the backup. If you say the import will now consider the watch history, I’ll reimport and let it go through the normal process. If not, I can wait until Trakt import is fixed.\n\nThanks a lot, I really appreciate your work and the team.",
           "date": "2026-07-13T21:43:29.126Z",
           "is_team": false,
-          "author_key": "Teal Seal",
+          "author_key": "Sage Robin",
           "reactions": []
         },
         {
           "text": "Hiiii sorry to bother, but I just wanted to check and see if we are still able to be bumped ahead? I totally appreciate y’all must still be slammed so understand if it takes some time! Just wanted to check to see if it’s a possibility since I’d already queued over a week for the first import which didn’t work. Thanks so much for all your help!! :PI_AngelPray:",
           "date": "2026-07-14T08:39:44.706Z",
           "is_team": false,
-          "author_key": "Azure Badger",
+          "author_key": "Sage Badger",
           "reactions": []
         },
         {
           "text": "hi, i think it will be done by the thursday probably, sorry for the delay 🥲",
           "date": "2026-07-14T21:46:59.289Z",
           "is_team": true,
-          "author_key": "Ochre Lynx",
+          "team_role": "dev",
+          "author_key": "Misty Wren",
+          "team_name": "J",
           "reactions": [
             {
               "emoji": {
@@ -5615,25 +5212,27 @@
               },
               "count": 1
             }
-          ],
-          "team_role": "dev",
-          "team_name": "J"
+          ]
         },
         {
           "text": "Okee thanks for letting me know! Queue hasn’t gone down much overnight but hopefully not too long of a wait again 🤞🏽",
           "date": "2026-07-15T03:04:59.355Z",
           "is_team": false,
-          "author_key": "Azure Badger",
+          "author_key": "Sage Badger",
           "reactions": []
         }
       ],
-      "images": []
+      "images": [
+        {
+          "url": "./assets/bugs/1525764143016054914/1525764143704051802.webp"
+        }
+      ]
     },
     {
       "id": "1499036207638905004",
       "title": "Was randomly logged out when I opened the app today",
       "body": "No error, no update. Just was surprised to see I was logged out when I opened the app for the first time today.",
-      "author_key": "Lilac Wren",
+      "author_key": "Ochre Otter",
       "posted_at": "2026-04-29T13:14:42.647Z",
       "status": "fixed",
       "resolved_at": "2026-08-20T21:10:05.705Z",
@@ -5643,7 +5242,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000019719120735347683,
+      "score": 0.000017860103579665646,
       "reactions": [],
       "comments_count": 229,
       "activity_7d": 0,
@@ -5652,74 +5251,74 @@
           "text": "Hey what's your username?",
           "date": "2026-04-29T13:19:22.410Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "Exooo"
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
+          "reactions": []
         },
         {
           "text": "[identity removed]",
           "date": "2026-04-29T13:24:31.962Z",
           "is_team": false,
-          "author_key": "Lilac Wren",
+          "author_key": "Ochre Otter",
           "reactions": []
         },
         {
           "text": "I log back in and it works fine. But this is the second time this happens on a random day",
           "date": "2026-04-29T13:27:57.620Z",
           "is_team": false,
-          "author_key": "Lilac Wren",
+          "author_key": "Ochre Otter",
           "reactions": []
         },
         {
           "text": "Yeah I know this happens and I'm hunting this bug\nThanks to your report I'll be able to pinpoint it a bit better",
           "date": "2026-04-29T14:15:24.165Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
+          "team_role": "dev",
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "👍",
               "count": 1
             }
-          ],
-          "team_role": "dev",
-          "team_name": "Exooo"
+          ]
         },
         {
           "text": "happened to [name removed] for few times",
           "date": "2026-04-29T14:36:31.058Z",
           "is_team": false,
-          "author_key": "Coral Sparrow",
+          "author_key": "Silver Wren",
           "reactions": []
         },
         {
           "text": "Thanks [mention removed] ! Don't hesitate to screenshot and tell the exact date + username when it happens as I can see the logs \nI've investigated [name removed] and have some solutions, I hope they'll be enough",
           "date": "2026-04-29T16:16:03.693Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
+          "team_role": "dev",
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "👍",
               "count": 2
             }
-          ],
-          "team_role": "dev",
-          "team_name": "Exooo"
+          ]
         },
         {
           "text": "I've deployed a better monitoring now, if it happens again I'll catch it.\nJust report here with approximate datetime and username 🙏",
           "date": "2026-04-30T12:26:54.065Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "Exooo"
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
+          "reactions": []
         },
         {
           "text": "Exooo just happened to [name removed]. 1:09am BST",
           "date": "2026-05-04T00:12:01.356Z",
           "is_team": false,
-          "author_key": "Sage Tern",
+          "author_key": "Velvet Seal",
           "reactions": [
             {
               "emoji": "👍🏼",
@@ -5731,7 +5330,9 @@
           "text": "Ok thanks, telemetry caught it finally. My Auth provider (Clerk software) is disconnecting you for a reason I have yet to investigate. But now I know where it comes from.\nI'll investigate this tomorrow!",
           "date": "2026-05-04T00:22:43.251Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
+          "team_role": "dev",
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "❤️",
@@ -5745,29 +5346,29 @@
               "emoji": "🙏",
               "count": 1
             }
-          ],
-          "team_role": "dev",
-          "team_name": "Exooo"
+          ]
         },
         {
           "text": "I think it might come from the Clerk subscription, I have a free tier and might be needing to go to the Pro tier. \nIt's counter-intuitive as I thought I had \"7 days\" by default seeing this screen in the settings. \nI've sent an email to Clerk support to make sure the Pro tier will unlock everything relative to session lifetime.",
           "date": "2026-05-04T08:34:15.182Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
+          "team_role": "dev",
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "🧐",
               "count": 1
             }
-          ],
-          "team_role": "dev",
-          "team_name": "Exooo"
+          ]
         },
         {
           "text": "Alright they answered [name removed] and provided some logging enhancements and a fix. \nI'll be able to monitor iOS memory that might be one of the reasons here.\nKeep [name removed] posted if this happens after 6 may 11am UTC.",
           "date": "2026-05-05T23:36:46.658Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
+          "team_role": "dev",
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "💜",
@@ -5777,79 +5378,77 @@
               "emoji": "👍",
               "count": 1
             }
-          ],
-          "team_role": "dev",
-          "team_name": "Exooo"
+          ]
         },
         {
           "text": "I also got logged out just now",
           "date": "2026-05-06T09:11:56.062Z",
           "is_team": false,
-          "author_key": "Misty Panda",
+          "author_key": "Velvet Wren",
           "reactions": []
         },
         {
           "text": "My tag is [mention removed]",
           "date": "2026-05-06T09:12:11.379Z",
           "is_team": false,
-          "author_key": "Misty Panda",
+          "author_key": "Velvet Wren",
           "reactions": []
         },
         {
           "text": "It happened again just now",
           "date": "2026-05-06T13:47:02.411Z",
           "is_team": false,
-          "author_key": "Lilac Wren",
+          "author_key": "Ochre Otter",
           "reactions": []
         },
         {
           "text": "Logged out 2 min ago 13:34 CEST",
           "date": "2026-05-07T11:36:43.617Z",
           "is_team": true,
-          "author_key": "Lilac Finch",
-          "reactions": [],
           "team_role": "mod",
-          "team_name": "giN"
+          "author_key": "Azure Seal",
+          "team_name": "giN",
+          "reactions": []
         },
         {
           "text": "Android",
           "date": "2026-05-07T11:36:47.969Z",
           "is_team": true,
-          "author_key": "Lilac Finch",
-          "reactions": [],
           "team_role": "mod",
-          "team_name": "giN"
+          "author_key": "Azure Seal",
+          "team_name": "giN",
+          "reactions": []
         },
         {
           "text": "Thanks, [name removed] too, and J as well.\nI'm monitoring this right now.",
           "date": "2026-05-07T11:46:15.660Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "Exooo"
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
+          "reactions": []
         },
         {
           "text": "Just got logged out now",
           "date": "2026-05-07T20:57:30.931Z",
           "is_team": false,
-          "author_key": "Sage Tern",
+          "author_key": "Velvet Seal",
           "reactions": []
         },
         {
           "text": "What exact phone do you have?",
           "date": "2026-05-07T21:43:48.698Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "Exooo"
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
+          "reactions": []
         },
         {
           "text": "iPhone 17 pro",
           "date": "2026-05-07T22:44:57.409Z",
           "is_team": false,
-          "author_key": "Sage Tern",
+          "author_key": "Velvet Seal",
           "reactions": [
             {
               "emoji": "👍🏼",
@@ -5861,21 +5460,21 @@
           "text": "Just got logged out!\n[identity removed]\nPhone: Moto g84",
           "date": "2026-05-10T11:59:06.348Z",
           "is_team": true,
-          "author_key": "Misty Tern",
+          "team_role": "mod",
+          "author_key": "Sage Panda",
+          "team_name": "Ago",
           "reactions": [
             {
               "emoji": "👍🏼",
               "count": 1
             }
-          ],
-          "team_role": "mod",
-          "team_name": "Ago"
+          ]
         },
         {
           "text": "Logged out at like 7:05pm \nUser [mention removed]\nmodel: iPhone 16 pro",
           "date": "2026-05-11T05:57:47.064Z",
           "is_team": false,
-          "author_key": "Amber Fox",
+          "author_key": "Amber Panda",
           "reactions": [
             {
               "emoji": "💜",
@@ -5887,67 +5486,67 @@
           "text": "Just opened the app 11:29 BST and I’m logged out iPhone 15 iOS 26.4",
           "date": "2026-05-11T10:29:25.533Z",
           "is_team": true,
-          "author_key": "Ivory Fox",
+          "team_role": "mod",
+          "author_key": "Misty Lynx",
+          "team_name": "Sage",
           "reactions": [
             {
               "emoji": "👍🏼",
               "count": 1
             }
-          ],
-          "team_role": "mod",
-          "team_name": "Sage"
+          ]
         },
         {
           "text": "Cool, will check the new monitoring",
           "date": "2026-05-11T10:31:32.286Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "Exooo"
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
+          "reactions": []
         },
         {
           "text": "Ok monitoring from server is up, I need to monitor now from client with a new OTA, I'm doing it on the next one 633 or 634",
           "date": "2026-05-11T11:12:46.318Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
+          "team_role": "dev",
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "💜",
               "count": 1
             }
-          ],
-          "team_role": "dev",
-          "team_name": "Exooo"
+          ]
         },
         {
           "text": "After that I will have the full picture",
           "date": "2026-05-11T11:12:57.607Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "Exooo"
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
+          "reactions": []
         },
         {
           "text": "Alright all monitoring is up and I could find one fix for some logouts on iOS. Some other unknown errors may happen, so when you have a specific time & username of loggout drop it here and I'll fix the others!",
           "date": "2026-05-11T18:29:45.722Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
+          "team_role": "dev",
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "💜",
               "count": 1
             }
-          ],
-          "team_role": "dev",
-          "team_name": "Exooo"
+          ]
         },
         {
           "text": "Hey! Just [name removed] again. 19:48 GMT+1",
           "date": "2026-05-11T18:50:25.521Z",
           "is_team": false,
-          "author_key": "Sage Tern",
+          "author_key": "Velvet Seal",
           "reactions": [
             {
               "emoji": "👍🏼",
@@ -5959,39 +5558,39 @@
           "text": "Let's check this",
           "date": "2026-05-11T18:56:04.295Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "Exooo"
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
+          "reactions": []
         },
         {
           "text": "I hope you had the last OTA",
           "date": "2026-05-11T18:56:14.008Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "Exooo"
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
+          "reactions": []
         },
         {
           "text": "Amazing [mention removed], lots of findings here. You actually are the only user to get both patterns of signouts. Don't know why yet, but I get closer thanks to your feedback.\nI'll push a new monitoring in production on the very precise part of the code that triggered something. I'll do it until I find the exact right pattern.",
           "date": "2026-05-11T20:07:34.994Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
+          "team_role": "dev",
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "😂",
               "count": 3
             }
-          ],
-          "team_role": "dev",
-          "team_name": "Exooo"
+          ]
         },
         {
           "text": "https://tenor.com/view/star-warrs-obi-wan-chosen-one-you-were-the-chosen-one-gif-5015340",
           "date": "2026-05-11T20:08:33.105Z",
           "is_team": false,
-          "author_key": "Misty Panda",
+          "author_key": "Velvet Wren",
           "reactions": [
             {
               "emoji": "😂",
@@ -6003,14 +5602,14 @@
           "text": "https://tenor.com/view/im-the-weird-one-im-weirder-than-you-liz-lemon-30rock-weirder-than-you-im-weird-gif-19240031",
           "date": "2026-05-11T20:32:32.391Z",
           "is_team": false,
-          "author_key": "Sage Tern",
+          "author_key": "Velvet Seal",
           "reactions": []
         },
         {
           "text": "And again right now Exooo",
           "date": "2026-05-11T22:31:55.535Z",
           "is_team": false,
-          "author_key": "Sage Tern",
+          "author_key": "Velvet Seal",
           "reactions": [
             {
               "emoji": "👍🏼",
@@ -6026,7 +5625,9 @@
           "text": "Okay I've got logged out and found the thing. It might be one of them, other logouts may occur but this one will normally not happen again.\n\nExplanation for those who are technically interested:\n*When you reopen Refract after a long break, your login token (which lives for 5 minutes max) has expired. \n\nTwo things happen at once — the app tries to refresh your token, and Refract tries to fetch your latest data. \n\nIt's a race. Most of the time the token refresh wins. But sometimes the data fetch wins, hits the server with the old expired token, gets rejected, and the app thinks \"guess they're logged out\" → boom, login screen.\n\nThe fix: when you come back to the app, we now wait for a fresh token before fetching anything else. Takes less than a second usually, completely invisible. In rare cases (slow network), you might see a brief \"loading\" moment instead of being logged out. \n\nMuch better tradeoff.*",
           "date": "2026-05-13T10:32:39.883Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
+          "team_role": "dev",
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "💜",
@@ -6036,24 +5637,22 @@
               "emoji": "🔥",
               "count": 6
             }
-          ],
-          "team_role": "dev",
-          "team_name": "Exooo"
+          ]
         },
         {
           "text": "https://tenor.com/view/cry-crying-tears-funny-kurt-angle-gif-9281422",
           "date": "2026-05-13T10:47:08.167Z",
           "is_team": true,
-          "author_key": "Silver Robin",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "J"
+          "author_key": "Misty Badger",
+          "team_name": "J",
+          "reactions": []
         },
         {
           "text": "Got logged out again\nUser [mention removed]\nModel: OnePlus 13r",
           "date": "2026-05-13T12:42:27.029Z",
           "is_team": false,
-          "author_key": "Misty Panda",
+          "author_key": "Velvet Wren",
           "reactions": [
             {
               "emoji": "💜",
@@ -6065,49 +5664,49 @@
           "text": "Logged out just now \n@[name removed]\nXiaomi Poco X7/Android",
           "date": "2026-05-13T17:32:08.519Z",
           "is_team": false,
-          "author_key": "Lilac Wren",
+          "author_key": "Ochre Otter",
           "reactions": []
         },
         {
           "text": "Logged out now\n@[name removed]\nOnePlus Nord CE2 / Android 13",
           "date": "2026-05-14T08:42:08.695Z",
           "is_team": false,
-          "author_key": "Azure Robin",
+          "author_key": "Velvet Finch",
           "reactions": []
         },
         {
           "text": "Thanks\nGot a new findings thanks to you! \nWill update the app later",
           "date": "2026-05-14T10:07:27.903Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
+          "team_role": "dev",
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "💜",
               "count": 2
             }
-          ],
-          "team_role": "dev",
-          "team_name": "Exooo"
+          ]
         },
         {
           "text": "Logged out at 2:34 PM CEST time. [mention removed]",
           "date": "2026-05-14T12:37:46.683Z",
           "is_team": true,
-          "author_key": "Lilac Finch",
+          "team_role": "mod",
+          "author_key": "Azure Seal",
+          "team_name": "giN",
           "reactions": [
             {
               "emoji": "👍🏼",
               "count": 1
             }
-          ],
-          "team_role": "mod",
-          "team_name": "giN"
+          ]
         },
         {
           "text": "logged out \n@[name removed] \nxiaomi mi 11 lite / android 14\nhyper OS 2.0.6.0",
           "date": "2026-05-14T20:46:27.818Z",
           "is_team": false,
-          "author_key": "Teal Otter",
+          "author_key": "Ochre Heron",
           "reactions": [
             {
               "emoji": "👍🏼",
@@ -6119,37 +5718,37 @@
           "text": "Logout update pushed tonight \nSome issues will be fixed",
           "date": "2026-05-14T22:00:26.192Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
+          "team_role": "dev",
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "💜",
               "count": 1
             }
-          ],
-          "team_role": "dev",
-          "team_name": "Exooo"
+          ]
         },
         {
           "text": "[identity removed]\nThe time of the logouts was 1 hour ago (16 pm).",
           "date": "2026-05-15T15:01:53.125Z",
           "is_team": true,
-          "author_key": "Ochre Tern",
-          "reactions": [],
           "team_role": "mod",
-          "team_name": "megtortem"
+          "author_key": "Amber Robin",
+          "team_name": "megtortem",
+          "reactions": []
         },
         {
           "text": "Logged out right now, 02:35 GMT+1",
           "date": "2026-05-16T01:36:09.465Z",
           "is_team": false,
-          "author_key": "Sage Tern",
+          "author_key": "Velvet Seal",
           "reactions": []
         },
         {
           "text": "Not sure if this yapping will help the issue but, now that I've done adding all my ratings from TV Time to Refract for each episodes (yes i did it💀) i can finally share what happened for the last few weeks.\n\nFirst when I got TV Time Out version 1.2.0 it did completely fine with opening each episodes and rating it, i only done maybe 10 series, and i stop for like 2 weeks of it (busy). And i think i got 2-3 random logout from that.\n\nAnd I continue this week, and what happen is sometimes when i did open a episode and rating it real fast, it got a loading and it takes like 30 sec - 1 min, sometimes it successfully load and i can continue what i do, but 15-20 times (maybe more) it failed and showing an \"Authentication Failed\" info and i just reload it to continue just fine, but (i guess) 10 of those i got logout. All i can think of \"maybe i overloaded the server\" so it's not really a big deal to [name removed].\n\n[identity removed]\n\nit obviously happen to my phone too REDMI Note 15 Pro 5G (Android 16/HyperOS 3.0.2.0) but i rarely open Refract on here if i can remember maybe it got randomly logout like 2 times\n\nAlso sometimes it happened if i was just opened Refract on my tablet and couple minutes later, when i open Refract (to double check the series i have done to rate) on my phone.. it got logout, and the other way around. And it just now happened a hour ago to my tablet.",
           "date": "2026-05-16T15:10:43.316Z",
           "is_team": false,
-          "author_key": "Ochre Panda",
+          "author_key": "Sage Fox",
           "reactions": [
             {
               "emoji": "❤️",
@@ -6161,83 +5760,83 @@
           "text": "How did you remember what rating to give for each episode 😅",
           "date": "2026-05-16T19:15:14.383Z",
           "is_team": false,
-          "author_key": "Amber Fox",
+          "author_key": "Amber Panda",
           "reactions": []
         },
         {
           "text": "I am logout right now when open app,\nAndroid 14, Red Magic 9 Pro, date: Right now, name: [name removed]",
           "date": "2026-05-16T19:29:37.993Z",
           "is_team": false,
-          "author_key": "Ivory Finch",
+          "author_key": "Teal Robin",
           "reactions": []
         },
         {
           "text": "Thanks guys. It's helping",
           "date": "2026-05-16T19:36:46.249Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "Exooo"
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
+          "reactions": []
         },
         {
           "text": "I'm going to deploy a release tomorrow or Monday when I have a steady amount of time to test if this breaks anything before releasing.",
           "date": "2026-05-16T19:37:19.256Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
+          "team_role": "dev",
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "👍",
               "count": 2
             }
-          ],
-          "team_role": "dev",
-          "team_name": "Exooo"
+          ]
         },
         {
           "text": "Normally I'll be able to push an update this afternoon",
           "date": "2026-05-17T11:05:50.654Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "Exooo"
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
+          "reactions": []
         },
         {
           "text": "I am definitely don't remember but i have been using TV Time for 5 years now so there's that, but apparently on 18 October 2020 it's all just blank without a rating for most series I've watched on TV Time, so like The Boys Season 1 until Season 2 it's watched without a rating unfortunately 🙁💔\n\nI just open both apps side by side on my tablet to rate them on Refract, if you're curious how i rate it fast.",
           "date": "2026-05-17T12:32:31.836Z",
           "is_team": false,
-          "author_key": "Ochre Panda",
+          "author_key": "Sage Fox",
           "reactions": []
         },
         {
           "text": "Loged out right now!",
           "date": "2026-05-17T15:07:04.780Z",
           "is_team": true,
-          "author_key": "Misty Tern",
-          "reactions": [],
           "team_role": "mod",
-          "team_name": "Ago"
+          "author_key": "Sage Panda",
+          "team_name": "Ago",
+          "reactions": []
         },
         {
           "text": "For today it might be ok, just you synchronizing with the new authentication system. \nLet's check if this happens again now you've downloaded the new update.",
           "date": "2026-05-17T15:08:00.305Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
+          "team_role": "dev",
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "❤️",
               "count": 1
             }
-          ],
-          "team_role": "dev",
-          "team_name": "Exooo"
+          ]
         },
         {
           "text": "I just got randomly logout",
           "date": "2026-05-18T06:58:04.887Z",
           "is_team": false,
-          "author_key": "Ochre Panda",
+          "author_key": "Sage Fox",
           "reactions": [
             {
               "emoji": "👍🏼",
@@ -6249,155 +5848,155 @@
           "text": "Not sure when it happened but just opened my app to being logged out",
           "date": "2026-05-18T08:27:56.229Z",
           "is_team": false,
-          "author_key": "Amber Fox",
+          "author_key": "Amber Panda",
           "reactions": []
         },
         {
           "text": "Just opened app at 12:24 and was logged out",
           "date": "2026-05-18T11:24:40.995Z",
           "is_team": true,
-          "author_key": "Ivory Fox",
-          "reactions": [],
           "team_role": "mod",
-          "team_name": "Sage"
+          "author_key": "Misty Lynx",
+          "team_name": "Sage",
+          "reactions": []
         },
         {
           "text": "Thanks! 🔥",
           "date": "2026-05-18T11:45:02.953Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "Exooo"
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
+          "reactions": []
         },
         {
           "text": "logged out now",
           "date": "2026-05-18T12:21:35.802Z",
           "is_team": false,
-          "author_key": "Coral Sparrow",
+          "author_key": "Silver Wren",
           "reactions": []
         },
         {
           "text": "Logged out rn",
           "date": "2026-05-18T15:56:15.614Z",
           "is_team": false,
-          "author_key": "Misty Panda",
+          "author_key": "Velvet Wren",
           "reactions": []
         },
         {
           "text": "open Refract, nothing happens, all fine, why so weird random few people? :Haha:",
           "date": "2026-05-18T16:09:17.695Z",
           "is_team": false,
-          "author_key": "Ivory Finch",
+          "author_key": "Teal Robin",
           "reactions": []
         },
         {
           "text": "Yeah [name removed] too\nI almost don't have any logouts this is why it's hard to debug and thank you for your feedbacks",
           "date": "2026-05-18T16:15:56.948Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "Exooo"
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
+          "reactions": []
         },
         {
           "text": "Logged out right now. \niPhone 12 Mini\niOS 26.2",
           "date": "2026-05-19T13:57:16.236Z",
           "is_team": false,
-          "author_key": "Lilac Sparrow",
+          "author_key": "Lilac Badger",
           "reactions": []
         },
         {
           "text": "Let's see if it happens again now you have the new update!",
           "date": "2026-05-19T15:58:43.882Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "Exooo"
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
+          "reactions": []
         },
         {
           "text": "Hello It logged [name removed] out again 🙁\nOppo reno 15F 5G\nAndroid 16",
           "date": "2026-05-19T20:16:49.023Z",
           "is_team": false,
-          "author_key": "Lilac Seal",
+          "author_key": "Lilac Tern",
           "reactions": []
         },
         {
           "text": "It just happened again\n[name removed]",
           "date": "2026-05-20T23:02:33.119Z",
           "is_team": false,
-          "author_key": "Lilac Wren",
+          "author_key": "Ochre Otter",
           "reactions": []
         },
         {
           "text": "Yeah it happened at the very same second I released the new version so maybe this one is specific",
           "date": "2026-05-20T23:16:45.728Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "Exooo"
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
+          "reactions": []
         },
         {
           "text": "Logged out just now version 649",
           "date": "2026-05-21T08:54:55.063Z",
           "is_team": false,
-          "author_key": "Azure Robin",
+          "author_key": "Velvet Finch",
           "reactions": []
         },
         {
           "text": "Mine is fine, even my tablet hasn't got logout since v646, while my phone did in v646",
           "date": "2026-05-21T12:42:55.192Z",
           "is_team": false,
-          "author_key": "Ochre Panda",
+          "author_key": "Sage Fox",
           "reactions": []
         },
         {
           "text": "Yeah \n95% of logouts have stopped according to statistics 🔥",
           "date": "2026-05-21T12:43:24.831Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "Exooo"
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
+          "reactions": []
         },
         {
           "text": "The last ones are the « Sage » ones (as she's reported it first), and [name removed] just had the same. Normally these will be vanquished with 1.6 as I'll upgrade some packages!",
           "date": "2026-05-21T12:43:59.187Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
+          "team_role": "dev",
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "🔥",
               "count": 5
             }
-          ],
-          "team_role": "dev",
-          "team_name": "Exooo"
+          ]
         },
         {
           "text": "I’m on 1.5.650 and I just was logged out",
           "date": "2026-05-22T19:49:57.963Z",
           "is_team": false,
-          "author_key": "Velvet Sparrow",
+          "author_key": "Silver Heron",
           "reactions": []
         },
         {
           "text": "Logged out, 7:41 BST",
           "date": "2026-05-23T06:42:17.834Z",
           "is_team": false,
-          "author_key": "Sage Tern",
+          "author_key": "Velvet Seal",
           "reactions": []
         },
         {
           "text": "Thanks, confirmed they're both cases that need package upgrade.",
           "date": "2026-05-23T08:46:13.242Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "Exooo"
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
+          "reactions": []
         },
         {
           "text": "Logged out @ 10:29 BST",
@@ -6410,102 +6009,102 @@
           "text": "Hey [mention removed], what's your username? [name removed]?",
           "date": "2026-05-23T09:54:56.374Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "Exooo"
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
+          "reactions": []
         },
         {
           "text": "Got logged out, tried to log back in and it was an entirely new account Exooo",
           "date": "2026-05-23T14:39:58.465Z",
           "is_team": false,
-          "author_key": "Amber Finch",
+          "author_key": "Azure Heron",
           "reactions": []
         },
         {
           "text": "[identity removed]",
           "date": "2026-05-23T14:54:12.464Z",
           "is_team": false,
-          "author_key": "Amber Finch",
+          "author_key": "Azure Heron",
           "reactions": []
         },
         {
           "text": "My tablet just got logout, right after I make a list on my phone(?) v650\n[identity removed]",
           "date": "2026-05-23T14:55:52.957Z",
           "is_team": false,
-          "author_key": "Ochre Panda",
+          "author_key": "Sage Fox",
           "reactions": []
         },
         {
           "text": "Thanks guys, I'll have a look",
           "date": "2026-05-23T15:08:01.517Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "Exooo"
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
+          "reactions": []
         },
         {
           "text": "[mention removed] Hey, I checked your logs carefully.\n\nYou tapped the \"Delete Account\" button in Settings 3 times this morning between 7:57 and 10:42 EDT. Each time, Clerk creates a fresh new user when you sign back in after a deletion — that's the standard behavior, deleted accounts can't be revived.\n\nThe fatal moment was your second Delete tap at 7:58 EDT — you had just re-signed in to your original account (10 days of history, the library and diary you'd built). By tapping Delete then, you erased all of that, and unfortunately it's irrecoverable from our side.\n\nDoes it ring a bell of your experience? Or am I reading the logs wrongfully?",
           "date": "2026-05-23T15:44:28.198Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
+          "team_role": "dev",
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "😢",
               "count": 1
             }
-          ],
-          "team_role": "dev",
-          "team_name": "Exooo"
+          ]
         },
         {
           "text": "It's indeed something related to multi device! I need to upgrade this soon! Does it happen a lot?",
           "date": "2026-05-23T15:46:58.208Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "Exooo"
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
+          "reactions": []
         },
         {
           "text": "This sounds like it could've happened because when I was logged out, I signed back in and it showed [name removed] a entirely different account so I clicked delete account Exooo",
           "date": "2026-05-23T16:20:46.311Z",
           "is_team": false,
-          "author_key": "Amber Finch",
+          "author_key": "Azure Heron",
           "reactions": []
         },
         {
           "text": "Lmao rip user error, I gotta create a new one",
           "date": "2026-05-23T16:21:00.103Z",
           "is_team": false,
-          "author_key": "Amber Finch",
+          "author_key": "Azure Heron",
           "reactions": []
         },
         {
           "text": "Not sure, this is the first logout since v646 for my tablet, also it was my first created list on Refract. But no logout for my phone so far",
           "date": "2026-05-23T17:28:28.143Z",
           "is_team": false,
-          "author_key": "Ochre Panda",
+          "author_key": "Sage Fox",
           "reactions": []
         },
         {
           "text": "Ahhh if so, maybe it's just that it expired the old 7 day token",
           "date": "2026-05-23T17:28:55.084Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "Exooo"
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
+          "reactions": []
         },
         {
           "text": "I've upgraded to 365 days lol\nBut I needed to take a premium package to do so\nAnd it's more $$ every month..",
           "date": "2026-05-23T17:29:21.247Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "Exooo"
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
+          "reactions": []
         },
         {
           "text": "Yes @[name removed]",
@@ -6518,102 +6117,104 @@
           "text": "Logged out just now!\n[identity removed]",
           "date": "2026-05-24T20:21:48.745Z",
           "is_team": true,
-          "author_key": "Misty Tern",
+          "team_role": "mod",
+          "author_key": "Sage Panda",
+          "team_name": "Ago",
           "reactions": [
             {
               "emoji": "👍🏼",
               "count": 1
             }
-          ],
-          "team_role": "mod",
-          "team_name": "Ago"
+          ]
         },
         {
           "text": "My phone got logout, not sure when exactly, i just rate a newest episode of Euphoria on my tablet and wanted to double-check it on my phone. v651.\nMost of the time it's fine, but sometimes this happened i guess",
           "date": "2026-05-25T08:04:23.060Z",
           "is_team": false,
-          "author_key": "Ochre Panda",
+          "author_key": "Sage Fox",
           "reactions": []
         },
         {
           "text": "Haha mine too",
           "date": "2026-05-25T08:43:16.147Z",
           "is_team": false,
-          "author_key": "Amber Fox",
+          "author_key": "Amber Panda",
           "reactions": []
         },
         {
           "text": "Just opened app and I’m logged out Exooo",
           "date": "2026-05-25T11:32:06.320Z",
           "is_team": true,
-          "author_key": "Ivory Fox",
-          "reactions": [],
           "team_role": "mod",
-          "team_name": "Sage"
+          "author_key": "Misty Lynx",
+          "team_name": "Sage",
+          "reactions": []
         },
         {
           "text": "logged out now",
           "date": "2026-05-25T12:57:34.596Z",
           "is_team": false,
-          "author_key": "Coral Sparrow",
+          "author_key": "Silver Wren",
           "reactions": []
         },
         {
           "text": "Yeah the exact afternoon I'm pushing lots of server updates you guys are getting loggedout, when I need nothing for days it calmed down a lot. I think there is something around there.",
           "date": "2026-05-25T12:59:58.373Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "Exooo"
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
+          "reactions": []
         },
         {
           "text": "logout 04:08h Portugal time, or 05:08h France time",
           "date": "2026-05-25T15:53:05.259Z",
           "is_team": false,
-          "author_key": "Ivory Finch",
+          "author_key": "Teal Robin",
           "reactions": []
         },
         {
           "text": "Got logged out rn",
           "date": "2026-05-25T16:07:26.271Z",
           "is_team": false,
-          "author_key": "Misty Panda",
+          "author_key": "Velvet Wren",
           "reactions": []
         },
         {
           "text": "Sorry I don't know if I have to report in this thread.\nThe bug that I have is I try to login in other device and show [name removed] the username or password is wrong.\nBut I reuse the same password to update the password, login again, but I try in tablet showing again the issue",
           "date": "2026-05-27T02:43:36.928Z",
           "is_team": false,
-          "author_key": "Sage Lynx",
+          "author_key": "Teal Seal",
           "reactions": []
         },
         {
           "text": "Yeah I had the same problem,i reinstalled the app and it worked idk how",
           "date": "2026-05-27T08:00:08.171Z",
           "is_team": false,
-          "author_key": "Misty Robin",
+          "author_key": "Golden Wren",
           "reactions": []
         },
         {
           "text": "Logged out now.",
           "date": "2026-05-27T10:23:15.808Z",
           "is_team": false,
-          "author_key": "Lilac Sparrow",
+          "author_key": "Lilac Badger",
           "reactions": []
         },
         {
           "text": "I cleared the app data to clean some space on my phone and when I tried to log back in I had this \"enter email address id\" (??) problem so i killed the app and tried again and the second time I got \"unable to verify your identity\" error so I had to change my password",
           "date": "2026-05-31T20:43:40.704Z",
           "is_team": false,
-          "author_key": "Teal Otter",
+          "author_key": "Ochre Heron",
           "reactions": []
         },
         {
           "text": "Thanks for this precious feedback and sorry for this. \nI will make a deep analysis when I upgrade the package to 1.6\nThanks for the workaround as well",
           "date": "2026-05-31T20:44:49.372Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
+          "team_role": "dev",
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "💜",
@@ -6623,29 +6224,27 @@
               "emoji": "🫶",
               "count": 1
             }
-          ],
-          "team_role": "dev",
-          "team_name": "Exooo"
+          ]
         },
         {
           "text": "Logged out 19:35 BST",
           "date": "2026-06-05T18:36:37.326Z",
           "is_team": false,
-          "author_key": "Sage Tern",
+          "author_key": "Velvet Seal",
           "reactions": []
         },
         {
           "text": "Damn :WowHD: almost 1 week without bug :CryHD: stupid account token or something system",
           "date": "2026-06-05T20:27:35.870Z",
           "is_team": false,
-          "author_key": "Ivory Finch",
+          "author_key": "Teal Robin",
           "reactions": []
         },
         {
           "text": "i just got logged out 😱 \nit hadn’t happened for a long time",
           "date": "2026-06-29T14:12:50.323Z",
           "is_team": false,
-          "author_key": "Teal Otter",
+          "author_key": "Ochre Heron",
           "reactions": [
             {
               "emoji": {
@@ -6660,72 +6259,74 @@
           "text": "Ahahaha [name removed] too, forgot it even existed",
           "date": "2026-06-29T14:45:25.696Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "Exooo"
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
+          "reactions": []
         },
         {
           "text": "Logged out and also getting logged out immediately after logging in",
           "date": "2026-06-29T14:50:45.828Z",
           "is_team": false,
-          "author_key": "Misty Robin",
+          "author_key": "Golden Wren",
           "reactions": []
         },
         {
           "text": "Looking at it",
           "date": "2026-06-29T14:53:40.290Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
+          "team_role": "dev",
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "💜",
               "count": 1
             }
-          ],
-          "team_role": "dev",
-          "team_name": "Exooo"
+          ]
         },
         {
           "text": "Yup, Same for [name removed]",
           "date": "2026-06-29T14:58:47.734Z",
           "is_team": false,
-          "author_key": "Ochre Panda",
+          "author_key": "Sage Fox",
           "reactions": []
         },
         {
           "text": "Same, I'm facing the same",
           "date": "2026-06-29T14:59:27.814Z",
           "is_team": false,
-          "author_key": "Misty Heron",
+          "author_key": "Silver Fox",
           "reactions": []
         },
         {
           "text": "updated, then got logout, I didn't even close program to restart after update, it just goes logout instantly",
           "date": "2026-06-29T15:13:15.896Z",
           "is_team": false,
-          "author_key": "Ivory Finch",
+          "author_key": "Teal Robin",
           "reactions": []
         },
         {
           "text": "after restart app, still asking login**, did login done**",
           "date": "2026-06-29T15:14:24.045Z",
           "is_team": false,
-          "author_key": "Ivory Finch",
+          "author_key": "Teal Robin",
           "reactions": []
         },
         {
           "text": "restart 2nd time, all fine",
           "date": "2026-06-29T15:14:41.160Z",
           "is_team": false,
-          "author_key": "Ivory Finch",
+          "author_key": "Teal Robin",
           "reactions": []
         },
         {
           "text": "I pushed a new update to remove this behavior from the auth system to ever happen again, users who have signin issues should : \nkill app and reopen twice (it allows the new update to download in the background) ; if it doesnt work :\nyou can simply uninstall & reinstall, kill and reopen, if you have \"Refract v1.6.0-embedded\" it won't work, you need to kill it and open it back and you'll have v1.6.675\nEverything will be back to normal.\n\nAll users who didnt update the last OTA won't have issue, only if you used it during the last hour. Sorry again for this.\n\niOS and Android fixed.",
           "date": "2026-06-29T15:27:11.106Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
+          "team_role": "dev",
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "💜",
@@ -6742,77 +6343,75 @@
               },
               "count": 1
             }
-          ],
-          "team_role": "dev",
-          "team_name": "Exooo"
+          ]
         },
         {
           "text": "logged out today",
           "date": "2026-06-29T15:41:24.051Z",
           "is_team": false,
-          "author_key": "Coral Sparrow",
+          "author_key": "Silver Wren",
           "reactions": []
         },
         {
           "text": "Please refer to message above, it's my fault this time sorry!",
           "date": "2026-06-29T15:41:49.498Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
+          "team_role": "dev",
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "💜",
               "count": 1
             }
-          ],
-          "team_role": "dev",
-          "team_name": "Exooo"
+          ]
         },
         {
           "text": "I'm having same issue, not able to login. it is showing v1.6.675 but still issue facing",
           "date": "2026-06-29T16:38:02.399Z",
           "is_team": false,
-          "author_key": "Misty Heron",
+          "author_key": "Silver Fox",
           "reactions": []
         },
         {
           "text": "[mention removed] did you use \"Continue with\" or password?\n[mention removed] did you uninstall/reinstall ?",
           "date": "2026-06-29T16:41:00.763Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "Exooo"
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
+          "reactions": []
         },
         {
           "text": "yup, did a reinstall",
           "date": "2026-06-29T16:41:28.475Z",
           "is_team": false,
-          "author_key": "Misty Heron",
+          "author_key": "Silver Fox",
           "reactions": []
         },
         {
           "text": "so you killed the app to have the 675, then same question than [name removed]: did you use \"Continue with\" or password?",
           "date": "2026-06-29T16:41:56.666Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "Exooo"
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
+          "reactions": []
         },
         {
           "text": "I can't explain why but you need to reset password to clear this and connect again\nI will fix it so next time (hopefully never happens again) you won't have to password reset",
           "date": "2026-06-29T16:42:36.194Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "Exooo"
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
+          "reactions": []
         },
         {
           "text": "I use password",
           "date": "2026-06-29T16:43:04.586Z",
           "is_team": false,
-          "author_key": "Misty Heron",
+          "author_key": "Silver Fox",
           "reactions": [
             {
               "emoji": "👍🏼",
@@ -6824,79 +6423,79 @@
           "text": "so need a password change then... I'll try that",
           "date": "2026-06-29T16:43:26.113Z",
           "is_team": false,
-          "author_key": "Misty Heron",
+          "author_key": "Silver Fox",
           "reactions": []
         },
         {
           "text": "Yeah, sorry for that :/",
           "date": "2026-06-29T16:43:36.953Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "Exooo"
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
+          "reactions": []
         },
         {
           "text": "At least you account is more secured ahah but yeah, I understand the pain",
           "date": "2026-06-29T16:43:55.162Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
+          "team_role": "dev",
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "👍🏽",
               "count": 1
             }
-          ],
-          "team_role": "dev",
-          "team_name": "Exooo"
+          ]
         },
         {
           "text": "I think by accident I kind of did a new sign in. I personally would suggest the workflow is new or existing user first, as I went on auto pilot 🙂\nI'll try a password reset now",
           "date": "2026-06-29T16:44:15.941Z",
           "is_team": false,
-          "author_key": "Silver Sparrow",
+          "author_key": "Misty Finch",
           "reactions": []
         },
         {
           "text": "no problem, before posting here I did change the password but I can change it again no problem",
           "date": "2026-06-29T16:44:22.678Z",
           "is_team": false,
-          "author_key": "Misty Heron",
+          "author_key": "Silver Fox",
           "reactions": []
         },
         {
           "text": "I've already fixed the issue of password reset, won't happen next time, but for this time you need to go through it sorry.........",
           "date": "2026-06-29T16:44:50.063Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
+          "team_role": "dev",
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "💜",
               "count": 1
             }
-          ],
-          "team_role": "dev",
-          "team_name": "Exooo"
+          ]
         },
         {
           "text": "Thansk for understanding guys",
           "date": "2026-06-29T16:45:05.265Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
+          "team_role": "dev",
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "💜",
               "count": 1
             }
-          ],
-          "team_role": "dev",
-          "team_name": "Exooo"
+          ]
         },
         {
           "text": "Sure, thanks for quick fix",
           "date": "2026-06-29T16:45:11.406Z",
           "is_team": false,
-          "author_key": "Misty Heron",
+          "author_key": "Silver Fox",
           "reactions": [
             {
               "emoji": "💜",
@@ -6908,7 +6507,7 @@
           "text": "Back in 👍",
           "date": "2026-06-29T16:45:29.321Z",
           "is_team": false,
-          "author_key": "Silver Sparrow",
+          "author_key": "Misty Finch",
           "reactions": [
             {
               "emoji": "💜",
@@ -6920,7 +6519,7 @@
           "text": "yay...logged in 👌🏽",
           "date": "2026-06-29T16:46:52.225Z",
           "is_team": false,
-          "author_key": "Misty Heron",
+          "author_key": "Silver Fox",
           "reactions": [
             {
               "emoji": "💜",
@@ -6932,23 +6531,23 @@
           "text": "I logged in through Google but after logging in it kicks [name removed] back to login page",
           "date": "2026-06-29T17:02:27.549Z",
           "is_team": false,
-          "author_key": "Misty Robin",
+          "author_key": "Golden Wren",
           "reactions": []
         },
         {
           "text": "did you did the uninstall first?",
           "date": "2026-06-29T17:03:07.468Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "Exooo"
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
+          "reactions": []
         },
         {
           "text": "No but I did sign in through password and it work , did not kick [name removed] back now",
           "date": "2026-06-29T17:03:57.421Z",
           "is_team": false,
-          "author_key": "Misty Robin",
+          "author_key": "Golden Wren",
           "reactions": [
             {
               "emoji": "😂",
@@ -6960,85 +6559,85 @@
           "text": "Promise I won't ahah",
           "date": "2026-06-29T17:04:12.310Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "Exooo"
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
+          "reactions": []
         },
         {
           "text": "Pinky swear",
           "date": "2026-06-29T17:04:21.300Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
+          "team_role": "dev",
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "😭",
               "count": 1
             }
-          ],
-          "team_role": "dev",
-          "team_name": "Exooo"
+          ]
         },
         {
           "text": "Google sign in will work in future?",
           "date": "2026-06-29T17:04:37.927Z",
           "is_team": false,
-          "author_key": "Misty Robin",
+          "author_key": "Golden Wren",
           "reactions": []
         },
         {
           "text": "Can you try loging out killing app and logging in back with SSO? now you've logging correctly with username?",
           "date": "2026-06-29T17:07:43.854Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "Exooo"
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
+          "reactions": []
         },
         {
           "text": "It will help [name removed] to have this info, whatever it's good or not",
           "date": "2026-06-29T17:07:55.803Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "Exooo"
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
+          "reactions": []
         },
         {
           "text": "SSO ? Means log with Google?",
           "date": "2026-06-29T17:11:24.816Z",
           "is_team": false,
-          "author_key": "Misty Robin",
+          "author_key": "Golden Wren",
           "reactions": []
         },
         {
           "text": "I'll try that and tell you if it's working",
           "date": "2026-06-29T17:11:46.115Z",
           "is_team": false,
-          "author_key": "Misty Robin",
+          "author_key": "Golden Wren",
           "reactions": []
         },
         {
           "text": "Exooo nah it still kicks [name removed] back to login page if I log in through Google",
           "date": "2026-06-29T17:13:48.884Z",
           "is_team": false,
-          "author_key": "Misty Robin",
+          "author_key": "Golden Wren",
           "reactions": []
         },
         {
           "text": "Crazy ok thanks",
           "date": "2026-06-29T17:13:56.939Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "Exooo"
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
+          "reactions": []
         },
         {
           "text": "Only logging with password work",
           "date": "2026-06-29T17:14:04.534Z",
           "is_team": false,
-          "author_key": "Misty Robin",
+          "author_key": "Golden Wren",
           "reactions": [
             {
               "emoji": "👍🏼",
@@ -7050,16 +6649,16 @@
           "text": "[mention removed] can you give [name removed] your refract username? I'll investigate",
           "date": "2026-06-29T17:19:02.635Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "Exooo"
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
+          "reactions": []
         },
         {
           "text": "@[name removed] \n\nAlso i tried password logging was not working so I tried Google logging it worked ,idk what's happening",
           "date": "2026-06-29T17:20:23.767Z",
           "is_team": false,
-          "author_key": "Misty Robin",
+          "author_key": "Golden Wren",
           "reactions": [
             {
               "emoji": "😂",
@@ -7071,25 +6670,25 @@
           "text": "the auth was maybe getting corrupted, and I think the google one healed itself when you logged in",
           "date": "2026-06-29T17:21:11.130Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "Exooo"
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
+          "reactions": []
         },
         {
           "text": "now you have the update, it should be fixed hence Google is healed",
           "date": "2026-06-29T17:21:26.383Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "Exooo"
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
+          "reactions": []
         },
         {
           "text": "Yeah it's working fine now thanks",
           "date": "2026-06-29T17:21:55.780Z",
           "is_team": false,
-          "author_key": "Misty Robin",
+          "author_key": "Golden Wren",
           "reactions": [
             {
               "emoji": "💜",
@@ -7101,97 +6700,97 @@
           "text": "Same issue here. Can't stay logged in. As soon as I log in, I get logged out. I try killing the app, uninstall it but nothing works. I'm on Android 16, with the login option \"continue with AppleID\"",
           "date": "2026-06-29T17:35:44.024Z",
           "is_team": false,
-          "author_key": "Ochre Badger",
+          "author_key": "Sage Lynx",
           "reactions": []
         },
         {
           "text": "can you show [name removed] your screenshot login?",
           "date": "2026-06-29T17:37:45.278Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "Exooo"
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
+          "reactions": []
         },
         {
           "text": "can you try [mention removed] solution?",
           "date": "2026-06-29T17:38:25.681Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "Exooo"
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
+          "reactions": []
         },
         {
           "text": "[identity removed]",
           "date": "2026-06-29T17:46:24.648Z",
           "is_team": false,
-          "author_key": "Amber Finch",
+          "author_key": "Azure Heron",
           "reactions": []
         },
         {
           "text": "I confirm that I spam the Apple login but every time I login and after 2 seconds, go back to login page in the screenshot",
           "date": "2026-06-29T17:46:26.244Z",
           "is_team": false,
-          "author_key": "Ochre Badger",
+          "author_key": "Sage Lynx",
           "reactions": []
         },
         {
           "text": "I've recorded the login issue",
           "date": "2026-06-29T17:49:00.173Z",
           "is_team": false,
-          "author_key": "Ochre Badger",
+          "author_key": "Sage Lynx",
           "reactions": []
         },
         {
           "text": "Are you sure you successfully clicked the update button and it said “restart the app to apply updates” ?",
           "date": "2026-06-29T17:54:10.251Z",
           "is_team": false,
-          "author_key": "Azure Seal",
+          "author_key": "Amber Finch",
           "reactions": []
         },
         {
           "text": "Because in your screen recording it’s not showing that you clicked it",
           "date": "2026-06-29T17:54:36.101Z",
           "is_team": false,
-          "author_key": "Azure Seal",
+          "author_key": "Amber Finch",
           "reactions": []
         },
         {
           "text": "I just read your message. Don’t spam the Apple login, i meant spam the purple “apply” button before it logs you out again",
           "date": "2026-06-29T17:56:25.974Z",
           "is_team": false,
-          "author_key": "Azure Seal",
+          "author_key": "Amber Finch",
           "reactions": []
         },
         {
           "text": "[mention removed] this one",
           "date": "2026-06-29T17:57:17.263Z",
           "is_team": false,
-          "author_key": "Azure Seal",
+          "author_key": "Amber Finch",
           "reactions": []
         },
         {
           "text": "Can you use [name removed] method just above on Google? Just to try if it's only iOS/Apple?",
           "date": "2026-06-29T17:58:05.514Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "Exooo"
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
+          "reactions": []
         },
         {
           "text": "I don't have the time to click on \"update\". I get logged out immediately.",
           "date": "2026-06-29T18:01:36.136Z",
           "is_team": false,
-          "author_key": "Ochre Badger",
+          "author_key": "Sage Lynx",
           "reactions": []
         },
         {
           "text": "Now I'm logged in! No update button",
           "date": "2026-06-29T18:03:57.120Z",
           "is_team": false,
-          "author_key": "Ochre Badger",
+          "author_key": "Sage Lynx",
           "reactions": [
             {
               "emoji": "💜",
@@ -7203,42 +6802,42 @@
           "text": "In your screen recording, you had about 2s before it logged you out. Just already start spamming the purple “apply” button before it even shows, so the second you’re inside the app you’ll immediately click on it.",
           "date": "2026-06-29T18:04:08.145Z",
           "is_team": false,
-          "author_key": "Azure Seal",
+          "author_key": "Amber Finch",
           "reactions": []
         },
         {
           "text": "Maybe because you clicked it when you tried and now it updated",
           "date": "2026-06-29T18:04:44.492Z",
           "is_team": false,
-          "author_key": "Azure Seal",
+          "author_key": "Amber Finch",
           "reactions": []
         },
         {
           "text": "Just try a new login, no click on update button. I see this version in the settings",
           "date": "2026-06-29T18:05:44.024Z",
           "is_team": false,
-          "author_key": "Ochre Badger",
+          "author_key": "Sage Lynx",
           "reactions": []
         },
         {
           "text": "Yeah, basically the \"apply\" installs the new update asap, but the time you had (2 seconds) did it in the background",
           "date": "2026-06-29T18:07:10.086Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
+          "team_role": "dev",
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "❤️",
               "count": 1
             }
-          ],
-          "team_role": "dev",
-          "team_name": "Exooo"
+          ]
         },
         {
           "text": "I Just opened the app and i lt logged [name removed] out, i tried twice before i was able to log in",
           "date": "2026-06-29T18:16:00.212Z",
           "is_team": false,
-          "author_key": "Lilac Seal",
+          "author_key": "Lilac Tern",
           "reactions": [
             {
               "emoji": "💜",
@@ -7250,44 +6849,44 @@
           "text": "Great! Keeps healing by itself now",
           "date": "2026-06-29T18:21:13.609Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "Exooo"
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
+          "reactions": []
         },
         {
           "text": "What if add Update button on account login page? Maybe will be helpful?",
           "date": "2026-06-29T18:31:08.831Z",
           "is_team": false,
-          "author_key": "Ivory Finch",
+          "author_key": "Teal Robin",
           "reactions": []
         },
         {
           "text": "Picked other icon, then it closes app itself, open again, asking login account :thinkHD: weird ok",
           "date": "2026-06-29T18:46:55.667Z",
           "is_team": false,
-          "author_key": "Ivory Finch",
+          "author_key": "Teal Robin",
           "reactions": []
         },
         {
           "text": "unable login, restart like 4 times app, humm :Rip: so icon is causes it? :Eyes:",
           "date": "2026-06-29T18:48:25.372Z",
           "is_team": false,
-          "author_key": "Ivory Finch",
+          "author_key": "Teal Robin",
           "reactions": []
         },
         {
           "text": "I picked Pixel icon :RefractAI1:",
           "date": "2026-06-29T18:48:53.690Z",
           "is_team": false,
-          "author_key": "Ivory Finch",
+          "author_key": "Teal Robin",
           "reactions": []
         },
         {
           "text": "This works for [name removed], but now it logged [name removed] out after trying to comment with a pic multiple times because it was \"upload fail\"\nI can just login back, but still can't upload a picture.",
           "date": "2026-06-29T19:12:04.557Z",
           "is_team": false,
-          "author_key": "Ochre Panda",
+          "author_key": "Sage Fox",
           "reactions": [
             {
               "emoji": "👍🏼",
@@ -7299,64 +6898,64 @@
           "text": "Hello, my account won't open. I tried it on both Apple and Android systems, but the problem persists; I keep getting logged out.",
           "date": "2026-06-29T19:47:27.719Z",
           "is_team": false,
-          "author_key": "Ivory Sparrow",
+          "author_key": "Silver Panda",
           "reactions": []
         },
         {
           "text": "Hey, sorry for this. You can bypass this by using this method and clicking really fast on Apply.",
           "date": "2026-06-29T19:48:38.506Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "Exooo"
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
+          "reactions": []
         },
         {
           "text": "this",
           "date": "2026-06-29T19:48:49.545Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "Exooo"
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
+          "reactions": []
         },
         {
           "text": "I did that and a message appeared, but the problem still exists.",
           "date": "2026-06-29T19:56:36.810Z",
           "is_team": false,
-          "author_key": "Ivory Sparrow",
+          "author_key": "Silver Panda",
           "reactions": []
         },
         {
           "text": "Can you now kill the app and try again? \nIf this doesnt work, the safe method is: \n* uninstall & reinstall, \n* open abd see if you have \"Refract v1.6.0-embedded\" on the bottom\n* kill and reopen the app and you'll have v1.6.675\nNormally the logging should work fine",
           "date": "2026-06-29T19:58:52.721Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "Exooo"
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
+          "reactions": []
         },
         {
           "text": "i got logged out also and I've tried logging back it but it keeps kicking [name removed] out.",
           "date": "2026-06-29T20:03:11.037Z",
           "is_team": false,
-          "author_key": "Golden Heron",
+          "author_key": "Silver Seal",
           "reactions": []
         },
         {
           "text": "[name removed] said: *I fixed mine on ios by spamming the “apply” updates button just before it logged [name removed] out again and it worked fine when i relaunched the app.*\n\nWould it work to you?",
           "date": "2026-06-29T20:05:26.709Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "Exooo"
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
+          "reactions": []
         },
         {
           "text": "thank you, i followed the instructions and force stopped the app and it ended up working. if it logs [name removed] out again, then I'd do this. appreciate the help",
           "date": "2026-06-29T20:07:05.858Z",
           "is_team": false,
-          "author_key": "Golden Heron",
+          "author_key": "Silver Seal",
           "reactions": [
             {
               "emoji": "💜",
@@ -7368,99 +6967,99 @@
           "text": "Thanks a lot, an update will come tonight to put more protection for next time",
           "date": "2026-06-29T20:07:27.585Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "Exooo"
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
+          "reactions": []
         },
         {
           "text": "I wonder why change icon causes bug total app, I had to wait 1 hour, still issue continues, so I uninstalled\nand install, login, then force logout, then try login + tap update button quick as possible, then logout, then restart\napp, then worked all fine :SweatHD:",
           "date": "2026-06-29T20:12:33.811Z",
           "is_team": false,
-          "author_key": "Ivory Finch",
+          "author_key": "Teal Robin",
           "reactions": []
         },
         {
           "text": "Logout issues seem to have returned, was working fine earlier",
           "date": "2026-06-30T00:52:50.195Z",
           "is_team": false,
-          "author_key": "Coral Robin",
+          "author_key": "Teal Badger",
           "reactions": []
         },
         {
           "text": "The auth provider is changing its system and hence provoking disconnections. Will release some patches tomorrow when it'll be more stable",
           "date": "2026-06-30T00:53:41.635Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "Exooo"
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
+          "reactions": []
         },
         {
           "text": "Was just reading through this to see if it was [name removed]. Glad it’s known already",
           "date": "2026-06-30T02:12:37.733Z",
           "is_team": false,
-          "author_key": "Velvet Panda",
+          "author_key": "Azure Lynx",
           "reactions": []
         },
         {
           "text": "Same issue for [name removed], randomly been booted out and unable to log back in. Tried resetting password but it doesn’t let [name removed] type in verification code.",
           "date": "2026-06-30T04:33:43.698Z",
           "is_team": false,
-          "author_key": "Sage Otter",
+          "author_key": "Ochre Lynx",
           "reactions": []
         },
         {
           "text": "logged out again now",
           "date": "2026-06-30T05:59:09.954Z",
           "is_team": false,
-          "author_key": "Coral Sparrow",
+          "author_key": "Silver Wren",
           "reactions": []
         },
         {
           "text": "I cannot use the app. It prompt [name removed] with the login page. After I login it immediately logs [name removed] out. I cannot even apply the update because its very fast the logout",
           "date": "2026-06-30T06:38:00.489Z",
           "is_team": false,
-          "author_key": "Teal Seal",
+          "author_key": "Silver Finch",
           "reactions": []
         },
         {
           "text": "https://discord.com/channels/1490347491151970366/1499036207638905004/1521243579622756615 if the pinned message doesn't work. Sorry for this.",
           "date": "2026-06-30T08:25:29.016Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "Exooo"
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
+          "reactions": []
         },
         {
           "text": "Both [name removed] and my gf also have this problem...",
           "date": "2026-06-30T10:08:53.694Z",
           "is_team": false,
-          "author_key": "Misty Finch",
+          "author_key": "Lilac Sparrow",
           "reactions": []
         },
         {
           "text": "Anything new?",
           "date": "2026-06-30T10:09:21.609Z",
           "is_team": false,
-          "author_key": "Misty Finch",
+          "author_key": "Lilac Sparrow",
           "reactions": []
         },
         {
           "text": "Yes, could you manage to login? 🙂 \n* Simple but skilled way: https://discord.com/channels/1490347491151970366/1499036207638905004/1521245232128196620\n* Long but sure way: https://discord.com/channels/1490347491151970366/1499036207638905004/1521243579622756615\nIf yes, it will download the new update and you won't have logouts anymore. To make sure you have it, you'll see 1.6.677 at the very bottom of the Settings screen. Sorry for this.",
           "date": "2026-06-30T10:18:27.318Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "Exooo"
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
+          "reactions": []
         },
         {
           "text": "Now it works. Thanks Exooo",
           "date": "2026-06-30T15:27:52.343Z",
           "is_team": false,
-          "author_key": "Teal Seal",
+          "author_key": "Silver Finch",
           "reactions": [
             {
               "emoji": "💜",
@@ -7472,7 +7071,7 @@
           "text": "now",
           "date": "2026-07-02T05:54:43.453Z",
           "is_team": false,
-          "author_key": "Coral Sparrow",
+          "author_key": "Silver Wren",
           "reactions": [
             {
               "emoji": "😂",
@@ -7484,37 +7083,37 @@
           "text": "This is due to the inflow of users signing in, the first paid tier I use with the provider has some concurrency issues but should handle these amounts of people on a normal and harmonized day",
           "date": "2026-07-02T06:34:33.981Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "Exooo"
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
+          "reactions": []
         },
         {
           "text": "logged out",
           "date": "2026-07-02T10:41:08.721Z",
           "is_team": false,
-          "author_key": "Teal Otter",
+          "author_key": "Ochre Heron",
           "reactions": []
         },
         {
           "text": "Problem logging in with Google. Chrome was the one causing the issue. Either it would show that the login had failed, or it would just spin indefinitely after I selected my email. I had to change my default browser to get it to work.",
           "date": "2026-07-02T20:39:36.892Z",
           "is_team": false,
-          "author_key": "Lilac Panda",
+          "author_key": "Silver Badger",
           "reactions": []
         },
         {
           "text": "It happened to [name removed] now, I guess related to the TVTime thing and migration but I share in case is helpful for investigation",
           "date": "2026-07-04T07:21:09.787Z",
           "is_team": false,
-          "author_key": "Coral Fox",
+          "author_key": "Silver Lynx",
           "reactions": []
         },
         {
           "text": "I've got logged again. Requesting a password reset sorted it again",
           "date": "2026-07-04T16:57:18.692Z",
           "is_team": false,
-          "author_key": "Silver Sparrow",
+          "author_key": "Misty Finch",
           "reactions": [
             {
               "emoji": "👍",
@@ -7526,77 +7125,77 @@
           "text": "this happened to [name removed] also. but easily logged in again.",
           "date": "2026-07-04T17:08:58.523Z",
           "is_team": false,
-          "author_key": "Teal Tern",
+          "author_key": "Golden Tern",
           "reactions": []
         },
         {
           "text": "Happened to [name removed]",
           "date": "2026-07-04T18:21:45.633Z",
           "is_team": false,
-          "author_key": "Golden Fox",
+          "author_key": "Teal Panda",
           "reactions": []
         },
         {
           "text": "happens to [name removed] multiple times a day. always get kicked out",
           "date": "2026-07-05T10:38:02.149Z",
           "is_team": false,
-          "author_key": "Golden Lynx",
+          "author_key": "Lilac Seal",
           "reactions": []
         },
         {
           "text": "happening to [name removed] too, once in a day",
           "date": "2026-07-05T14:24:00.147Z",
           "is_team": false,
-          "author_key": "Lilac Robin",
+          "author_key": "Sage Otter",
           "reactions": []
         },
         {
           "text": "[name removed] too",
           "date": "2026-07-05T18:03:56.838Z",
           "is_team": false,
-          "author_key": "Lilac Badger",
+          "author_key": "Sage Tern",
           "reactions": []
         },
         {
           "text": "My error is different. Happened after I tryed to import my files",
           "date": "2026-07-05T18:18:19.879Z",
           "is_team": false,
-          "author_key": "Velvet Robin",
+          "author_key": "Amber Heron",
           "reactions": []
         },
         {
           "text": "logged out again",
           "date": "2026-07-05T21:24:53.465Z",
           "is_team": false,
-          "author_key": "Teal Otter",
+          "author_key": "Ochre Heron",
           "reactions": []
         },
         {
           "text": "it's not so much being logged out, it's that every time it happens i have to change my password to \"regain access\"\ni've already changed it i think about five times now, and it's pretty frustrating 😭",
           "date": "2026-07-05T21:27:38.987Z",
           "is_team": false,
-          "author_key": "Teal Otter",
+          "author_key": "Ochre Heron",
           "reactions": []
         },
         {
           "text": "Happened to [name removed], I'd say, around 2h ago, haven't been able to login since ): using Google for login",
           "date": "2026-07-06T00:09:43.255Z",
           "is_team": false,
-          "author_key": "Azure Lynx",
+          "author_key": "Ivory Heron",
           "reactions": []
         },
         {
           "text": "Try changing your default browser. You need to go to your phone settings, then \"Apps,\" and tap the three dots in the top right corner (on Android).\n\nEssaie de changer ton navigateur par défaut. Faut passer par les paramètres du téléphone, application, puis les 3 points en haut à droite sur Android",
           "date": "2026-07-06T00:43:33.170Z",
           "is_team": false,
-          "author_key": "Lilac Panda",
+          "author_key": "Silver Badger",
           "reactions": []
         },
         {
           "text": "same",
           "date": "2026-07-06T13:47:11.714Z",
           "is_team": false,
-          "author_key": "Lilac Otter",
+          "author_key": "Sage Heron",
           "reactions": [
             {
               "emoji": "🥲",
@@ -7608,102 +7207,102 @@
           "text": "happened again🥲",
           "date": "2026-07-06T21:50:28.690Z",
           "is_team": false,
-          "author_key": "Teal Otter",
+          "author_key": "Ochre Heron",
           "reactions": []
         },
         {
           "text": "It's happening to [name removed] again. 😭",
           "date": "2026-07-07T13:41:57.925Z",
           "is_team": false,
-          "author_key": "Teal Fox",
+          "author_key": "Coral Tern",
           "reactions": []
         },
         {
           "text": "https://klipy.com/gifs/twin-peaks-its-happening-again",
           "date": "2026-07-07T13:42:51.622Z",
           "is_team": false,
-          "author_key": "Coral Sparrow",
+          "author_key": "Silver Wren",
           "reactions": []
         },
         {
           "text": "it just happened to [name removed] every time i try to import series from tvtime. app goes to start screen and says \"session expired\". on android.",
           "date": "2026-07-07T15:29:09.747Z",
           "is_team": false,
-          "author_key": "Ivory Badger",
+          "author_key": "Ochre Sparrow",
           "reactions": []
         },
         {
           "text": "I also got logged out (and I can't log back in with Google, tried a few times over the past ~2 hours)",
           "date": "2026-07-07T15:44:22.991Z",
           "is_team": false,
-          "author_key": "Ivory Robin",
+          "author_key": "Amber Lynx",
           "reactions": []
         },
         {
           "text": "Can you try uninstalling and installing the app again?",
           "date": "2026-07-07T16:21:39.934Z",
           "is_team": true,
-          "author_key": "Silver Robin",
+          "team_role": "dev",
+          "author_key": "Misty Badger",
+          "team_name": "J",
           "reactions": [
             {
               "emoji": "❤️",
               "count": 1
             }
-          ],
-          "team_role": "dev",
-          "team_name": "J"
+          ]
         },
         {
           "text": "Happened to [name removed] 4 times in past one hour",
           "date": "2026-07-07T17:21:53.623Z",
           "is_team": false,
-          "author_key": "Lilac Heron",
+          "author_key": "Amber Fox",
           "reactions": []
         },
         {
           "text": "that worked, it did however log [name removed] back out after just having the app open for a few minutes (and it let [name removed] log back in that time too)",
           "date": "2026-07-07T17:24:23.308Z",
           "is_team": false,
-          "author_key": "Ivory Robin",
+          "author_key": "Amber Lynx",
           "reactions": []
         },
         {
           "text": "It's due to high traffic but we are on it",
           "date": "2026-07-07T18:00:10.688Z",
           "is_team": true,
-          "author_key": "Silver Robin",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "J"
+          "author_key": "Misty Badger",
+          "team_name": "J",
+          "reactions": []
         },
         {
           "text": "Sorry for that",
           "date": "2026-07-07T18:00:15.546Z",
           "is_team": true,
-          "author_key": "Silver Robin",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "J"
+          "author_key": "Misty Badger",
+          "team_name": "J",
+          "reactions": []
         },
         {
           "text": "Hi, logged out 5 minutes ago [mention removed] is the username\nAlso says that the password is incorrect... And it's not 😅",
           "date": "2026-07-07T18:02:15.236Z",
           "is_team": false,
-          "author_key": "Teal Panda",
+          "author_key": "Golden Panda",
           "reactions": []
         },
         {
           "text": "It has happened to [name removed] a few times today and again just a few minutes ago too",
           "date": "2026-07-07T19:05:22.417Z",
           "is_team": false,
-          "author_key": "Lilac Tern",
+          "author_key": "Golden Sparrow",
           "reactions": []
         },
         {
           "text": "I put a new password a few minutes ago, and now it just has logged out again and again says that the password is wrong",
           "date": "2026-07-07T19:57:32.387Z",
           "is_team": false,
-          "author_key": "Teal Panda",
+          "author_key": "Golden Panda",
           "reactions": [
             {
               "emoji": "⬆️",
@@ -7715,7 +7314,7 @@
           "text": "I think I'm going to let it rest the app until the fix",
           "date": "2026-07-07T19:58:13.834Z",
           "is_team": false,
-          "author_key": "Teal Panda",
+          "author_key": "Golden Panda",
           "reactions": [
             {
               "emoji": "⬆️",
@@ -7727,40 +7326,44 @@
           "text": "I will try this. Happened to [name removed] after the successful import. Dying to get logged in to see all of my shows!!",
           "date": "2026-07-07T21:04:10.614Z",
           "is_team": false,
-          "author_key": "Amber Panda",
+          "author_key": "Ochre Seal",
           "reactions": []
         },
         {
           "text": "It happened again",
           "date": "2026-07-08T14:05:50.225Z",
           "is_team": false,
-          "author_key": "Misty Panda",
+          "author_key": "Velvet Wren",
           "reactions": []
         },
         {
           "text": "istg im so done if it ask [name removed] to change my password again it'll be my last straw",
           "date": "2026-07-27T20:52:30.367Z",
           "is_team": false,
-          "author_key": "Teal Otter",
+          "author_key": "Ochre Heron",
           "reactions": []
         },
         {
           "text": "Sorry for that, I don't understand it happens only to you. Let [name removed] check some logs.",
           "date": "2026-07-27T23:09:02.844Z",
           "is_team": true,
-          "author_key": "Lilac Lynx",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "Exooo"
+          "author_key": "Ivory Panda",
+          "team_name": "Exooo",
+          "reactions": []
         }
       ],
-      "images": []
+      "images": [
+        {
+          "url": "./assets/bugs/1499036207638905004/1499036207873523833.webp"
+        }
+      ]
     },
     {
       "id": "1531751347920048318",
       "title": "Watched & Rated - Title Languages",
       "body": "[identity removed]\n\nfor some reason the watched and rated dates comes off differently even if it's done at the same time\n\nalso, the language of a title keeps switching, it could be in English & sometimes it turns into the language of the movie/show.",
-      "author_key": "Silver Fox",
+      "author_key": "Ivory Finch",
       "posted_at": "2026-07-28T19:52:59.908Z",
       "status": "fixed",
       "resolved_at": "2026-08-18T11:24:19.622Z",
@@ -7770,7 +7373,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 4.994879121120151e-7,
+      "score": 4.5239876396315435e-7,
       "reactions": [
         {
           "emoji": "👆",
@@ -7784,95 +7387,95 @@
           "text": "follow up, noticed the title language changes once it gets rated, otherwise it stays in English, isn't that weird?",
           "date": "2026-07-28T19:59:30.395Z",
           "is_team": false,
-          "author_key": "Silver Fox",
+          "author_key": "Ivory Finch",
           "reactions": []
         },
         {
           "text": "same thing happened today as well, post-update\n\nWatched & Rated dates comes up differently",
           "date": "2026-07-29T19:57:09.590Z",
           "is_team": false,
-          "author_key": "Silver Fox",
+          "author_key": "Ivory Finch",
           "reactions": []
         },
         {
           "text": "even now which is about 4ish am (thursday), marked an episode of king of queens, it shows right time in watched history, but if i go to journal from profile, it comes up as marked on Wednesday \n\nthere is this inconsistency with this\n\nExooo J",
           "date": "2026-07-29T20:08:58.640Z",
           "is_team": false,
-          "author_key": "Silver Fox",
+          "author_key": "Ivory Finch",
           "reactions": []
         },
         {
           "text": "no tags please, there's a lot going on already, share your username and a written list of the items on which this issue applies to and they will investigate when they can!",
           "date": "2026-07-29T20:20:54.893Z",
           "is_team": true,
-          "author_key": "Silver Panda",
+          "team_role": "mod",
+          "author_key": "Misty Lynx",
+          "team_name": "Eli",
           "reactions": [
             {
               "emoji": "💜",
               "count": 1
             }
-          ],
-          "team_role": "mod",
-          "team_name": "Eli"
+          ]
         },
         {
           "text": "alright, will do that.\n\nthank you",
           "date": "2026-07-29T20:22:34.222Z",
           "is_team": false,
-          "author_key": "Silver Fox",
+          "author_key": "Ivory Finch",
           "reactions": []
         },
         {
           "text": "Investigating and try to fix for next update thanks [name removed]",
           "date": "2026-07-30T06:29:24.883Z",
           "is_team": true,
-          "author_key": "Misty Panda",
+          "team_role": "dev",
+          "author_key": "Coral Wren",
+          "team_name": "Exooo",
           "reactions": [
             {
               "emoji": "💜",
               "count": 1
             }
-          ],
-          "team_role": "dev",
-          "team_name": "Exooo"
+          ]
         },
         {
           "text": "1. \nnot sure if it's fixed, saw it in announcement but titles are still in different languages\n\nshows in hindi characters and if I click the arrow to see more, it is in english letters\n\n2.\nas for journal dates, the ratings goes to a day before",
           "date": "2026-07-30T12:17:37.542Z",
           "is_team": false,
-          "author_key": "Silver Fox",
+          "author_key": "Ivory Finch",
           "reactions": []
         },
         {
           "text": "Rated dates comes up a day before than when its marked, meaning for rating, it doesn't follow own timezone",
           "date": "2026-08-04T16:44:37.187Z",
           "is_team": false,
-          "author_key": "Silver Fox",
+          "author_key": "Ivory Finch",
           "reactions": []
         },
         {
           "text": "~~can you show me a visual example? I'll fix this~~ -- nevermind it's in last message thanks",
           "date": "2026-08-04T17:19:44.041Z",
           "is_team": true,
-          "author_key": "Misty Panda",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "Exooo"
+          "author_key": "Coral Wren",
+          "team_name": "Exooo",
+          "reactions": []
         },
         {
           "text": "For the titles I'll clean it once and for all, this is a redundant topic I'm sorry it happens",
           "date": "2026-08-04T17:19:59.676Z",
           "is_team": true,
-          "author_key": "Misty Panda",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "Exooo"
+          "author_key": "Coral Wren",
+          "team_name": "Exooo",
+          "reactions": []
         },
         {
           "text": "the English, Indian characters are good now, but the rated dates and watched is not, will this be part of next update?",
           "date": "2026-08-04T17:22:46.524Z",
           "is_team": false,
-          "author_key": "Silver Fox",
+          "author_key": "Ivory Finch",
           "reactions": [
             {
               "emoji": "👍🏼",
@@ -7884,16 +7487,16 @@
           "text": "[mention removed] can you go in Library/Collection (4th tab) > click on 📖 book icon -> you're on My Journal page, are the dates correct there for you?",
           "date": "2026-08-04T17:27:20.190Z",
           "is_team": true,
-          "author_key": "Misty Panda",
-          "reactions": [],
           "team_role": "dev",
-          "team_name": "Exooo"
+          "author_key": "Coral Wren",
+          "team_name": "Exooo",
+          "reactions": []
         },
         {
           "text": "it seems to be correct after July 29th, ad you can see one of the indian title showed different days and anything ager that showed right",
           "date": "2026-08-04T17:32:27.634Z",
           "is_team": false,
-          "author_key": "Silver Fox",
+          "author_key": "Ivory Finch",
           "reactions": [
             {
               "emoji": "👍🏼",
@@ -7905,7 +7508,7 @@
           "text": "also, this isn't right, I marked these whole show as date unknown till S44, then random 2 episodes got marked for July 31",
           "date": "2026-08-04T17:34:59.893Z",
           "is_team": false,
-          "author_key": "Silver Fox",
+          "author_key": "Ivory Finch",
           "reactions": [
             {
               "emoji": "👍🏼",
@@ -7914,13 +7517,17 @@
           ]
         }
       ],
-      "images": []
+      "images": [
+        {
+          "url": "./assets/bugs/1531751347920048318/1531751348398194739.webp"
+        }
+      ]
     },
     {
       "id": "1523208859248885891",
       "title": "Mark with release date",
       "body": "Hi, so I went into Tracking -> Mark -> Mark with release date and I tried one of the shows and it still marked it as watched today, I had to go manually go into the episode and change it to mark air date. As I’m sure you know some of us want to bulk mark seasons/ movies with the air date 😅\n\nHere is a screenshot of one of the episodes I had to mark manually for air date and the rest were marked with today’s date even after changing the setting to “mark with air date”. \n\nThank you.",
-      "author_key": "Teal Seal",
+      "author_key": "Sage Robin",
       "posted_at": "2026-07-05T06:08:11.897Z",
       "status": "fixed",
       "resolved_at": "2026-08-18T11:24:04.280Z",
@@ -7930,7 +7537,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 9.88277038550034e-7,
+      "score": 8.951073686702905e-7,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -7939,8 +7546,410 @@
           "text": "Same happened to me today. Is there any update / tracking for this?\n\nI am coming from an other app (yeah, tvtime like everyone else). I could import my shows, but not the progress of the shows. So I am bulk-marking shows/seasons as watched and would be nice to have the date as the release date (since we have this option in the settings) and not today's date.",
           "date": "2026-08-04T14:58:24.783Z",
           "is_team": false,
-          "author_key": "Ivory Finch",
+          "author_key": "Coral Heron",
           "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1523208859248885891/1523208859802669156.webp"
+        }
+      ]
+    },
+    {
+      "id": "1561354065127018496",
+      "title": "Android - Widgets feedback",
+      "body": "If you have weird patterns with the widgets (bad sizing, etc.)\nI need: your full device name and full android version + screenshot 🙏",
+      "author_key": "Sage Tern",
+      "posted_at": "2026-10-18T12:23:37.682Z",
+      "status": "fixed",
+      "resolved_at": "2026-11-23T09:23:36.052Z",
+      "terminal_attribution": {
+        "applied_at": "2026-11-23T09:23:36.052Z"
+      },
+      "tags": [
+        "General"
+      ],
+      "status_tags": [
+        {
+          "tag": "🔍 Investigating"
+        }
+      ],
+      "reactors_unique": 1,
+      "score": 0.5985274298323934,
+      "reactions": [
+        {
+          "emoji": "🛠️",
+          "count": 1
+        }
+      ],
+      "comments_count": 24,
+      "activity_7d": 0,
+      "comments": [
+        {
+          "text": "When i Touch an Episode or a Series on the Widget nothing happens.\nNothing Phone 3A\nAndroid 16",
+          "date": "2026-10-18T16:42:41.374Z",
+          "is_team": false,
+          "author_key": "Velvet Seal",
+          "reactions": []
+        },
+        {
+          "text": "Here is a Video of it: https://discord.com/channels/1490347491151970366/1557438639187828757",
+          "date": "2026-10-18T16:45:12.719Z",
+          "is_team": false,
+          "author_key": "Velvet Seal",
+          "reactions": []
+        },
+        {
+          "text": "Scrolling in the Widget Sometimes works.",
+          "date": "2026-10-18T16:46:51.933Z",
+          "is_team": false,
+          "author_key": "Velvet Seal",
+          "reactions": []
+        },
+        {
+          "text": "This is how it is in my oneplus 12r in android 16",
+          "date": "2026-10-18T17:24:44.880Z",
+          "is_team": false,
+          "author_key": "Golden Heron",
+          "reactions": [
+            {
+              "emoji": "👆🏾",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "text": "This is how it is in my honor magicpad 2, magicos 10",
+          "date": "2026-10-18T17:28:14.367Z",
+          "is_team": false,
+          "author_key": "Golden Heron",
+          "reactions": []
+        },
+        {
+          "text": "https://discord.com/channels/1490347491151970366/1557455379045285962/1557499731951751258",
+          "date": "2026-10-18T17:54:56.911Z",
+          "is_team": true,
+          "author_key": "Azure Tern",
+          "reactions": [],
+          "team_role": "mod",
+          "team_name": "Ago"
+        },
+        {
+          "text": "Having the same \"tap and nothing opens\" glitch as others in addition to it cutting off at the bottom oddly",
+          "date": "2026-10-19T14:04:22.762Z",
+          "is_team": false,
+          "author_key": "Coral Sparrow",
+          "reactions": []
+        },
+        {
+          "text": "Qutezelpretzel\nAndroid 16\nSamsung Galaxy s22+",
+          "date": "2026-10-19T14:04:49.648Z",
+          "is_team": false,
+          "author_key": "Coral Sparrow",
+          "reactions": []
+        },
+        {
+          "text": "I added here too",
+          "date": "2026-10-19T17:35:35.624Z",
+          "is_team": false,
+          "author_key": "Velvet Robin",
+          "reactions": []
+        },
+        {
+          "text": "Yes its still Happening v1.6.750-01a16dac | native 1.6.5 (74) | runtime 1.6.5 | state ota-applied",
+          "date": "2026-10-24T16:10:46.455Z",
+          "is_team": false,
+          "author_key": "Velvet Seal",
+          "reactions": [
+            {
+              "emoji": "💜",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "text": "My feedback was only about the size of the widget not being fully covered by the widget itself 😅\nI'll let the others answer about the \"tap and nothing opens\"",
+          "date": "2026-10-24T17:03:55.793Z",
+          "is_team": true,
+          "author_key": "Azure Tern",
+          "reactions": [
+            {
+              "emoji": "💯",
+              "count": 1
+            }
+          ],
+          "team_role": "mod",
+          "team_name": "Ago"
+        },
+        {
+          "text": "Alas, it is still happening. Refract v1.6.750-01a16dac | native 1.6.5 (74) | runtime 1.6.5 | state ota-applied",
+          "date": "2026-10-24T17:42:01.896Z",
+          "is_team": false,
+          "author_key": "Coral Sparrow",
+          "reactions": []
+        },
+        {
+          "text": "episode not changing to the next\nRefract v1.6.750-01a16dac | native 1.6.5 (74) | runtime 1.6.5 | state ota-applied",
+          "date": "2026-10-24T18:11:38.940Z",
+          "is_team": false,
+          "author_key": "Velvet Robin",
+          "reactions": []
+        },
+        {
+          "text": "For it is not properly fitting on either of my screens, I haven't used it to open it yes",
+          "date": "2026-10-24T19:01:48.655Z",
+          "is_team": false,
+          "author_key": "Golden Heron",
+          "reactions": []
+        },
+        {
+          "text": "Is there any News to this Bug because its sadly still happening.",
+          "date": "2026-11-06T05:45:15.627Z",
+          "is_team": false,
+          "author_key": "Velvet Seal",
+          "reactions": []
+        },
+        {
+          "text": "1. Is the search bar widget supposed to work yet?\n\n2. Like the others, when clicking on the shows in the widget nothing happens, but I can mark episodes as watched. \n\n3. The widget is set to size 4x2 and so it can't be resized past the 4 width but the length can be extended past 2. My home screen grid is set 5x6.\n\nGalaxy S23, Android 14\nRefract v1.6.756-01a1aca7 | native 1.6.5 (74) | runtime 1.6.5 | state ota-applied\n[mention removed]",
+          "date": "2026-11-06T14:42:43.396Z",
+          "is_team": false,
+          "author_key": "Amber Fox",
+          "reactions": []
+        },
+        {
+          "text": "Widget layout problem \nOnePlus Nord Ce4 \nAndroid 16\nRefract v1.6.759-01a1baa6 | native 1.6.5 (74) | runtime 1.6.5 | state ota-applied",
+          "date": "2026-11-12T15:27:32.281Z",
+          "is_team": false,
+          "author_key": "Silver Heron",
+          "reactions": []
+        },
+        {
+          "text": "Widget issue here.\nSamsung S25, one ui 9, android 17\nRefract 1.6.6",
+          "date": "2026-11-22T05:52:03.584Z",
+          "is_team": false,
+          "author_key": "Azure Wren",
+          "reactions": []
+        },
+        {
+          "text": "Hi, I've got a Pixel 10 Pro XL running the latest beta android",
+          "date": "2026-11-22T14:31:42.106Z",
+          "is_team": false,
+          "author_key": "Silver Sparrow",
+          "reactions": []
+        },
+        {
+          "text": "Samsung S24Ultra and tapping episodes doesn't do anything even after the update 1.7",
+          "date": "2026-11-22T19:23:28.786Z",
+          "is_team": false,
+          "author_key": "Silver Seal",
+          "reactions": []
+        },
+        {
+          "text": "Hi I have got the OnePlus 12r with the latest android and all the widgets are not occupying the entire space which I have given them",
+          "date": "2026-11-22T23:43:10.422Z",
+          "is_team": false,
+          "author_key": "Golden Heron",
+          "reactions": []
+        },
+        {
+          "text": "Yep, exactly the same issue here, but I'm in Samsung one ui 9",
+          "date": "2026-11-23T04:22:37.655Z",
+          "is_team": false,
+          "author_key": "Azure Wren",
+          "reactions": []
+        },
+        {
+          "text": "Same issue with nothing happening when tapping episodes just recently (before & after 1.7 update, tried with adding new widget too). Samsung S23+, Android 17, OneUI 9.0",
+          "date": "2026-11-23T07:48:19.778Z",
+          "is_team": false,
+          "author_key": "Lilac Heron",
+          "reactions": []
+        },
+        {
+          "text": "In my case widgets just don't update themselves unless I open the main app. I mean episodes marked as watched don't disappear or new episodes don't come up unless I open the app.\n\nPixel 6a, Android 17 latest build",
+          "date": "2026-11-23T08:38:18.755Z",
+          "is_team": false,
+          "author_key": "Amber Finch",
+          "reactions": []
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "1542611852591366216",
+      "title": "Mismatch between dates in heatmap and on episode page",
+      "body": "There are multiple occasions where shows I watched are showing in the heatmap on days different to the date I watched them. This has only started happening recently. It all seems to be dates after my tv time export and I spent a lot of time fixing all my dates so I am wondering if one of the recent updates has changed the heatmaps to showing the date the episode was marked as watched rather than the date it was actually watched. \n\nI have attached some screen recordings showing the episodes appearing in the heatmap on one day but then when I go into the episode page it shows I watched them on a different date (the correct date). But a full list of all the dates and shows (at least the ones I’ve found so far) are:\n- 10/07/2026 - call the midwife, taskmaster, the great British bake off x2\n- 11/07/2026 - death in paradise\n- 13/07/2026 - amandaland\n- 19/07/2026 - strictly come dancing\n- 20/07/2026 - motherland, taskmaster\n- 02/08/2026 - bad education\n\niPhone 15\niOS 18.7.8\n[mention removed]\nRefract v1.6.717-01a04235",
+      "author_key": "Velvet Fox",
+      "posted_at": "2026-08-27T19:08:46.000Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-22T05:19:18.674Z",
+      "terminal_attribution": null,
+      "tags": [
+        "📱 iOS"
+      ],
+      "status_tags": [],
+      "reactors_unique": 1,
+      "score": 0.0000044927719840690785,
+      "reactions": [
+        {
+          "emoji": "🛠️",
+          "count": 1
+        }
+      ],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": []
+    },
+    {
+      "id": "1534283828909178911",
+      "title": "Freeze after manually adding watched episodes - issue on iOS (latest version)",
+      "body": "I believe the video is quite clear, but if it’s not, feel free to ping me for clarification. I hope this helps!",
+      "author_key": "Ochre Badger",
+      "posted_at": "2026-08-04T19:36:10.427Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-22T05:18:44.168Z",
+      "terminal_attribution": null,
+      "tags": [
+        "📱 iOS",
+        "🐌 Performance"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": []
+    },
+    {
+      "id": "1544443606541008926",
+      "title": "Navigation bar covers or overlaps menus/pages",
+      "body": "Certain menus/screens are covered or cut off by the navigation bar when the navigation bar setting is using buttons vs using gestures.\n\nI noticed when trying to preview the banner color options and realized the options were hiding underneath my navigation bar.\n\n[identity removed]\nDevice: Galaxy S23, Android 14\nRefract v1.6.719-01a05d02",
+      "author_key": "Silver Seal",
+      "posted_at": "2026-09-01T20:27:30.174Z",
+      "status": "fixed",
+      "resolved_at": "2026-10-08T01:46:57.891Z",
+      "terminal_attribution": null,
+      "tags": [
+        "🎨 UI",
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 3,
+      "activity_7d": 0,
+      "comments": [
+        {
+          "text": "Hi [name removed]!\nWhile that post is similar, it's for ios and not android.\n\n[identity removed]",
+          "date": "2026-09-01T21:11:03.780Z",
+          "is_team": false,
+          "author_key": "Silver Seal",
+          "reactions": []
+        },
+        {
+          "text": "The profile banner page looks fixed! But the badges page is still a smidgen covered by the full navigation bar but is only a small amount.",
+          "date": "2026-10-02T12:52:59.973Z",
+          "is_team": false,
+          "author_key": "Silver Seal",
+          "reactions": []
+        },
+        {
+          "text": "This is fixed! Thank you :octolove: 🙇🏾‍♀️",
+          "date": "2026-10-08T01:46:57.891Z",
+          "is_team": false,
+          "author_key": "Silver Seal",
+          "reactions": []
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "1538670168564301834",
+      "title": "Series moved to Plan to Watch incorrectly shows amount of chapters watched",
+      "body": "Hi everyone, I'm a Time Out user 😛 meaning lot of my series has been imported from TV Time.\n\nI'm [mention removed] in the app\nRefract v1.6.713-01a001cf\nAndroid motorola edge 50 fusion\nAndroid Version 16\n\nGot some series Paused (On Hold) or Dropped and when moving one to Plan to Watch (Watchlist) appears as never saw any episodes.\n\nBut if I mark one of them, or a season it automatically updates all the one I watched.\n\nExample I had Snowpiercer in Plan to Watch.\nWhen I Marked S1 completed, it automatically fills S2 and S3 (because was there where I left in the past) and is not appearing in my activity journal because seems to be updated something in the backend.\n\nAnother example, I know I watched several seasons of Silicon Valley, here is an image showing like I never saw anything.\nAnd after marking I saw Episode 1 Season 1 is automatically updating from where I left before\n\nThis is the same with several of the plan to watch series I have in that least that I know I watched at least lot of episodes / seasons",
+      "author_key": "Golden Tern",
+      "posted_at": "2026-08-16T22:05:55.295Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-22T05:18:05.921Z",
+      "terminal_attribution": null,
+      "tags": [
+        "🔗 Import"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 0,
+      "comments": [
+        {
+          "text": "Seems that those are not the same issue\n\nI'm [mention removed] in the app\nRefract v1.6.713-01a001cf\nAndroid motorola edge 50 fusion\nAndroid Version 16",
+          "date": "2026-08-17T00:04:48.326Z",
+          "is_team": false,
+          "author_key": "Golden Tern",
+          "reactions": []
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "1535948269862264842",
+      "title": "Watch / Unwatched flag keeps changing",
+      "body": "Hi, I’ve noticed with one show (I’m not sure if it happens with more, but I’m gonna keep an eye in case it does) that the watch /unwatched flag keeps changing pretty randomly. For instance, S4 I’m up to date, but when I go there it appears watched only ep. 11 and 12, then I switch to S3 and back to S4 (without clicking watched to any other S4 episode) and it shows the episodes from 1-10 and 12 watched, missing 11. To reiterate , the only thing I did between 1st and 2nd screenshot was to move from S4 to S3 and back again to S4. \n\nI’ve checked on search and I couldn’t find the same or similar issue.\n\nRefract: [mention removed]\nIphone 16e iOS 26.6 \nRefract v1.6.707-019fe2c0\n\nThanks in advance!",
+      "author_key": "Lilac Finch",
+      "posted_at": "2026-08-09T09:50:04.074Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-22T05:16:31.388Z",
+      "terminal_attribution": null,
+      "tags": [
+        "🎨 UI",
+        "📱 iOS",
+        "🐌 Performance"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0.000388465448693917,
+      "reactions": [],
+      "comments_count": 4,
+      "activity_7d": 0,
+      "comments": [
+        {
+          "text": "iPhone 16e",
+          "date": "2026-08-09T16:56:52.108Z",
+          "is_team": false,
+          "author_key": "Lilac Finch",
+          "reactions": []
+        },
+        {
+          "text": "Sometimes I have to scroll down and then the episodes I've watched are suddenly correct",
+          "date": "2026-09-20T00:27:52.995Z",
+          "is_team": false,
+          "author_key": "Amber Tern",
+          "reactions": []
+        },
+        {
+          "text": "I logged a bug for this as it is still happening, and was suggested this thread as a match. Just forwarding my thread for another example.",
+          "date": "2026-09-27T21:32:45.138Z",
+          "is_team": false,
+          "author_key": "Velvet Robin",
+          "reactions": []
+        },
+        {
+          "text": "Just tested this, and this also works for me, probably some state refresh that happens by scrolling to the bottom.",
+          "date": "2026-09-27T21:34:30.614Z",
+          "is_team": false,
+          "author_key": "Velvet Robin",
+          "reactions": [
+            {
+              "emoji": "👍",
+              "count": 1
+            }
+          ]
         }
       ],
       "images": []
