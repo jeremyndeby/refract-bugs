@@ -40,6 +40,12 @@ are rejected; either threshold blocks the publication. Producers must serialize
 the value returned by `sanitizeBugDataset()`, never the unfiltered input, so a
 rejected line cannot remain accessible in the served JSON.
 
+## Discord links
+
+An open card links to its thread twice, from the public ID: `https://discord.com/…` and, on computers,
+`discord://-/…` ("Open in app") for the Discord desktop app. The second one is hidden on phones and
+tablets, where the first already opens the app. Discord does not document the `discord://` format.
+
 ## Local verification
 
 Run `npm test` and `npm run validate`, then serve this directory over HTTP. The

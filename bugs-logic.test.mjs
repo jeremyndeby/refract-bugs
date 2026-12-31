@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import test from 'node:test';
-import { agePillColor, bugThreadUrl, datasetCounters, daysBetween, lastCommentAt, nextSortState, reactionPillDisplay, selectBugs, teamParticipation } from './bugs-logic.mjs';
+import { agePillColor, bugThreadAppUrl, bugThreadUrl, datasetCounters, daysBetween, lastCommentAt, nextSortState, reactionPillDisplay, selectBugs, teamParticipation } from './bugs-logic.mjs';
 
 const fixture = JSON.parse(await readFile(new URL('./bugs.fixture.json', import.meta.url), 'utf8'));
 
@@ -124,6 +124,14 @@ test('fixed cards never receive a Discord thread link', () => {
   assert.equal(bugThreadUrl(fixed, '1490347491151970366'), null);
   assert.equal(bugThreadUrl(fixture.bugs.find((bug) => bug.status === 'duplicate'), '1490347491151970366'), null);
   assert.equal(bugThreadUrl(fixture.bugs.find((bug) => bug.status === 'off_topic'), '1490347491151970366'), null);
+});
+
+test('open cards also link to the same thread in the Discord desktop app', () => {
+  const open = fixture.bugs.find((bug) => bug.status === 'open');
+  assert.equal(bugThreadAppUrl(open, '1490347491151970366'), `discord://-/channels/1490347491151970366/${open.id}`);
+  for (const bug of fixture.bugs.filter(({ status }) => status !== 'open')) {
+    assert.equal(bugThreadAppUrl(bug, '1490347491151970366'), null);
+  }
 });
 
 test('header counters are derived from accepted entries', () => {

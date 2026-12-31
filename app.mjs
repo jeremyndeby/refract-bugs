@@ -1,4 +1,4 @@
-import { agePillColor, bugThreadUrl, datasetCounters, daysBetween, lastCommentAt, nextSortState, reactionPillDisplay, relativeAge, selectBugs, teamParticipation, terminalTagLabel } from './bugs-logic.mjs';
+import { agePillColor, bugThreadAppUrl, bugThreadUrl, datasetCounters, daysBetween, lastCommentAt, nextSortState, reactionPillDisplay, relativeAge, selectBugs, teamParticipation, terminalTagLabel } from './bugs-logic.mjs?v=open-in-app-v1';
 import { validateBugDataset } from './bugs-validator.mjs';
 
 const DISCORD_GUILD_ID = '1490347491151970366';
@@ -569,7 +569,11 @@ function createCard(bug, rank) {
     link.href = url;
     link.target = '_blank';
     link.rel = 'noreferrer';
-    actions.append(link);
+    const appLink = el('a', 'meta-action thread-app-link', 'Open in app');
+    appLink.href = bugThreadAppUrl(bug, DISCORD_GUILD_ID);
+    const threadLinks = el('div', 'thread-links');
+    threadLinks.append(link, appLink);
+    actions.append(threadLinks);
   } else {
     if (bug.status !== 'inactive') {
       actions.append(el('span', 'fixed-label', `Resolved ${formatDate(bug.resolved_at)}`));
