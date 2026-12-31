@@ -632,6 +632,7 @@ button:focus-visible, input:focus-visible, a:focus-visible, [role='button']:focu
 }
 .meta-action:hover { color: var(--primary); }
 .meta-action:active { color: var(--primary); }
+.thread-links { display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: center; }
 .meta-separator { color: var(--text-muted); }
 .version-meta { display: inline-flex; flex-wrap: wrap; gap: 5px; align-items: center; }
 .version-chip {
@@ -1912,6 +1913,11 @@ noscript { display: block; padding: 20px; color: var(--text); text-align: center
 
 @media (hover: none) and (max-width: 479px) {
   .meta-action:hover, .meta-action:visited:hover { background: var(--primary-dark); color: var(--text-bright); }
+}
+
+/* Phones and tablets already open the https link in the Discord app. */
+@media (max-width: 640px), (hover: none) {
+  .thread-app-link { display: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {

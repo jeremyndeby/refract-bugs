@@ -28,6 +28,11 @@ export function bugThreadUrl(bug, guildId) {
     : null;
 }
 
+// Same thread, opened by the Discord desktop app instead of the browser.
+export function bugThreadAppUrl(bug, guildId) {
+  return bugThreadUrl(bug, guildId)?.replace('https://discord.com/', 'discord://-/') ?? null;
+}
+
 export function daysBetween(start, end) {
   if (!start || !end) return null;
   const value = Math.max(0, Math.round((Date.parse(end) - Date.parse(start)) / DAY_MS));

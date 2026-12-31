@@ -60,6 +60,15 @@ test('Open titles link to Discord while Closed titles stay plain text', () => {
   assert.match(styles, /\.bug-summary \{[\s\S]*?cursor: default;/u);
 });
 
+test('Open in app sits next to the Discord link and is hidden on phones and tablets', () => {
+  const card = app.slice(app.indexOf('function createCard'), app.indexOf('function selectedBugs'));
+  assert.match(card, /'Open thread on Discord ↗'\);\s+link\.href = url;\s+link\.target = '_blank';/u);
+  assert.match(card, /'Open in app'\);\s+appLink\.href = bugThreadAppUrl\(bug, DISCORD_GUILD_ID\);/u);
+  assert.match(card, /threadLinks\.append\(link, appLink\)/u);
+  assert.doesNotMatch(card, /appLink\.target/u);
+  assert.match(styles, /@media \(max-width: 640px\), \(hover: none\) \{\s+\.thread-app-link \{ display: none; \}/u);
+});
+
 test('Read more toggles only description text and stops discussion propagation', () => {
   const card = app.slice(app.indexOf('function createCard'), app.indexOf('function selectedBugs'));
   assert.match(card, /descriptionToggle\.addEventListener\('click', \(event\) => \{[\s\S]*?event\.stopPropagation\(\);[\s\S]*?setDescriptionExpanded/u);
