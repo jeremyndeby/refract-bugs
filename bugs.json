@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-31T09:58:58.688Z",
+  "generated_at": "2026-12-31T10:20:07.211Z",
   "bugs": [
     {
       "id": "1588124665799249940",
@@ -124,7 +124,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.8344893007453684,
+      "score": 1.8318242127569146,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 1,
@@ -258,27 +258,6 @@
       ]
     },
     {
-      "id": "1587444330505830433",
-      "title": "Italian localization: inverted strings for mark as watched action",
-      "body": "Italian strings are inverted or incorrect. Example: \"marca come visto\" (mark as watched) is used as the action to uncheck an episode or movie marked by mistake.\n\n📱 via app · iPhone 16 Pro · iOS 27.3 · v1.7.786-01a2bd7a\n[identity removed]",
-      "author_key": "Azure Seal",
-      "posted_at": "2026-12-29T12:17:01.682Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "⏳ Waiting on us"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": []
-    },
-    {
       "id": "1587404831436574780",
       "title": "Feedback, Trakt import bug, and UI/moderation suggestions",
       "body": "Hi Refract team\n\n1. Watch timestamps, bulk check-ins & editing history\n- Marking a single episode as watched doesn't record the time of day.\n- Marking multiple episodes at once doesn't assign timestamps either. Ideally, it should calculate backwards from the current time for the last episode and subtract each episode's runtime for the earlier ones (like Trakt).\n- Marking an episode as watched on its release date doesn't attach a time.\n- Editing a watch date doesn't show a time picker.\n- Removing one watch entry on rewatch items (episode, full show, or movie) wipes all watch history instead of letting me choose which date to delete.\n\n2. Trakt import & false rewatch counts\n- After importing years of TV/movie history from Trakt on first install, several shows show 3+ rewatches even though I only watched them once. Could duplicate logs or timezone/import parsing be inflating the counter?",
@@ -338,7 +317,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.6543082284412702,
+      "score": 1.6519049018113316,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 2,
@@ -432,7 +411,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.3819116857995777,
+      "score": 1.379904088244535,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 4,
@@ -726,7 +705,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 2.7358123957735216,
+      "score": 2.7318378941224752,
       "reactions": [
         {
           "emoji": "💜",
@@ -779,19 +758,18 @@
       ]
     },
     {
-      "id": "1587286311491076277",
-      "title": "Incorrect number of rewatch dates in overview",
-      "body": "I previously reported this around December 2 or 3. These three rewatch dates are incorrect and were created as a side effect of trying to fix another bug I had reported about the \"rewatch from here\" button.\n\nI believe this was supposed to have been fixed, but as shown in the video, the issue is still present.\n\nFor clarification, I only did 1 rewatch, from December 2 to December 5, and it only season 1. I shouldn't have these two extra entries and I can't find a way to delete it without risking deleting everything again.\n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 4.0.7.0\nApp Version: 1.7.786-01a2bd5c",
-      "author_key": "Teal Fox",
-      "posted_at": "2026-12-29T01:49:07.013Z",
+      "id": "1587444330505830433",
+      "title": "Italian localization: inverted strings for mark as watched action",
+      "body": "Italian strings are inverted or incorrect. Example: \"marca come visto\" (mark as watched) is used as the action to uncheck an episode or movie marked by mistake.\n\n📱 via app · iPhone 16 Pro · iOS 27.3 · v1.7.786-01a2bd7a\n[identity removed]",
+      "author_key": "Azure Seal",
+      "posted_at": "2026-12-29T12:17:01.682Z",
       "status": "fixed",
-      "resolved_at": "2026-12-30T10:04:16.673Z",
+      "resolved_at": "2026-12-31T10:12:51.954Z",
       "terminal_attribution": {
-        "applied_at": "2026-12-30T10:04:16.673Z"
+        "applied_at": "2026-12-31T10:12:51.954Z"
       },
       "tags": [
-        "🎨 UI",
-        "🤖 Android"
+        "General"
       ],
       "status_tags": [],
       "reactors_unique": 0,
@@ -856,6 +834,30 @@
           "url": "./assets/bugs/1587256653957308517/1587256654217347083.webp"
         }
       ]
+    },
+    {
+      "id": "1587286311491076277",
+      "title": "Incorrect number of rewatch dates in overview",
+      "body": "I previously reported this around December 2 or 3. These three rewatch dates are incorrect and were created as a side effect of trying to fix another bug I had reported about the \"rewatch from here\" button.\n\nI believe this was supposed to have been fixed, but as shown in the video, the issue is still present.\n\nFor clarification, I only did 1 rewatch, from December 2 to December 5, and it only season 1. I shouldn't have these two extra entries and I can't find a way to delete it without risking deleting everything again.\n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 4.0.7.0\nApp Version: 1.7.786-01a2bd5c",
+      "author_key": "Teal Fox",
+      "posted_at": "2026-12-29T01:49:07.013Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-30T10:04:16.673Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-30T10:04:16.673Z"
+      },
+      "tags": [
+        "🎨 UI",
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": []
     },
     {
       "id": "1587235889011106004",
@@ -1196,7 +1198,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000011870830198858325,
+      "score": 0.00001185358463249656,
       "reactions": [
         {
           "emoji": "💜",
@@ -1574,7 +1576,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 7.33085432248812e-7,
+      "score": 7.320204289374238e-7,
       "reactions": [
         {
           "emoji": "🤔",
@@ -1600,7 +1602,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000007708735402132592,
+      "score": 0.00000769753639534741,
       "reactions": [],
       "comments_count": 8,
       "activity_7d": 0,
@@ -1712,7 +1714,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.8500242944678948,
+      "score": 0.8487894060789793,
       "reactions": [
         {
           "emoji": "❤️",
@@ -1846,7 +1848,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 2.241949006150677,
+      "score": 2.238691973599661,
       "reactions": [
         {
           "emoji": "💜",
@@ -1979,7 +1981,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.2645630003813597,
+      "score": 1.2627258832820176,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 2,
@@ -2027,7 +2029,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.6746688137657257,
+      "score": 0.673688676268592,
       "reactions": [
         {
           "emoji": "✅",
@@ -2257,7 +2259,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 0.00010574209455075688,
+      "score": 0.00010558847578288146,
       "reactions": [
         {
           "emoji": "👆",
@@ -2576,7 +2578,7 @@
         }
       ],
       "reactors_unique": 1,
-      "score": 0.17431396940752117,
+      "score": 0.17406073159038102,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -2908,7 +2910,7 @@
         }
       ],
       "reactors_unique": 6,
-      "score": 0.11261738124347763,
+      "score": 0.1124537742767207,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3026,7 +3028,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.050728926201077135,
+      "score": 0.050655228822830925,
       "reactions": [
         {
           "emoji": "👍",
@@ -3896,7 +3898,7 @@
         }
       ],
       "reactors_unique": 4,
-      "score": 0.022648648669275462,
+      "score": 0.022615745429393565,
       "reactions": [
         {
           "emoji": "😂",
@@ -4015,7 +4017,7 @@
         }
       ],
       "reactors_unique": 0,
-      "score": 0.014724015875310487,
+      "score": 0.014702625291110761,
       "reactions": [],
       "comments_count": 19,
       "activity_7d": 0,
@@ -4330,7 +4332,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 3.963818407538968e-7,
+      "score": 3.9580598976244914e-7,
       "reactions": [
         {
           "emoji": "‼️",
@@ -4548,7 +4550,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 9,
-      "score": 7.116185023971659e-7,
+      "score": 7.105846855619684e-7,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4596,7 +4598,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.0494032736421165e-7,
+      "score": 1.0478787337832598e-7,
       "reactions": [],
       "comments_count": 9,
       "activity_7d": 0,
@@ -4712,7 +4714,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000015934656569774474,
+      "score": 0.000015911507205094663,
       "reactions": [],
       "comments_count": 229,
       "activity_7d": 0,
@@ -6843,7 +6845,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 4.036269389025739e-7,
+      "score": 4.030405624618682e-7,
       "reactions": [
         {
           "emoji": "👆",
@@ -7007,7 +7009,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 7.98608387079838e-7,
+      "score": 7.974481940936919e-7,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -7040,7 +7042,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 5.542079406537914e-7,
+      "score": 5.534028049001284e-7,
       "reactions": [],
       "comments_count": 9,
       "activity_7d": 0,
@@ -7130,7 +7132,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 6.908801735271042e-7,
+      "score": 6.898764846796505e-7,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -7205,7 +7207,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0000021658769291126456,
+      "score": 0.0000021627304116672167,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -7267,7 +7269,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 8,
-      "score": 0.000001675920055003663,
+      "score": 0.0000016734853313961844,
       "reactions": [
         {
           "emoji": "‼️",
@@ -7382,7 +7384,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.000004746846999669145,
+      "score": 0.000004739950930601484,
       "reactions": [
         {
           "emoji": "👍",
@@ -7587,7 +7589,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 4.899031759496664e-7,
+      "score": 4.891914601227055e-7,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
