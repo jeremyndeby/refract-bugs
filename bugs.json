@@ -1,165 +1,42 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-31T10:20:07.211Z",
+  "generated_at": "2026-12-31T11:10:06.651Z",
   "bugs": [
     {
-      "id": "1588124665799249940",
-      "title": "New post button in activities have the same shadow effect of the page",
-      "body": "This effect was certainly used to give more depth to the page itself, but I don't think it makes sense to keep that button darkened all the time. Right?\n\n[identity removed]\nDevice: POCO F7 / Android 17 (HyperOS 4)\nVersion: Refract v1.7.788-01a2c7d0 | native 1.7.2 (89) | runtime 1.7.2 | state ota-applied",
-      "author_key": "Lilac Tern",
-      "posted_at": "2026-12-31T09:20:26.256Z",
+      "id": "1588148392415068160",
+      "title": "Title in library without being set as watched - can't be removed",
+      "body": "I wanted to remove \"Tom and Jerry: The Gene Deitch Collection\" from my library, but the website won't let me.\n\nThe title came in with my TV Time import. It's in my library as in progress, with 174 watched episodes. 161 of them are numbered as seasons from the 1940s to 1960s, which don't seem to belong to this title.\n\nThe title's own page acts as if it isn't in my library, so there's no \"Remove from library\" option. If I pick any status there, I get an \"already in library\" error. Could you please remove it from my library, including its watch history? \n\n[identity removed]\nRefract v1.7.788-01a2c7d0 | native 1.7.2 (89) | runtime 1.7.2 | state ota-applied and on the web",
+      "author_key": "Ochre Otter",
+      "posted_at": "2026-12-31T10:54:43.122Z",
       "status": "open",
       "resolved_at": null,
       "terminal_attribution": null,
       "tags": [
-        "🎨 UI",
+        "🌐 Web",
         "⏳ Waiting on us",
+        "🔗 Import",
         "🤖 Android"
       ],
       "status_tags": [],
       "reactors_unique": 0,
       "score": 0,
       "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": [
-        {
-          "url": "./assets/bugs/1588124665799249940/1588124666302562418.webp"
-        }
-      ]
-    },
-    {
-      "id": "1588000651198337034",
-      "title": "Remove Placeholder Date",
-      "body": "The placeholder date for Rules of Prey still appears in Upcoming. No official date has been set. This date, which has now been removed, was likely set when the series was added to TMDB, but still appears on the app.\n\n[mention removed]\nGoogle Pixel 8, Android 17\nRefract v1.7.788-01a2c7d0",
-      "author_key": "Azure Lynx",
-      "posted_at": "2026-12-31T01:07:38.871Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "🎨 UI",
-        "⏳ Waiting on us"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
       "comments_count": 1,
       "activity_7d": 1,
       "comments": [
         {
-          "text": "Google Pixel 8",
-          "date": "2026-12-31T01:10:25.201Z",
+          "text": "Android 16 \nOne UI 8.0",
+          "date": "2026-12-31T10:56:30.534Z",
           "is_team": false,
-          "author_key": "Azure Lynx",
+          "author_key": "Ochre Otter",
           "reactions": []
         }
       ],
       "images": [
         {
-          "url": "./assets/bugs/1588000651198337034/1588000651437150224.webp"
+          "url": "./assets/bugs/1588148392415068160/1588148392599494807.webp"
         }
       ]
-    },
-    {
-      "id": "1587947228440559728",
-      "title": "Grey bar over profile banner",
-      "body": "I posted this bug a few weeks ago and recall seeing it the patch notes, but it seems to be persisting so maybe a video can show better than photos.\n\nThere is a grey bar over the banner on a profile. It seems to be in the safe area where the camera, WiFi etc icons are on certain iPhone models but when you scroll down it fades away. It appeared during a November update.\n\nThank so much for working so hard over the holidays! \n\n@ megatron\nIphone 16 iOS 27.2.1\nRefract v1.7.788-01a2c7d8 | native 1.7.2 (39) | runtime 1.7.2 | state ota-applied",
-      "author_key": "Velvet Fox",
-      "posted_at": "2026-12-30T21:35:21.893Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "🎨 UI",
-        "⏳ Waiting on us"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": []
-    },
-    {
-      "id": "1587922980686794844",
-      "title": "Smart list watched in filter doesn’t work for games",
-      "body": "I have noticed that for games, the “watched in or played in” filter in smart lists only takes into account the year I started playing rather than any years where I logged a session. \n\nFor example, I have a game I started playing in 2023 and have played sessions every year since. If I make a smart list for everything watched or played in 2023 it will be included, but if I make a smart list for everything watched or played in 2026 it won’t be included, despite the fact that I have logged session this year. \n\niPhone 15\niOS 26.6.2\n[mention removed]\n\nRefract v1.7.788-01a2c7d8 | native 1.7.2 (39) | runtime 1.7.2 | state ota-applied",
-      "author_key": "Misty Seal",
-      "posted_at": "2026-12-30T19:59:00.778Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "⏳ Waiting on us",
-        "📱 iOS"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": []
-    },
-    {
-      "id": "1587813729809211553",
-      "title": "Favorites panel on profile is laggy",
-      "body": "[identity removed]\nMy device: Samsung S24 Ultra, Android 17\nRefract app version: Refract v1.7.787-01a2c2e2 | native 1.7.2 (89) | runtime 1.7.2 | state ota-applied\n\nFor a long time, the favorites panel in the profile has been bugged, you have to click twice to enter it and scrolling in it is in big slowmo.",
-      "author_key": "Teal Fox",
-      "posted_at": "2026-12-30T12:44:53.339Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "🎨 UI",
-        "⏳ Waiting on us",
-        "🤖 Android",
-        "🐌 Performance"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 1.8318242127569146,
-      "reactions": [],
-      "comments_count": 1,
-      "activity_7d": 1,
-      "comments": [
-        {
-          "text": "app lags or crashes if clicked on Social too",
-          "date": "2026-12-30T13:02:47.599Z",
-          "is_team": false,
-          "author_key": "Sage Wren",
-          "reactions": []
-        }
-      ],
-      "images": []
-    },
-    {
-      "id": "1587811363378434098",
-      "title": "‚Select all‘-button in lists deselects",
-      "body": "There is a button for selecting all titles within a list, but if none are selected it doesn’t work & if some are selected they get deselected. Seems to be a ‘deselect all’ button, see screen recording attached. \n\n[identity removed]\nDevice: iPhone 17, iOS 27.2.1\nRefract v1.7.787-01a2c2ec | native 1.7.2 (39) | runtime 1.7.2 | state ota-applied",
-      "author_key": "Velvet Finch",
-      "posted_at": "2026-12-30T12:35:29.138Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "⏳ Waiting on us",
-        "📱 iOS"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": []
     },
     {
       "id": "1587806880401723393",
@@ -171,28 +48,6 @@
       "resolved_at": null,
       "terminal_attribution": null,
       "tags": [
-        "⏳ Waiting on us"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": []
-    },
-    {
-      "id": "1587793869142106142",
-      "title": "Episode watch state not updating",
-      "body": "[identity removed]\nDevice: Samsung S25FE - Android 17 - OneUI 9\nVersion: Refract v1.7.787-01a2c2e2 | native 1.7.2 (89) | runtime 1.7.2 | state ota-applied\n\nPressing watch on an episode, then going into that episode still shows the episode as unwatched. Refreshing the page updates the state correctly.\n\nI have added a video showing the issue.",
-      "author_key": "Lilac Tern",
-      "posted_at": "2026-12-30T11:25:58.187Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "🎨 UI",
         "⏳ Waiting on us"
       ],
       "status_tags": [],
@@ -317,7 +172,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.6519049018113316,
+      "score": 1.6462360820318263,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 2,
@@ -411,7 +266,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.379904088244535,
+      "score": 1.3751686899896576,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 4,
@@ -486,6 +341,69 @@
       ]
     },
     {
+      "id": "1588124665799249940",
+      "title": "New post button in activities have the same shadow effect of the page",
+      "body": "This effect was certainly used to give more depth to the page itself, but I don't think it makes sense to keep that button darkened all the time. Right?\n\n[identity removed]\nDevice: POCO F7 / Android 17 (HyperOS 4)\nVersion: Refract v1.7.788-01a2c7d0 | native 1.7.2 (89) | runtime 1.7.2 | state ota-applied",
+      "author_key": "Lilac Tern",
+      "posted_at": "2026-12-31T09:20:26.256Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-31T11:09:29.789Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-31T11:09:29.789Z"
+      },
+      "tags": [
+        "🎨 UI",
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": [
+        {
+          "url": "./assets/bugs/1588124665799249940/1588124666302562418.webp"
+        }
+      ]
+    },
+    {
+      "id": "1588000651198337034",
+      "title": "Remove Placeholder Date",
+      "body": "The placeholder date for Rules of Prey still appears in Upcoming. No official date has been set. This date, which has now been removed, was likely set when the series was added to TMDB, but still appears on the app.\n\n[mention removed]\nGoogle Pixel 8, Android 17\nRefract v1.7.788-01a2c7d0",
+      "author_key": "Azure Lynx",
+      "posted_at": "2026-12-31T01:07:38.871Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-31T11:09:26.559Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-31T11:09:26.559Z"
+      },
+      "tags": [
+        "🎨 UI"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 1,
+      "comments": [
+        {
+          "text": "Google Pixel 8",
+          "date": "2026-12-31T01:10:25.201Z",
+          "is_team": false,
+          "author_key": "Azure Lynx",
+          "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1588000651198337034/1588000651437150224.webp"
+        }
+      ]
+    },
+    {
       "id": "1587995288453390336",
       "title": "Is Sesame Street missing episodes?",
       "body": "E.g. season 27 jumps from 30 to 55 to 130",
@@ -520,6 +438,131 @@
           "url": "./assets/bugs/1587995288453390336/1587995289782980678.webp"
         }
       ]
+    },
+    {
+      "id": "1587947228440559728",
+      "title": "Grey bar over profile banner",
+      "body": "I posted this bug a few weeks ago and recall seeing it the patch notes, but it seems to be persisting so maybe a video can show better than photos.\n\nThere is a grey bar over the banner on a profile. It seems to be in the safe area where the camera, WiFi etc icons are on certain iPhone models but when you scroll down it fades away. It appeared during a November update.\n\nThank so much for working so hard over the holidays! \n\n@ megatron\nIphone 16 iOS 27.2.1\nRefract v1.7.788-01a2c7d8 | native 1.7.2 (39) | runtime 1.7.2 | state ota-applied",
+      "author_key": "Velvet Fox",
+      "posted_at": "2026-12-30T21:35:21.893Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-31T11:09:31.279Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-31T11:09:31.279Z"
+      },
+      "tags": [
+        "🎨 UI"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": []
+    },
+    {
+      "id": "1587922980686794844",
+      "title": "Smart list watched in filter doesn’t work for games",
+      "body": "I have noticed that for games, the “watched in or played in” filter in smart lists only takes into account the year I started playing rather than any years where I logged a session. \n\nFor example, I have a game I started playing in 2023 and have played sessions every year since. If I make a smart list for everything watched or played in 2023 it will be included, but if I make a smart list for everything watched or played in 2026 it won’t be included, despite the fact that I have logged session this year. \n\niPhone 15\niOS 26.6.2\n[mention removed]\n\nRefract v1.7.788-01a2c7d8 | native 1.7.2 (39) | runtime 1.7.2 | state ota-applied",
+      "author_key": "Misty Seal",
+      "posted_at": "2026-12-30T19:59:00.778Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-31T11:09:24.806Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-31T11:09:24.806Z"
+      },
+      "tags": [
+        "📱 iOS"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": []
+    },
+    {
+      "id": "1587813729809211553",
+      "title": "Favorites panel on profile is laggy",
+      "body": "[identity removed]\nMy device: Samsung S24 Ultra, Android 17\nRefract app version: Refract v1.7.787-01a2c2e2 | native 1.7.2 (89) | runtime 1.7.2 | state ota-applied\n\nFor a long time, the favorites panel in the profile has been bugged, you have to click twice to enter it and scrolling in it is in big slowmo.",
+      "author_key": "Teal Fox",
+      "posted_at": "2026-12-30T12:44:53.339Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-31T11:09:28.175Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-31T11:09:28.175Z"
+      },
+      "tags": [
+        "🎨 UI",
+        "🤖 Android",
+        "🐌 Performance"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 1.825537966303825,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 1,
+      "comments": [
+        {
+          "text": "app lags or crashes if clicked on Social too",
+          "date": "2026-12-30T13:02:47.599Z",
+          "is_team": false,
+          "author_key": "Sage Wren",
+          "reactions": []
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "1587811363378434098",
+      "title": "‚Select all‘-button in lists deselects",
+      "body": "There is a button for selecting all titles within a list, but if none are selected it doesn’t work & if some are selected they get deselected. Seems to be a ‘deselect all’ button, see screen recording attached. \n\n[identity removed]\nDevice: iPhone 17, iOS 27.2.1\nRefract v1.7.787-01a2c2ec | native 1.7.2 (39) | runtime 1.7.2 | state ota-applied",
+      "author_key": "Velvet Finch",
+      "posted_at": "2026-12-30T12:35:29.138Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-31T11:09:32.889Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-31T11:09:32.889Z"
+      },
+      "tags": [
+        "📱 iOS"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": []
+    },
+    {
+      "id": "1587793869142106142",
+      "title": "Episode watch state not updating",
+      "body": "[identity removed]\nDevice: Samsung S25FE - Android 17 - OneUI 9\nVersion: Refract v1.7.787-01a2c2e2 | native 1.7.2 (89) | runtime 1.7.2 | state ota-applied\n\nPressing watch on an episode, then going into that episode still shows the episode as unwatched. Refreshing the page updates the state correctly.\n\nI have added a video showing the issue.",
+      "author_key": "Lilac Tern",
+      "posted_at": "2026-12-30T11:25:58.187Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-31T11:09:34.310Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-31T11:09:34.310Z"
+      },
+      "tags": [
+        "🎨 UI"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": []
     },
     {
       "id": "1587768378347622400",
@@ -564,132 +607,6 @@
       "images": []
     },
     {
-      "id": "1587746159118655629",
-      "title": "Unable to remove or set playtime to zero for games",
-      "body": "User attempted to remove playtime from a game by setting it to 0, but a default playtime value persists and cannot be deleted.\n\n📱 via app · Pixel 10a · Android 17 · v1.7.787-01a2c2e2\n[identity removed]",
-      "author_key": "Velvet Heron",
-      "posted_at": "2026-12-30T08:16:23.231Z",
-      "status": "fixed",
-      "resolved_at": "2026-12-30T10:26:43.216Z",
-      "terminal_attribution": {
-        "applied_at": "2026-12-30T10:26:43.216Z"
-      },
-      "tags": [
-        "General"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": []
-    },
-    {
-      "id": "1587663444554031258",
-      "title": "Zoom on World Map using 2 fingers.",
-      "body": "When zooming in and out on the world map, with 2 fingers, the map flickers into the last finger that touchedt the sceen (even if it is a milliasecond diference) instead of staying where we left it\n\n[identity removed]\nRefract Version: Refract v1.7.787-01a2c2e2 | native 1.7.2 (89) | runtime 1.7.2 | state ota-applied\nDevice: Xiaomi Redmi Note 12\nOS: Xiaomi Hyper OS 2.0.210.0",
-      "author_key": "Lilac Fox",
-      "posted_at": "2026-12-30T02:47:42.542Z",
-      "status": "fixed",
-      "resolved_at": "2026-12-30T10:26:55.974Z",
-      "terminal_attribution": {
-        "applied_at": "2026-12-30T10:26:55.974Z"
-      },
-      "tags": [
-        "🤖 Android"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": []
-    },
-    {
-      "id": "1587614976112070766",
-      "title": "Unable to scroll through title options when tagging them in replies",
-      "body": "When replying to a post and opening the title-tagging option, I'm unable to scroll through the list of available titles. Swiping up or down closes the tagging menu or the entire bottom sheet instead of scrolling through the title options.\n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 4.0.7.0\nApp Version: 1.7.786-01a2bd72",
-      "author_key": "Azure Heron",
-      "posted_at": "2026-12-29T23:35:06.765Z",
-      "status": "fixed",
-      "resolved_at": "2026-12-30T10:26:55.160Z",
-      "terminal_attribution": {
-        "applied_at": "2026-12-30T10:26:55.160Z"
-      },
-      "tags": [
-        "🎨 UI",
-        "🤖 Android"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": []
-    },
-    {
-      "id": "1587593369092231320",
-      "title": "Incorrect status icon colors in actors' filmography page",
-      "body": "The status icons displayed in actors' filmographies are not following the correct status colors.\n\nIn these two examples, the \"Up to date\" status should be green, while the \"Dropped\" status should be red.\n\nWhat you did right before it happened: I was checking an actor's filmography page when I found this tiny detail. No action was performed.\n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 4.0.7.0\nApp Version: 1.7.786-01a2bd72",
-      "author_key": "Teal Fox",
-      "posted_at": "2026-12-29T22:09:15.250Z",
-      "status": "fixed",
-      "resolved_at": "2026-12-30T10:26:47.464Z",
-      "terminal_attribution": {
-        "applied_at": "2026-12-30T10:26:47.464Z"
-      },
-      "tags": [
-        "🎨 UI",
-        "🤖 Android"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": [
-        {
-          "url": "./assets/bugs/1587593369092231320/1587593369624776866.webp"
-        }
-      ]
-    },
-    {
-      "id": "1587588165735153664",
-      "title": "Night Owl Badge – Inconsistent Description",
-      "body": "The \"Night Owl\" badge description mentions both games and movies, but all badge levels only refer to movies.\n\nAre games and movies really supposed to be grouped together when episodes already have their own separate badge? It seems inconsistent to separate episodes while grouping these two unrelated media types.\n\nWhat you did right before it happened: Sometimes Octo is annoying... I've done nothing, this is related to the existing description, not an action I performed.\n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 4.0.7.0\nApp Version: 1.7.786-01a2bd72",
-      "author_key": "Azure Heron",
-      "posted_at": "2026-12-29T21:48:34.673Z",
-      "status": "fixed",
-      "resolved_at": "2026-12-30T10:26:51.103Z",
-      "terminal_attribution": {
-        "applied_at": "2026-12-30T10:26:51.103Z"
-      },
-      "tags": [
-        "🎨 UI",
-        "🤖 Android"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": [
-        {
-          "url": "./assets/bugs/1587588165735153664/1587588166129553589.webp"
-        }
-      ]
-    },
-    {
       "id": "1587536071363788943",
       "title": "New list, year of release slider",
       "body": "I cannot adjust the slider on my phone, android to select a certain year when i create a new list. [mention removed]",
@@ -705,7 +622,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 2.7318378941224752,
+      "score": 2.7224630828536047,
       "reactions": [
         {
           "emoji": "💜",
@@ -781,6 +698,109 @@
       "images": []
     },
     {
+      "id": "1587663444554031258",
+      "title": "Zoom on World Map using 2 fingers.",
+      "body": "When zooming in and out on the world map, with 2 fingers, the map flickers into the last finger that touchedt the sceen (even if it is a milliasecond diference) instead of staying where we left it\n\n[identity removed]\nRefract Version: Refract v1.7.787-01a2c2e2 | native 1.7.2 (89) | runtime 1.7.2 | state ota-applied\nDevice: Xiaomi Redmi Note 12\nOS: Xiaomi Hyper OS 2.0.210.0",
+      "author_key": "Lilac Fox",
+      "posted_at": "2026-12-30T02:47:42.542Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-30T10:26:55.974Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-30T10:26:55.974Z"
+      },
+      "tags": [
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": []
+    },
+    {
+      "id": "1587614976112070766",
+      "title": "Unable to scroll through title options when tagging them in replies",
+      "body": "When replying to a post and opening the title-tagging option, I'm unable to scroll through the list of available titles. Swiping up or down closes the tagging menu or the entire bottom sheet instead of scrolling through the title options.\n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 4.0.7.0\nApp Version: 1.7.786-01a2bd72",
+      "author_key": "Azure Heron",
+      "posted_at": "2026-12-29T23:35:06.765Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-30T10:26:55.160Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-30T10:26:55.160Z"
+      },
+      "tags": [
+        "🎨 UI",
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": []
+    },
+    {
+      "id": "1587588165735153664",
+      "title": "Night Owl Badge – Inconsistent Description",
+      "body": "The \"Night Owl\" badge description mentions both games and movies, but all badge levels only refer to movies.\n\nAre games and movies really supposed to be grouped together when episodes already have their own separate badge? It seems inconsistent to separate episodes while grouping these two unrelated media types.\n\nWhat you did right before it happened: Sometimes Octo is annoying... I've done nothing, this is related to the existing description, not an action I performed.\n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 4.0.7.0\nApp Version: 1.7.786-01a2bd72",
+      "author_key": "Azure Heron",
+      "posted_at": "2026-12-29T21:48:34.673Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-30T10:26:51.103Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-30T10:26:51.103Z"
+      },
+      "tags": [
+        "🎨 UI",
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": [
+        {
+          "url": "./assets/bugs/1587588165735153664/1587588166129553589.webp"
+        }
+      ]
+    },
+    {
+      "id": "1587593369092231320",
+      "title": "Incorrect status icon colors in actors' filmography page",
+      "body": "The status icons displayed in actors' filmographies are not following the correct status colors.\n\nIn these two examples, the \"Up to date\" status should be green, while the \"Dropped\" status should be red.\n\nWhat you did right before it happened: I was checking an actor's filmography page when I found this tiny detail. No action was performed.\n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 4.0.7.0\nApp Version: 1.7.786-01a2bd72",
+      "author_key": "Teal Fox",
+      "posted_at": "2026-12-29T22:09:15.250Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-30T10:26:47.464Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-30T10:26:47.464Z"
+      },
+      "tags": [
+        "🎨 UI",
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": [
+        {
+          "url": "./assets/bugs/1587593369092231320/1587593369624776866.webp"
+        }
+      ]
+    },
+    {
       "id": "1587263476588482694",
       "title": "Android navbar obscures 'Reorder by hand' option on Samsung S23",
       "body": "The 'Reorder by hand' option at the bottom of the list reordering interface is unreachable because the Android navigation bar overlaps it on Samsung S23 SM-S911U1.\n\n📱 via app · SM-S911U1 · samsung/dm1quew/dm1q:17/CP2A.260605.016/S911U1UEU8GZIF:user/release-keys 17 · v1.7.785-01a2b93e\n[identity removed]",
@@ -806,6 +826,29 @@
           "url": "./assets/bugs/1587263476588482694/1587263477045796894.webp"
         }
       ]
+    },
+    {
+      "id": "1587746159118655629",
+      "title": "Unable to remove or set playtime to zero for games",
+      "body": "User attempted to remove playtime from a game by setting it to 0, but a default playtime value persists and cannot be deleted.\n\n📱 via app · Pixel 10a · Android 17 · v1.7.787-01a2c2e2\n[identity removed]",
+      "author_key": "Velvet Heron",
+      "posted_at": "2026-12-30T08:16:23.231Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-30T10:26:43.216Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-30T10:26:43.216Z"
+      },
+      "tags": [
+        "General"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": []
     },
     {
       "id": "1587256653957308517",
@@ -1198,7 +1241,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.00001185358463249656,
+      "score": 0.000011812906845930844,
       "reactions": [
         {
           "emoji": "💜",
@@ -1576,7 +1619,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 7.320204289374238e-7,
+      "score": 7.295083643010094e-7,
       "reactions": [
         {
           "emoji": "🤔",
@@ -1602,7 +1645,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00000769753639534741,
+      "score": 0.000007671120863482612,
       "reactions": [],
       "comments_count": 8,
       "activity_7d": 0,
@@ -1714,7 +1757,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.8487894060789793,
+      "score": 0.8458766269180609,
       "reactions": [
         {
           "emoji": "❤️",
@@ -1848,7 +1891,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 2.238691973599661,
+      "score": 2.231009484537339,
       "reactions": [
         {
           "emoji": "💜",
@@ -1981,7 +2024,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.2627258832820176,
+      "score": 1.2583926038932385,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 2,
@@ -2029,7 +2072,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.673688676268592,
+      "score": 0.6713767879213435,
       "reactions": [
         {
           "emoji": "✅",
@@ -2259,7 +2302,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 0.00010558847578288146,
+      "score": 0.00010522612923414895,
       "reactions": [
         {
           "emoji": "👆",
@@ -2578,7 +2621,7 @@
         }
       ],
       "reactors_unique": 1,
-      "score": 0.17406073159038102,
+      "score": 0.1734634097245806,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -2910,7 +2953,7 @@
         }
       ],
       "reactors_unique": 6,
-      "score": 0.1124537742767207,
+      "score": 0.1120678681757091,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3028,7 +3071,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.050655228822830925,
+      "score": 0.0504813959570459,
       "reactions": [
         {
           "emoji": "👍",
@@ -3898,7 +3941,7 @@
         }
       ],
       "reactors_unique": 4,
-      "score": 0.022615745429393565,
+      "score": 0.02253813528072351,
       "reactions": [
         {
           "emoji": "😂",
@@ -4017,7 +4060,7 @@
         }
       ],
       "reactors_unique": 0,
-      "score": 0.014702625291110761,
+      "score": 0.014652170490129488,
       "reactions": [],
       "comments_count": 19,
       "activity_7d": 0,
@@ -4332,7 +4375,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 3.9580598976244914e-7,
+      "score": 3.9444770768389126e-7,
       "reactions": [
         {
           "emoji": "‼️",
@@ -4550,7 +4593,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 9,
-      "score": 7.105846855619684e-7,
+      "score": 7.081461816770852e-7,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4598,7 +4641,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.0478787337832598e-7,
+      "score": 1.0442827424607082e-7,
       "reactions": [],
       "comments_count": 9,
       "activity_7d": 0,
@@ -4714,7 +4757,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000015911507205094663,
+      "score": 0.000015856903900348073,
       "reactions": [],
       "comments_count": 229,
       "activity_7d": 0,
@@ -6845,7 +6888,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 4.030405624618682e-7,
+      "score": 4.0165745359771784e-7,
       "reactions": [
         {
           "emoji": "👆",
@@ -7009,7 +7052,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 7.974481940936919e-7,
+      "score": 7.94711601877726e-7,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -7042,7 +7085,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 5.534028049001284e-7,
+      "score": 5.515036999558839e-7,
       "reactions": [],
       "comments_count": 9,
       "activity_7d": 0,
@@ -7132,7 +7175,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 6.898764846796505e-7,
+      "score": 6.875090448485338e-7,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -7207,7 +7250,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0000021627304116672167,
+      "score": 0.0000021553085988728158,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -7269,7 +7312,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 8,
-      "score": 0.0000016734853313961844,
+      "score": 0.0000016677424543474294,
       "reactions": [
         {
           "emoji": "‼️",
@@ -7384,7 +7427,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.000004739950930601484,
+      "score": 0.000004723684904899994,
       "reactions": [
         {
           "emoji": "👍",
@@ -7589,7 +7632,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 4.891914601227055e-7,
+      "score": 4.875127083845962e-7,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
