@@ -1,7 +1,34 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-31T07:50:06.792Z",
+  "generated_at": "2026-12-31T09:58:58.688Z",
   "bugs": [
+    {
+      "id": "1588124665799249940",
+      "title": "New post button in activities have the same shadow effect of the page",
+      "body": "This effect was certainly used to give more depth to the page itself, but I don't think it makes sense to keep that button darkened all the time. Right?\n\n[identity removed]\nDevice: POCO F7 / Android 17 (HyperOS 4)\nVersion: Refract v1.7.788-01a2c7d0 | native 1.7.2 (89) | runtime 1.7.2 | state ota-applied",
+      "author_key": "Lilac Tern",
+      "posted_at": "2026-12-31T09:20:26.256Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "🎨 UI",
+        "⏳ Waiting on us",
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": [
+        {
+          "url": "./assets/bugs/1588124665799249940/1588124666302562418.webp"
+        }
+      ]
+    },
     {
       "id": "1588000651198337034",
       "title": "Remove Placeholder Date",
@@ -97,7 +124,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.850817583155669,
+      "score": 1.8344893007453684,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 1,
@@ -311,7 +338,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.669032768909671,
+      "score": 1.6543082284412702,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 2,
@@ -405,7 +432,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.3942116999030463,
+      "score": 1.3819116857995777,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 4,
@@ -684,34 +711,6 @@
       ]
     },
     {
-      "id": "1587556993957240983",
-      "title": "Share to refract doesn’t use selected sorting",
-      "body": "I sorted this list by rating and the share preview looked right, but sharing to refract feed it uses the recent sort instead.\n\n@[name removed] \niPhone 16 Pro\niOS 27.3.1 (24C101)\nRefract v1.7.787-01a2c2ec | native 1.7.2 (39) | runtime 1.7.2 | state ota-applied",
-      "author_key": "Velvet Finch",
-      "posted_at": "2026-12-29T19:44:42.742Z",
-      "status": "fixed",
-      "resolved_at": "2026-12-30T09:21:26.863Z",
-      "terminal_attribution": {
-        "applied_at": "2026-12-30T09:21:26.863Z"
-      },
-      "tags": [
-        "🎨 UI",
-        "📱 iOS"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": [
-        {
-          "url": "./assets/bugs/1587556993957240983/1587556995202810039.webp"
-        }
-      ]
-    },
-    {
       "id": "1587536071363788943",
       "title": "New list, year of release slider",
       "body": "I cannot adjust the slider on my phone, android to select a certain year when i create a new list. [mention removed]",
@@ -727,7 +726,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 2.7601631060238567,
+      "score": 2.7358123957735216,
       "reactions": [
         {
           "emoji": "💜",
@@ -778,93 +777,6 @@
           "url": "./assets/bugs/1587536071363788943/1587536072085340330.webp"
         }
       ]
-    },
-    {
-      "id": "1587454587114225685",
-      "title": "Combined journal filters not displayed in overview",
-      "body": "When selecting two or more filters in the journal, such as \"Watches\" and \"Ratings\", the selection isn't reflected in the overview page. Only individual selections are displayed, making it unclear which filters are currently active.\n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 4.0.7.0\nApp Version: 1.7.786-01a2bd72",
-      "author_key": "Silver Otter",
-      "posted_at": "2026-12-29T12:57:47.048Z",
-      "status": "off_topic",
-      "resolved_at": "2026-12-30T09:21:20.023Z",
-      "terminal_attribution": {
-        "applied_at": "2026-12-30T09:21:20.023Z"
-      },
-      "tags": [
-        "🎨 UI",
-        "🤖 Android"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": [
-        {
-          "url": "./assets/bugs/1587454587114225685/1587454587844173845.webp"
-        }
-      ]
-    },
-    {
-      "id": "1587452499093225514",
-      "title": "Journal filter names are inconsistent between overview and bottom sheet",
-      "body": "The filter names in the journal don't match between the overview page and the respective bottom sheet.\n\nOn the overview page, the categories are named All, Watched & Played, Rated, Social and Status. However, when opening the filters, the corresponding sections are named Watches, Ratings, Reviews & Comments and Status Changes.\n\nThese names should be clear, consistent across both places.\n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 4.0.7.0\nApp Version: 1.7.786-01a2bd72",
-      "author_key": "Velvet Badger",
-      "posted_at": "2026-12-29T12:49:29.225Z",
-      "status": "off_topic",
-      "resolved_at": "2026-12-30T09:21:18.258Z",
-      "terminal_attribution": {
-        "applied_at": "2026-12-30T09:21:18.258Z"
-      },
-      "tags": [
-        "🎨 UI",
-        "🤖 Android"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 1,
-      "activity_7d": 1,
-      "comments": [
-        {
-          "text": "Journal filter names are inconsistent between overview and bottom sheet",
-          "date": "2026-12-29T12:58:04.015Z",
-          "is_team": false,
-          "author_key": "Velvet Badger",
-          "reactions": []
-        }
-      ],
-      "images": [
-        {
-          "url": "./assets/bugs/1587452499093225514/1587452499260874863.webp"
-        }
-      ]
-    },
-    {
-      "id": "1587444113790468218",
-      "title": "Cannot edit list description on iPhone app",
-      "body": "User reports inability to add or remove text when editing a list description on the Refract iPhone app. The user regularly updates list descriptions based on current viewing and the edit functionality appears to be broken.\n\n📱 via app · iPhone 15 Pro Max · iOS 27.2.1 · v1.7.786-01a2bd7a\n[identity removed]",
-      "author_key": "Amber Lynx",
-      "posted_at": "2026-12-29T12:16:10.013Z",
-      "status": "fixed",
-      "resolved_at": "2026-12-30T09:21:25.099Z",
-      "terminal_attribution": {
-        "applied_at": "2026-12-30T09:21:25.099Z"
-      },
-      "tags": [
-        "General"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": []
     },
     {
       "id": "1587286311491076277",
@@ -982,6 +894,57 @@
       ]
     },
     {
+      "id": "1587556993957240983",
+      "title": "Share to refract doesn’t use selected sorting",
+      "body": "I sorted this list by rating and the share preview looked right, but sharing to refract feed it uses the recent sort instead.\n\n@[name removed] \niPhone 16 Pro\niOS 27.3.1 (24C101)\nRefract v1.7.787-01a2c2ec | native 1.7.2 (39) | runtime 1.7.2 | state ota-applied",
+      "author_key": "Velvet Finch",
+      "posted_at": "2026-12-29T19:44:42.742Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-30T09:21:26.863Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-30T09:21:26.863Z"
+      },
+      "tags": [
+        "🎨 UI",
+        "📱 iOS"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": [
+        {
+          "url": "./assets/bugs/1587556993957240983/1587556995202810039.webp"
+        }
+      ]
+    },
+    {
+      "id": "1587444113790468218",
+      "title": "Cannot edit list description on iPhone app",
+      "body": "User reports inability to add or remove text when editing a list description on the Refract iPhone app. The user regularly updates list descriptions based on current viewing and the edit functionality appears to be broken.\n\n📱 via app · iPhone 15 Pro Max · iOS 27.2.1 · v1.7.786-01a2bd7a\n[identity removed]",
+      "author_key": "Amber Lynx",
+      "posted_at": "2026-12-29T12:16:10.013Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-30T09:21:25.099Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-30T09:21:25.099Z"
+      },
+      "tags": [
+        "General"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": []
+    },
+    {
       "id": "1587202230480801832",
       "title": "Smart lists \"games\" filter not behaving correctly",
       "body": "[identity removed]\ndevice: motorola razr 60 ultra \nos: android 17 \napp version: Refract v1.7.786-01a2bd72 | native 1.7.2 (89) | runtime 1.7.2 | state ota-applied\n\non a created smart list, games appear if the list includes \"any\" media type but filtering by games doesn't seem to do anything as movies, shows, and anime will stay visible.\n\nthat being said, it does look like the media \"pill button\" shows the correct amount of games present in the list (in my example it shows 6)",
@@ -1058,6 +1021,70 @@
         }
       ],
       "images": []
+    },
+    {
+      "id": "1587454587114225685",
+      "title": "Combined journal filters not displayed in overview",
+      "body": "When selecting two or more filters in the journal, such as \"Watches\" and \"Ratings\", the selection isn't reflected in the overview page. Only individual selections are displayed, making it unclear which filters are currently active.\n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 4.0.7.0\nApp Version: 1.7.786-01a2bd72",
+      "author_key": "Silver Otter",
+      "posted_at": "2026-12-29T12:57:47.048Z",
+      "status": "off_topic",
+      "resolved_at": "2026-12-30T09:21:20.023Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-30T09:21:20.023Z"
+      },
+      "tags": [
+        "🎨 UI",
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": [
+        {
+          "url": "./assets/bugs/1587454587114225685/1587454587844173845.webp"
+        }
+      ]
+    },
+    {
+      "id": "1587452499093225514",
+      "title": "Journal filter names are inconsistent between overview and bottom sheet",
+      "body": "The filter names in the journal don't match between the overview page and the respective bottom sheet.\n\nOn the overview page, the categories are named All, Watched & Played, Rated, Social and Status. However, when opening the filters, the corresponding sections are named Watches, Ratings, Reviews & Comments and Status Changes.\n\nThese names should be clear, consistent across both places.\n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 4.0.7.0\nApp Version: 1.7.786-01a2bd72",
+      "author_key": "Velvet Badger",
+      "posted_at": "2026-12-29T12:49:29.225Z",
+      "status": "off_topic",
+      "resolved_at": "2026-12-30T09:21:18.258Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-30T09:21:18.258Z"
+      },
+      "tags": [
+        "🎨 UI",
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 1,
+      "comments": [
+        {
+          "text": "Journal filter names are inconsistent between overview and bottom sheet",
+          "date": "2026-12-29T12:58:04.015Z",
+          "is_team": false,
+          "author_key": "Velvet Badger",
+          "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1587452499093225514/1587452499260874863.webp"
+        }
+      ]
     },
     {
       "id": "1587806523864916119",
@@ -1169,7 +1196,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000011976489178637019,
+      "score": 0.000011870830198858325,
       "reactions": [
         {
           "emoji": "💜",
@@ -1547,7 +1574,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 7.396104231352505e-7,
+      "score": 7.33085432248812e-7,
       "reactions": [
         {
           "emoji": "🤔",
@@ -1573,7 +1600,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000007777348726081202,
+      "score": 0.000007708735402132592,
       "reactions": [],
       "comments_count": 8,
       "activity_7d": 0,
@@ -1685,7 +1712,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.8575901258576168,
+      "score": 0.8500242944678948,
       "reactions": [
         {
           "emoji": "❤️",
@@ -1819,7 +1846,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 2.26190397482073,
+      "score": 2.241949006150677,
       "reactions": [
         {
           "emoji": "💜",
@@ -1952,7 +1979,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.2758185262584822,
+      "score": 1.2645630003813597,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 2,
@@ -2000,7 +2027,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.6806738544711217,
+      "score": 0.6746688137657257,
       "reactions": [
         {
           "emoji": "✅",
@@ -2230,7 +2257,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 0.00010668327571860558,
+      "score": 0.00010574209455075688,
       "reactions": [
         {
           "emoji": "👆",
@@ -2549,7 +2576,7 @@
         }
       ],
       "reactors_unique": 1,
-      "score": 0.1758654898875752,
+      "score": 0.17431396940752117,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -2881,7 +2908,7 @@
         }
       ],
       "reactors_unique": 6,
-      "score": 0.11361975743858815,
+      "score": 0.11261738124347763,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -2999,7 +3026,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.05118045035717114,
+      "score": 0.050728926201077135,
       "reactions": [
         {
           "emoji": "👍",
@@ -3869,7 +3896,7 @@
         }
       ],
       "reactors_unique": 4,
-      "score": 0.022850238033428963,
+      "score": 0.022648648669275462,
       "reactions": [
         {
           "emoji": "😂",
@@ -3988,7 +4015,7 @@
         }
       ],
       "reactors_unique": 0,
-      "score": 0.014855070272481497,
+      "score": 0.014724015875310487,
       "reactions": [],
       "comments_count": 19,
       "activity_7d": 0,
@@ -4303,7 +4330,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 3.9990992600111775e-7,
+      "score": 3.963818407538968e-7,
       "reactions": [
         {
           "emoji": "‼️",
@@ -4521,7 +4548,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 9,
-      "score": 7.179524220721484e-7,
+      "score": 7.116185023971659e-7,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4569,7 +4596,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.058743722238549e-7,
+      "score": 1.0494032736421165e-7,
       "reactions": [],
       "comments_count": 9,
       "activity_7d": 0,
@@ -4685,7 +4712,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00001607648654527599,
+      "score": 0.000015934656569774474,
       "reactions": [],
       "comments_count": 229,
       "activity_7d": 0,
@@ -6816,7 +6843,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 4.0721951076665094e-7,
+      "score": 4.036269389025739e-7,
       "reactions": [
         {
           "emoji": "👆",
@@ -6980,7 +7007,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 8.057165796837284e-7,
+      "score": 7.98608387079838e-7,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -7013,7 +7040,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 5.591407924100537e-7,
+      "score": 5.542079406537914e-7,
       "reactions": [],
       "comments_count": 9,
       "activity_7d": 0,
@@ -7103,7 +7130,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 6.970295070666589e-7,
+      "score": 6.908801735271042e-7,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -7178,7 +7205,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000002185154801243127,
+      "score": 0.0000021658769291126456,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -7240,7 +7267,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 8,
-      "score": 0.0000016908369563691139,
+      "score": 0.000001675920055003663,
       "reactions": [
         {
           "emoji": "‼️",
@@ -7355,7 +7382,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.000004789097373294978,
+      "score": 0.000004746846999669145,
       "reactions": [
         {
           "emoji": "👍",
@@ -7560,7 +7587,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 4.942636687622203e-7,
+      "score": 4.899031759496664e-7,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
