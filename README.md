@@ -44,9 +44,8 @@ rejected line cannot remain accessible in the served JSON.
 
 Run `npm test` and `npm run validate`, then serve this directory over HTTP. The
 site has no build step and is deployed directly from the `main` branch with
-GitHub Pages. The intended custom domain is `bugs.getrefract.app`; its `CNAME`
-file must be added only after that DNS name exists, so the working Pages URL
-does not redirect to an unresolved host.
+GitHub Pages. The site is published at `https://bugs.getrefract.app/`; the
+`CNAME` file sets this custom domain and must stay in the repository.
 
 The Part 2 exporter will replace only `bugs.json` and the local files below
 `assets/bugs/`; changing the contract requires coordinated updates on both
