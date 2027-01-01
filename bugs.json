@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "generated_at": "2027-01-01T06:40:05.422Z",
+  "generated_at": "2027-01-01T12:20:11.417Z",
   "bugs": [
     {
       "id": "1588444148934115368",
@@ -51,10 +51,10 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0,
+      "score": 1.9658520321440418,
       "reactions": [],
-      "comments_count": 3,
-      "activity_7d": 3,
+      "comments_count": 4,
+      "activity_7d": 4,
       "comments": [
         {
           "text": "Windows 10, Firefox Version 162.0.2",
@@ -75,6 +75,13 @@
           "date": "2027-01-01T06:36:16.804Z",
           "is_team": false,
           "author_key": "Teal Sparrow",
+          "reactions": []
+        },
+        {
+          "text": "I have the same kind of issue, some of my rewatches that i've imported from LB are counted x2, when the first watch isn't reported on LB, refract shows \"unkown date\" sometimes, OR the day after the rewatch logged on LB (?)\nOr just watched as the first watch idk\n\nI rewatched Fockers' movies and logged them for the first time on letterboxd, after the import, refract shows me random dates as the \"second watch\" (I watched them years ago for the first time, not showed on letterboxd), but nothing for the first movie",
+          "date": "2027-01-01T08:09:45.001Z",
+          "is_team": false,
+          "author_key": "Lilac Sparrow",
           "reactions": []
         }
       ],
@@ -399,7 +406,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.5189789181727316,
+      "score": 1.4838669874207289,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 2,
@@ -493,7 +500,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.2688655484014104,
+      "score": 1.2395351088962547,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 4,
@@ -603,6 +610,75 @@
       ]
     },
     {
+      "id": "1587793869142106142",
+      "title": "Episode watch state not updating",
+      "body": "[identity removed]\nDevice: Samsung S25FE - Android 17 - OneUI 9\nVersion: Refract v1.7.787-01a2c2e2 | native 1.7.2 (89) | runtime 1.7.2 | state ota-applied\n\nPressing watch on an episode, then going into that episode still shows the episode as unwatched. Refreshing the page updates the state correctly.\n\nI have added a video showing the issue.",
+      "author_key": "Lilac Tern",
+      "posted_at": "2026-12-30T11:25:58.187Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-31T11:09:34.310Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-31T11:09:34.310Z"
+      },
+      "tags": [
+        "🎨 UI"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": []
+    },
+    {
+      "id": "1587811363378434098",
+      "title": "‚Select all‘-button in lists deselects",
+      "body": "There is a button for selecting all titles within a list, but if none are selected it doesn’t work & if some are selected they get deselected. Seems to be a ‘deselect all’ button, see screen recording attached. \n\n[identity removed]\nDevice: iPhone 17, iOS 27.2.1\nRefract v1.7.787-01a2c2ec | native 1.7.2 (39) | runtime 1.7.2 | state ota-applied",
+      "author_key": "Velvet Finch",
+      "posted_at": "2026-12-30T12:35:29.138Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-31T11:09:32.889Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-31T11:09:32.889Z"
+      },
+      "tags": [
+        "📱 iOS"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": []
+    },
+    {
+      "id": "1587947228440559728",
+      "title": "Grey bar over profile banner",
+      "body": "I posted this bug a few weeks ago and recall seeing it the patch notes, but it seems to be persisting so maybe a video can show better than photos.\n\nThere is a grey bar over the banner on a profile. It seems to be in the safe area where the camera, WiFi etc icons are on certain iPhone models but when you scroll down it fades away. It appeared during a November update.\n\nThank so much for working so hard over the holidays! \n\n@ megatron\nIphone 16 iOS 27.2.1\nRefract v1.7.788-01a2c7d8 | native 1.7.2 (39) | runtime 1.7.2 | state ota-applied",
+      "author_key": "Velvet Fox",
+      "posted_at": "2026-12-30T21:35:21.893Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-31T11:09:31.279Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-31T11:09:31.279Z"
+      },
+      "tags": [
+        "🎨 UI"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": []
+    },
+    {
       "id": "1588124665799249940",
       "title": "New post button in activities have the same shadow effect of the page",
       "body": "This effect was certainly used to give more depth to the page itself, but I don't think it makes sense to keep that button darkened all the time. Right?\n\n[identity removed]\nDevice: POCO F7 / Android 17 (HyperOS 4)\nVersion: Refract v1.7.788-01a2c7d0 | native 1.7.2 (89) | runtime 1.7.2 | state ota-applied",
@@ -629,6 +705,85 @@
           "url": "./assets/bugs/1588124665799249940/1588124666302562418.webp"
         }
       ]
+    },
+    {
+      "id": "1587813729809211553",
+      "title": "Favorites panel on profile is laggy",
+      "body": "[identity removed]\nMy device: Samsung S24 Ultra, Android 17\nRefract app version: Refract v1.7.787-01a2c2e2 | native 1.7.2 (89) | runtime 1.7.2 | state ota-applied\n\nFor a long time, the favorites panel in the profile has been bugged, you have to click twice to enter it and scrolling in it is in big slowmo.",
+      "author_key": "Teal Fox",
+      "posted_at": "2026-12-30T12:44:53.339Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-31T11:09:28.175Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-31T11:09:28.175Z"
+      },
+      "tags": [
+        "🎨 UI",
+        "🤖 Android",
+        "🐌 Performance"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 1.645484236463875,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 1,
+      "comments": [
+        {
+          "text": "app lags or crashes if clicked on Social too",
+          "date": "2026-12-30T13:02:47.599Z",
+          "is_team": false,
+          "author_key": "Sage Wren",
+          "reactions": []
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "1587922980686794844",
+      "title": "Smart list watched in filter doesn’t work for games",
+      "body": "I have noticed that for games, the “watched in or played in” filter in smart lists only takes into account the year I started playing rather than any years where I logged a session. \n\nFor example, I have a game I started playing in 2023 and have played sessions every year since. If I make a smart list for everything watched or played in 2023 it will be included, but if I make a smart list for everything watched or played in 2026 it won’t be included, despite the fact that I have logged session this year. \n\niPhone 15\niOS 26.6.2\n[mention removed]\n\nRefract v1.7.788-01a2c7d8 | native 1.7.2 (39) | runtime 1.7.2 | state ota-applied",
+      "author_key": "Misty Seal",
+      "posted_at": "2026-12-30T19:59:00.778Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-31T11:09:24.806Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-31T11:09:24.806Z"
+      },
+      "tags": [
+        "📱 iOS"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": []
+    },
+    {
+      "id": "1587444330505830433",
+      "title": "Italian localization: inverted strings for mark as watched action",
+      "body": "Italian strings are inverted or incorrect. Example: \"marca come visto\" (mark as watched) is used as the action to uncheck an episode or movie marked by mistake.\n\n📱 via app · iPhone 16 Pro · iOS 27.3 · v1.7.786-01a2bd7a\n[identity removed]",
+      "author_key": "Azure Seal",
+      "posted_at": "2026-12-29T12:17:01.682Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-31T10:12:51.954Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-31T10:12:51.954Z"
+      },
+      "tags": [
+        "General"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": []
     },
     {
       "id": "1587995288453390336",
@@ -665,154 +820,6 @@
           "url": "./assets/bugs/1587995288453390336/1587995289782980678.webp"
         }
       ]
-    },
-    {
-      "id": "1587947228440559728",
-      "title": "Grey bar over profile banner",
-      "body": "I posted this bug a few weeks ago and recall seeing it the patch notes, but it seems to be persisting so maybe a video can show better than photos.\n\nThere is a grey bar over the banner on a profile. It seems to be in the safe area where the camera, WiFi etc icons are on certain iPhone models but when you scroll down it fades away. It appeared during a November update.\n\nThank so much for working so hard over the holidays! \n\n@ megatron\nIphone 16 iOS 27.2.1\nRefract v1.7.788-01a2c7d8 | native 1.7.2 (39) | runtime 1.7.2 | state ota-applied",
-      "author_key": "Velvet Fox",
-      "posted_at": "2026-12-30T21:35:21.893Z",
-      "status": "fixed",
-      "resolved_at": "2026-12-31T11:09:31.279Z",
-      "terminal_attribution": {
-        "applied_at": "2026-12-31T11:09:31.279Z"
-      },
-      "tags": [
-        "🎨 UI"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": []
-    },
-    {
-      "id": "1587922980686794844",
-      "title": "Smart list watched in filter doesn’t work for games",
-      "body": "I have noticed that for games, the “watched in or played in” filter in smart lists only takes into account the year I started playing rather than any years where I logged a session. \n\nFor example, I have a game I started playing in 2023 and have played sessions every year since. If I make a smart list for everything watched or played in 2023 it will be included, but if I make a smart list for everything watched or played in 2026 it won’t be included, despite the fact that I have logged session this year. \n\niPhone 15\niOS 26.6.2\n[mention removed]\n\nRefract v1.7.788-01a2c7d8 | native 1.7.2 (39) | runtime 1.7.2 | state ota-applied",
-      "author_key": "Misty Seal",
-      "posted_at": "2026-12-30T19:59:00.778Z",
-      "status": "fixed",
-      "resolved_at": "2026-12-31T11:09:24.806Z",
-      "terminal_attribution": {
-        "applied_at": "2026-12-31T11:09:24.806Z"
-      },
-      "tags": [
-        "📱 iOS"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": []
-    },
-    {
-      "id": "1587813729809211553",
-      "title": "Favorites panel on profile is laggy",
-      "body": "[identity removed]\nMy device: Samsung S24 Ultra, Android 17\nRefract app version: Refract v1.7.787-01a2c2e2 | native 1.7.2 (89) | runtime 1.7.2 | state ota-applied\n\nFor a long time, the favorites panel in the profile has been bugged, you have to click twice to enter it and scrolling in it is in big slowmo.",
-      "author_key": "Teal Fox",
-      "posted_at": "2026-12-30T12:44:53.339Z",
-      "status": "fixed",
-      "resolved_at": "2026-12-31T11:09:28.175Z",
-      "terminal_attribution": {
-        "applied_at": "2026-12-31T11:09:28.175Z"
-      },
-      "tags": [
-        "🎨 UI",
-        "🤖 Android",
-        "🐌 Performance"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 1.6844204275470518,
-      "reactions": [],
-      "comments_count": 1,
-      "activity_7d": 1,
-      "comments": [
-        {
-          "text": "app lags or crashes if clicked on Social too",
-          "date": "2026-12-30T13:02:47.599Z",
-          "is_team": false,
-          "author_key": "Sage Wren",
-          "reactions": []
-        }
-      ],
-      "images": []
-    },
-    {
-      "id": "1587811363378434098",
-      "title": "‚Select all‘-button in lists deselects",
-      "body": "There is a button for selecting all titles within a list, but if none are selected it doesn’t work & if some are selected they get deselected. Seems to be a ‘deselect all’ button, see screen recording attached. \n\n[identity removed]\nDevice: iPhone 17, iOS 27.2.1\nRefract v1.7.787-01a2c2ec | native 1.7.2 (39) | runtime 1.7.2 | state ota-applied",
-      "author_key": "Velvet Finch",
-      "posted_at": "2026-12-30T12:35:29.138Z",
-      "status": "fixed",
-      "resolved_at": "2026-12-31T11:09:32.889Z",
-      "terminal_attribution": {
-        "applied_at": "2026-12-31T11:09:32.889Z"
-      },
-      "tags": [
-        "📱 iOS"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": []
-    },
-    {
-      "id": "1587793869142106142",
-      "title": "Episode watch state not updating",
-      "body": "[identity removed]\nDevice: Samsung S25FE - Android 17 - OneUI 9\nVersion: Refract v1.7.787-01a2c2e2 | native 1.7.2 (89) | runtime 1.7.2 | state ota-applied\n\nPressing watch on an episode, then going into that episode still shows the episode as unwatched. Refreshing the page updates the state correctly.\n\nI have added a video showing the issue.",
-      "author_key": "Lilac Tern",
-      "posted_at": "2026-12-30T11:25:58.187Z",
-      "status": "fixed",
-      "resolved_at": "2026-12-31T11:09:34.310Z",
-      "terminal_attribution": {
-        "applied_at": "2026-12-31T11:09:34.310Z"
-      },
-      "tags": [
-        "🎨 UI"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": []
-    },
-    {
-      "id": "1587444330505830433",
-      "title": "Italian localization: inverted strings for mark as watched action",
-      "body": "Italian strings are inverted or incorrect. Example: \"marca come visto\" (mark as watched) is used as the action to uncheck an episode or movie marked by mistake.\n\n📱 via app · iPhone 16 Pro · iOS 27.3 · v1.7.786-01a2bd7a\n[identity removed]",
-      "author_key": "Azure Seal",
-      "posted_at": "2026-12-29T12:17:01.682Z",
-      "status": "fixed",
-      "resolved_at": "2026-12-31T10:12:51.954Z",
-      "terminal_attribution": {
-        "applied_at": "2026-12-31T10:12:51.954Z"
-      },
-      "tags": [
-        "General"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": []
     },
     {
       "id": "1587768378347622400",
@@ -872,7 +879,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 2.5120115355837647,
+      "score": 2.4539451766432787,
       "reactions": [
         {
           "emoji": "💜",
@@ -1468,7 +1475,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000010899746796438152,
+      "score": 0.000010647793889026338,
       "reactions": [
         {
           "emoji": "💜",
@@ -1846,7 +1853,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 6.731159874932712e-7,
+      "score": 6.575565865969347e-7,
       "reactions": [
         {
           "emoji": "🤔",
@@ -1872,7 +1879,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000007078128706791291,
+      "score": 0.000006914514345832553,
       "reactions": [],
       "comments_count": 8,
       "activity_7d": 0,
@@ -1984,7 +1991,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.7804887632384887,
+      "score": 0.7624473888127579,
       "reactions": [
         {
           "emoji": "❤️",
@@ -2118,7 +2125,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 2.0585482302593068,
+      "score": 2.0109638944625523,
       "reactions": [
         {
           "emoji": "💜",
@@ -2251,7 +2258,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.161116474703392,
+      "score": 1.134276707036413,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 2,
@@ -2299,7 +2306,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.6194780919540859,
+      "score": 0.6051585568987605,
       "reactions": [
         {
           "emoji": "✅",
@@ -2506,7 +2513,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 0.00009709195035399629,
+      "score": 0.00009484762306503859,
       "reactions": [
         {
           "emoji": "👆",
@@ -2742,7 +2749,7 @@
         }
       ],
       "reactors_unique": 1,
-      "score": 0.16005435995595121,
+      "score": 0.1563546261834182,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3074,7 +3081,7 @@
         }
       ],
       "reactors_unique": 6,
-      "score": 0.10340480993064029,
+      "score": 0.10101455784598576,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3192,7 +3199,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.04657908853755789,
+      "score": 0.045502390426968235,
       "reactions": [
         {
           "emoji": "👍",
@@ -4062,7 +4069,7 @@
         }
       ],
       "reactors_unique": 4,
-      "score": 0.02079589478083267,
+      "score": 0.02031518763688567,
       "reactions": [
         {
           "emoji": "😂",
@@ -4181,7 +4188,7 @@
         }
       ],
       "reactors_unique": 0,
-      "score": 0.01351952998898553,
+      "score": 0.013207019528771957,
       "reactions": [],
       "comments_count": 19,
       "activity_7d": 0,
@@ -4496,7 +4503,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 3.63956153575431e-7,
+      "score": 3.5554313144048323e-7,
       "reactions": [
         {
           "emoji": "‼️",
@@ -4714,7 +4721,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 9,
-      "score": 6.534051420039366e-7,
+      "score": 6.383013668135301e-7,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4762,7 +4769,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 9.635577106605745e-8,
+      "score": 9.412846091662019e-8,
       "reactions": [],
       "comments_count": 9,
       "activity_7d": 0,
@@ -4878,7 +4885,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000014631135227209797,
+      "score": 0.00001429292947545454,
       "reactions": [],
       "comments_count": 229,
       "activity_7d": 0,
@@ -7009,7 +7016,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 3.706085724891071e-7,
+      "score": 3.6204177648051667e-7,
       "reactions": [
         {
           "emoji": "👆",
@@ -7173,7 +7180,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 7.332788914392229e-7,
+      "score": 7.163287959835928e-7,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -7275,11 +7282,7 @@
           "reactions": []
         }
       ],
-      "images": [
-        {
-          "url": "./assets/bugs/1525868455612518522/1525868455826555091.webp"
-        }
-      ]
+      "images": []
     },
     {
       "id": "1526742010382389298",
@@ -7451,10 +7454,10 @@
           "text": "It's a bug, will be fixed soon, no need to panic like that",
           "date": "2026-07-13T19:10:47.729Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Golden Panda",
-          "team_name": "J",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "J"
         },
         {
           "text": "I am not panicking but this was an issue from the very beginning so it's not just some new suprise bug...",
@@ -7493,15 +7496,15 @@
           "text": "they know and they are doing what they can \nhttps://discord.com/channels/1490347491151970366/1490374069940387872/1527652941350309946",
           "date": "2026-07-20T03:47:04.189Z",
           "is_team": true,
-          "team_role": "mod",
           "author_key": "Sage Heron",
-          "team_name": "Eli",
           "reactions": [
             {
               "emoji": "💜",
               "count": 1
             }
-          ]
+          ],
+          "team_role": "mod",
+          "team_name": "Eli"
         },
         {
           "text": "Same thing for me and it has to do with the air date.",
@@ -7562,19 +7565,19 @@
           "text": "they are aware and are working on a fix :)\nhttps://discord.com/channels/1490347491151970366/1526267586436661329/1526304909207539804",
           "date": "2026-07-14T16:22:30.431Z",
           "is_team": true,
-          "team_role": "mod",
           "author_key": "Azure Heron",
-          "team_name": "Eli",
-          "reactions": []
+          "reactions": [],
+          "team_role": "mod",
+          "team_name": "Eli"
         },
         {
           "text": "Yes it should be fixed by tomorrow or early Friday 😊 Exooo",
           "date": "2026-07-14T16:22:57.281Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Silver Otter",
-          "team_name": "J",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "J"
         },
         {
           "text": "Thank you so much for the quick update and for all your hard work! Sorry for the duplicate post, I didn't realize it was already being tracked. Appreciate the quick fix! 🙌",
@@ -7592,10 +7595,10 @@
           "text": "No worries, there are so many anyway haha",
           "date": "2026-07-14T16:38:38.173Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Silver Otter",
-          "team_name": "J",
-          "reactions": []
+          "reactions": [],
+          "team_role": "dev",
+          "team_name": "J"
         },
         {
           "text": "Show: Quarterback\nSeason 3 episodes 2-7 cannot mark watched. Refract does list the release date as July 14th.",
@@ -7620,15 +7623,15 @@
           "text": "Exooo will know better, should slowly be back but it was supposed to take a few days to resorb",
           "date": "2026-07-17T11:32:55.488Z",
           "is_team": true,
-          "team_role": "dev",
           "author_key": "Silver Otter",
-          "team_name": "J",
           "reactions": [
             {
               "emoji": "👍",
               "count": 1
             }
-          ]
+          ],
+          "team_role": "dev",
+          "team_name": "J"
         },
         {
           "text": "Yes. Issue still persists. Same with Red River episode 2.",
@@ -7669,10 +7672,10 @@
           "text": "forwarding to https://discord.com/channels/1490347491151970366/1528852992932057160",
           "date": "2026-07-20T21:10:31.415Z",
           "is_team": true,
-          "team_role": "mod",
           "author_key": "Azure Heron",
-          "team_name": "Eli",
-          "reactions": []
+          "reactions": [],
+          "team_role": "mod",
+          "team_name": "Eli"
         },
         {
           "text": "There’s too many shows to report having this problem. Where you mark a show off, come out of the show page go back into it and it’s shows unmarked. \n\nAlso, when a new episode airs it still appears in up-to-date rather than watching. So you have to go looking for the show in search or up-to-date to find it and tick it off. As it doesn’t appear in continuing.",
@@ -7697,17 +7700,13 @@
           "text": "there is no fix available. more information below\n<#1520462360425533602>",
           "date": "2026-08-03T05:23:50.997Z",
           "is_team": true,
-          "team_role": "mod",
           "author_key": "Azure Heron",
-          "team_name": "Eli",
-          "reactions": []
+          "reactions": [],
+          "team_role": "mod",
+          "team_name": "Eli"
         }
       ],
-      "images": [
-        {
-          "url": "./assets/bugs/1526623949113266238/1526623949449068644.webp"
-        }
-      ]
+      "images": []
     },
     {
       "id": "1525357365589835796",
@@ -7730,11 +7729,7 @@
       "comments_count": 0,
       "activity_7d": 0,
       "comments": [],
-      "images": [
-        {
-          "url": "./assets/bugs/1525357365589835796/1525357931816685618.webp"
-        }
-      ],
+      "images": [],
       "bulk_closed": true
     },
     {
