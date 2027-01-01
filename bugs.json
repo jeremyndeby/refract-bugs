@@ -1,77 +1,25 @@
 {
   "schema_version": 6,
-  "generated_at": "2027-01-01T14:30:11.620Z",
+  "generated_at": "2027-01-01T16:00:15.246Z",
   "bugs": [
     {
-      "id": "1588443619050651780",
-      "title": "Issue with \"rewatched\" value after Letterboxd import",
-      "body": "Hello Refract team. I tried importing my Letterboxd history into Refract and encountered an issue\n\nInfo:\n\nYour Refract username (not your Discord one): [mention removed]\nYour device and OS version (ex: iPhone 15, iOS 18): I imported using the web version on Windows 10, Firefox Version 162.0.2\n\nIssue:\n\nI imported the Letterboxd .zip export. In my Letterboxd, you can see what I watched on May and March 2025 on the 1st image.\n\nHowever, you can see on the 2nd image and 3rd images, Refract is telling me I rewatched \"Harry Potter and the Deathly Hallows: Part 1\" on March 3rd 2025 and May 14th 2025. This is wrong, I only watched this movie once on March 3rd 2025 and Letterboxd reflects that.\n\nLet me know if you have any questions",
-      "author_key": "Teal Sparrow",
-      "posted_at": "2027-01-01T06:27:50.637Z",
+      "id": "1588573978837127188",
+      "title": "up to date shows still appearing on ongoing tab",
+      "body": "Hello team,\n\nup to date/not aired yet shows appears on the home continue web tab (without episode numbers), on the app nothing appears.\n\nRegards",
+      "author_key": "Velvet Finch",
+      "posted_at": "2027-01-01T15:05:50.832Z",
       "status": "open",
       "resolved_at": null,
       "terminal_attribution": null,
       "tags": [
-        "🔗 Import",
-        "⏳ Waiting on us"
+        "🌐 Web"
       ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 1.9483563596816633,
-      "reactions": [],
-      "comments_count": 4,
-      "activity_7d": 4,
-      "comments": [
+      "status_tags": [
         {
-          "text": "Windows 10, Firefox Version 162.0.2",
-          "date": "2027-01-01T06:30:56.500Z",
-          "is_team": false,
-          "author_key": "Teal Sparrow",
-          "reactions": []
-        },
-        {
-          "text": "might be a letteboxd issue too..... the .csv shows rewatch as true:",
-          "date": "2027-01-01T06:36:06.395Z",
-          "is_team": false,
-          "author_key": "Teal Sparrow",
-          "reactions": []
-        },
-        {
-          "text": "I will undo the import, manually fix the .csv files and import again",
-          "date": "2027-01-01T06:36:16.804Z",
-          "is_team": false,
-          "author_key": "Teal Sparrow",
-          "reactions": []
-        },
-        {
-          "text": "I have the same kind of issue, some of my rewatches that i've imported from LB are counted x2, when the first watch isn't reported on LB, refract shows \"unkown date\" sometimes, OR the day after the rewatch logged on LB (?)\nOr just watched as the first watch idk\n\nI rewatched Fockers' movies and logged them for the first time on letterboxd, after the import, refract shows me random dates as the \"second watch\" (I watched them years ago for the first time, not showed on letterboxd), but nothing for the first movie",
-          "date": "2027-01-01T08:09:45.001Z",
-          "is_team": false,
-          "author_key": "Lilac Sparrow",
-          "reactions": []
+          "tag": "💬 Waiting on user",
+          "applied_at": "2027-01-01T15:06:55.691Z"
         }
       ],
-      "images": [
-        {
-          "url": "./assets/bugs/1588443619050651780/1588443619277279232.webp"
-        }
-      ]
-    },
-    {
-      "id": "1588293777276276756",
-      "title": "Web only and App only text not horizontally aligned",
-      "body": "On mobile the `web only` and `app only` tags on the What's New changelog are not horizontally aligned. It is horizontally aligned on the web.\n\nIt can be reproduced by opening the What's New changelog\n\n[identity removed]\nDevice Samsung A71 Android 13\nApp version: Refract v1.7.788-01a2c7d0 | native 1.7.2 (89) | runtime 1.7.2 | state ota-applied",
-      "author_key": "Ochre Otter",
-      "posted_at": "2026-12-31T20:32:25.574Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "🎨 UI",
-        "⏳ Waiting on us",
-        "🤖 Android"
-      ],
-      "status_tags": [],
       "reactors_unique": 0,
       "score": 0,
       "reactions": [],
@@ -80,138 +28,7 @@
       "comments": [],
       "images": [
         {
-          "url": "./assets/bugs/1588293777276276756/1588293777427275858.webp"
-        }
-      ]
-    },
-    {
-      "id": "1588222950065053786",
-      "title": "Inconsistency between rewatch count on website and mobile app",
-      "body": "Moving this from the other forum! As I was saying, I have a bit of a weird inconsistency between the website and the iPhone app . On the website it miscounts for this film and it says it's been rewatched 3 times, on the mobile app it's correct (although in the profile it shows as 3 on the card... I really don't know what's going on haha). \n\n[identity removed]\nDevice: Brave on Windows 11 & iPhone 17\nOS: Brave 1.101.68 (Official Build) & iOS 27.3.1\nApp version: Refract v1.7.788-01a2c7d8 | native 1.7.2 (39) | runtime 1.7.2 | state ota-applied",
-      "author_key": "Teal Seal",
-      "posted_at": "2026-12-31T15:50:59.051Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "🌐 Web",
-        "📱 iOS"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": [
-        {
-          "url": "./assets/bugs/1588222950065053786/1588222950358917254.webp"
-        }
-      ]
-    },
-    {
-      "id": "1588174685080649800",
-      "title": "Wrong number of watch time in one season",
-      "body": "Hi, the count of watches in season 1 of Bones is wrong. It shows that I watched it 2 times but all the episodes has the number 3 (as it should be cos I did a second rewatch). It was okey and it change recently and I don't know how to change it back\n\n[identity removed]\nDevice: Realme 14pro+\nOS: realme UI 7.0\nApp Verison: Refract v1.7.788-01a2c7d0",
-      "author_key": "Ochre Otter",
-      "posted_at": "2026-12-31T12:39:11.782Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "🎨 UI",
-        "⏳ Waiting on us",
-        "🤖 Android"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 1,
-      "activity_7d": 1,
-      "comments": [
-        {
-          "text": "OS version: realme UI 7.0",
-          "date": "2026-12-31T12:49:31.380Z",
-          "is_team": false,
-          "author_key": "Ochre Otter",
-          "reactions": []
-        }
-      ],
-      "images": [
-        {
-          "url": "./assets/bugs/1588174685080649800/1588174685416460288.webp"
-        }
-      ]
-    },
-    {
-      "id": "1588162243055456317",
-      "title": "DmC Devil May Cry duplicate",
-      "body": "How can I eliminate the duplicate? The game page is exactly the same",
-      "author_key": "Amber Heron",
-      "posted_at": "2026-12-31T11:49:45.372Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "⏳ Waiting on us",
-        "🤖 Android"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 1,
-      "activity_7d": 1,
-      "comments": [
-        {
-          "text": "@[name removed]\nSamsung Galaxy A53, android 16 (one UI 8.0)\nRefract v1.7.788-01a2c7d0 | native 1.7.2 (89) | runtime 1.7.2 | state ota-applied",
-          "date": "2026-12-31T14:51:19.850Z",
-          "is_team": false,
-          "author_key": "Amber Heron",
-          "reactions": []
-        }
-      ],
-      "images": [
-        {
-          "url": "./assets/bugs/1588162243055456317/1588162243382743132.webp"
-        }
-      ]
-    },
-    {
-      "id": "1588148392415068160",
-      "title": "Title in library without being set as watched - can't be removed",
-      "body": "I wanted to remove \"Tom and Jerry: The Gene Deitch Collection\" from my library, but the website won't let me.\n\nThe title came in with my TV Time import. It's in my library as in progress, with 174 watched episodes. 161 of them are numbered as seasons from the 1940s to 1960s, which don't seem to belong to this title.\n\nThe title's own page acts as if it isn't in my library, so there's no \"Remove from library\" option. If I pick any status there, I get an \"already in library\" error. Could you please remove it from my library, including its watch history? \n\n[identity removed]\nRefract v1.7.788-01a2c7d0 | native 1.7.2 (89) | runtime 1.7.2 | state ota-applied and on the web",
-      "author_key": "Ochre Otter",
-      "posted_at": "2026-12-31T10:54:43.122Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "🌐 Web",
-        "⏳ Waiting on us",
-        "🔗 Import",
-        "🤖 Android"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 1,
-      "activity_7d": 1,
-      "comments": [
-        {
-          "text": "Android 16 \nOne UI 8.0",
-          "date": "2026-12-31T10:56:30.534Z",
-          "is_team": false,
-          "author_key": "Ochre Otter",
-          "reactions": []
-        }
-      ],
-      "images": [
-        {
-          "url": "./assets/bugs/1588148392415068160/1588148392599494807.webp"
+          "url": "./assets/bugs/1588573978837127188/1588573979109629952.webp"
         }
       ]
     },
@@ -349,7 +166,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.4706608811802022,
+      "score": 1.4615812666855001,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 2,
@@ -443,7 +260,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.2285035053389843,
+      "score": 1.2209189300119268,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 4,
@@ -588,6 +405,62 @@
       ]
     },
     {
+      "id": "1588443619050651780",
+      "title": "Issue with \"rewatched\" value after Letterboxd import",
+      "body": "Hello Refract team. I tried importing my Letterboxd history into Refract and encountered an issue\n\nInfo:\n\nYour Refract username (not your Discord one): [mention removed]\nYour device and OS version (ex: iPhone 15, iOS 18): I imported using the web version on Windows 10, Firefox Version 162.0.2\n\nIssue:\n\nI imported the Letterboxd .zip export. In my Letterboxd, you can see what I watched on May and March 2025 on the 1st image.\n\nHowever, you can see on the 2nd image and 3rd images, Refract is telling me I rewatched \"Harry Potter and the Deathly Hallows: Part 1\" on March 3rd 2025 and May 14th 2025. This is wrong, I only watched this movie once on March 3rd 2025 and Letterboxd reflects that.\n\nLet me know if you have any questions",
+      "author_key": "Teal Sparrow",
+      "posted_at": "2027-01-01T06:27:50.637Z",
+      "status": "fixed",
+      "resolved_at": "2027-01-01T15:50:27.931Z",
+      "terminal_attribution": {
+        "applied_at": "2027-01-01T15:50:27.931Z"
+      },
+      "tags": [
+        "🔗 Import"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 1.9363275331380387,
+      "reactions": [],
+      "comments_count": 4,
+      "activity_7d": 4,
+      "comments": [
+        {
+          "text": "Windows 10, Firefox Version 162.0.2",
+          "date": "2027-01-01T06:30:56.500Z",
+          "is_team": false,
+          "author_key": "Teal Sparrow",
+          "reactions": []
+        },
+        {
+          "text": "might be a letteboxd issue too..... the .csv shows rewatch as true:",
+          "date": "2027-01-01T06:36:06.395Z",
+          "is_team": false,
+          "author_key": "Teal Sparrow",
+          "reactions": []
+        },
+        {
+          "text": "I will undo the import, manually fix the .csv files and import again",
+          "date": "2027-01-01T06:36:16.804Z",
+          "is_team": false,
+          "author_key": "Teal Sparrow",
+          "reactions": []
+        },
+        {
+          "text": "I have the same kind of issue, some of my rewatches that i've imported from LB are counted x2, when the first watch isn't reported on LB, refract shows \"unkown date\" sometimes, OR the day after the rewatch logged on LB (?)\nOr just watched as the first watch idk\n\nI rewatched Fockers' movies and logged them for the first time on letterboxd, after the import, refract shows me random dates as the \"second watch\" (I watched them years ago for the first time, not showed on letterboxd), but nothing for the first movie",
+          "date": "2027-01-01T08:09:45.001Z",
+          "is_team": false,
+          "author_key": "Lilac Sparrow",
+          "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1588443619050651780/1588443619277279232.webp"
+        }
+      ]
+    },
+    {
       "id": "1588358344467284008",
       "title": "Watched episode didn't count on the yearly goal progress",
       "body": "I watched 2 episodes at 1:58 & 2:27 am today Jan 1st, but they didn't show up on the yearly goal progress bar. Unsure why because it works normally for everything else watched on the current local time (7 am ish), and the said episodes also show up when I tried modifying the time to just now instead of their original watched time\n\nID: regulus\nDevice: Samsung A55 android 17\nRefract v1.7.788-01a2c7d0 | native 1.7.2 (89) | runtime 1.7.2 | state ota-applied",
@@ -610,6 +483,170 @@
       "activity_7d": 0,
       "comments": [],
       "images": []
+    },
+    {
+      "id": "1588293777276276756",
+      "title": "Web only and App only text not horizontally aligned",
+      "body": "On mobile the `web only` and `app only` tags on the What's New changelog are not horizontally aligned. It is horizontally aligned on the web.\n\nIt can be reproduced by opening the What's New changelog\n\n[identity removed]\nDevice Samsung A71 Android 13\nApp version: Refract v1.7.788-01a2c7d0 | native 1.7.2 (89) | runtime 1.7.2 | state ota-applied",
+      "author_key": "Ochre Otter",
+      "posted_at": "2026-12-31T20:32:25.574Z",
+      "status": "fixed",
+      "resolved_at": "2027-01-01T15:50:35.284Z",
+      "terminal_attribution": {
+        "applied_at": "2027-01-01T15:50:35.284Z"
+      },
+      "tags": [
+        "🎨 UI",
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": [
+        {
+          "url": "./assets/bugs/1588293777276276756/1588293777427275858.webp"
+        }
+      ]
+    },
+    {
+      "id": "1588222950065053786",
+      "title": "Inconsistency between rewatch count on website and mobile app",
+      "body": "Moving this from the other forum! As I was saying, I have a bit of a weird inconsistency between the website and the iPhone app . On the website it miscounts for this film and it says it's been rewatched 3 times, on the mobile app it's correct (although in the profile it shows as 3 on the card... I really don't know what's going on haha). \n\n[identity removed]\nDevice: Brave on Windows 11 & iPhone 17\nOS: Brave 1.101.68 (Official Build) & iOS 27.3.1\nApp version: Refract v1.7.788-01a2c7d8 | native 1.7.2 (39) | runtime 1.7.2 | state ota-applied",
+      "author_key": "Teal Seal",
+      "posted_at": "2026-12-31T15:50:59.051Z",
+      "status": "fixed",
+      "resolved_at": "2027-01-01T15:50:29.910Z",
+      "terminal_attribution": {
+        "applied_at": "2027-01-01T15:50:29.910Z"
+      },
+      "tags": [
+        "🌐 Web",
+        "📱 iOS"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": [
+        {
+          "url": "./assets/bugs/1588222950065053786/1588222950358917254.webp"
+        }
+      ]
+    },
+    {
+      "id": "1588174685080649800",
+      "title": "Wrong number of watch time in one season",
+      "body": "Hi, the count of watches in season 1 of Bones is wrong. It shows that I watched it 2 times but all the episodes has the number 3 (as it should be cos I did a second rewatch). It was okey and it change recently and I don't know how to change it back\n\n[identity removed]\nDevice: Realme 14pro+\nOS: realme UI 7.0\nApp Verison: Refract v1.7.788-01a2c7d0",
+      "author_key": "Ochre Otter",
+      "posted_at": "2026-12-31T12:39:11.782Z",
+      "status": "fixed",
+      "resolved_at": "2027-01-01T15:50:31.779Z",
+      "terminal_attribution": {
+        "applied_at": "2027-01-01T15:50:31.779Z"
+      },
+      "tags": [
+        "🎨 UI",
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 1,
+      "comments": [
+        {
+          "text": "OS version: realme UI 7.0",
+          "date": "2026-12-31T12:49:31.380Z",
+          "is_team": false,
+          "author_key": "Ochre Otter",
+          "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1588174685080649800/1588174685416460288.webp"
+        }
+      ]
+    },
+    {
+      "id": "1588162243055456317",
+      "title": "DmC Devil May Cry duplicate",
+      "body": "How can I eliminate the duplicate? The game page is exactly the same",
+      "author_key": "Amber Heron",
+      "posted_at": "2026-12-31T11:49:45.372Z",
+      "status": "fixed",
+      "resolved_at": "2027-01-01T15:50:37.807Z",
+      "terminal_attribution": {
+        "applied_at": "2027-01-01T15:50:37.807Z"
+      },
+      "tags": [
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 1,
+      "comments": [
+        {
+          "text": "@[name removed]\nSamsung Galaxy A53, android 16 (one UI 8.0)\nRefract v1.7.788-01a2c7d0 | native 1.7.2 (89) | runtime 1.7.2 | state ota-applied",
+          "date": "2026-12-31T14:51:19.850Z",
+          "is_team": false,
+          "author_key": "Amber Heron",
+          "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1588162243055456317/1588162243382743132.webp"
+        }
+      ]
+    },
+    {
+      "id": "1588148392415068160",
+      "title": "Title in library without being set as watched - can't be removed",
+      "body": "I wanted to remove \"Tom and Jerry: The Gene Deitch Collection\" from my library, but the website won't let me.\n\nThe title came in with my TV Time import. It's in my library as in progress, with 174 watched episodes. 161 of them are numbered as seasons from the 1940s to 1960s, which don't seem to belong to this title.\n\nThe title's own page acts as if it isn't in my library, so there's no \"Remove from library\" option. If I pick any status there, I get an \"already in library\" error. Could you please remove it from my library, including its watch history? \n\n[identity removed]\nRefract v1.7.788-01a2c7d0 | native 1.7.2 (89) | runtime 1.7.2 | state ota-applied and on the web",
+      "author_key": "Ochre Otter",
+      "posted_at": "2026-12-31T10:54:43.122Z",
+      "status": "fixed",
+      "resolved_at": "2027-01-01T15:50:33.465Z",
+      "terminal_attribution": {
+        "applied_at": "2027-01-01T15:50:33.465Z"
+      },
+      "tags": [
+        "🌐 Web",
+        "🔗 Import",
+        "🤖 Android"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 1,
+      "comments": [
+        {
+          "text": "Android 16 \nOne UI 8.0",
+          "date": "2026-12-31T10:56:30.534Z",
+          "is_team": false,
+          "author_key": "Ochre Otter",
+          "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1588148392415068160/1588148392599494807.webp"
+        }
+      ]
     },
     {
       "id": "1587793869142106142",
@@ -726,7 +763,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.6308397704651902,
+      "score": 1.6207712382781032,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 1,
@@ -881,7 +918,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 2.4321055771468916,
+      "score": 2.4170901637817197,
       "reactions": [
         {
           "emoji": "💜",
@@ -1477,7 +1514,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000010553030747506389,
+      "score": 0.000010487878099357344,
       "reactions": [
         {
           "emoji": "💜",
@@ -1855,7 +1892,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 6.517044703254823e-7,
+      "score": 6.476809558424691e-7,
       "reactions": [
         {
           "emoji": "🤔",
@@ -1881,7 +1918,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000006852976612446207,
+      "score": 0.000006810667480151691,
       "reactions": [],
       "comments_count": 8,
       "activity_7d": 0,
@@ -1993,7 +2030,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.7556617663109895,
+      "score": 0.7509964368565313,
       "reactions": [
         {
           "emoji": "❤️",
@@ -2127,7 +2164,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 1.993066735848425,
+      "score": 1.9807618749146143,
       "reactions": [
         {
           "emoji": "💜",
@@ -2260,7 +2297,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.1241818812695061,
+      "score": 1.1172413702145951,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 1,
@@ -2308,7 +2345,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.5997727721468131,
+      "score": 0.596069875289217,
       "reactions": [
         {
           "emoji": "✅",
@@ -2376,7 +2413,7 @@
       "score": 0,
       "reactions": [],
       "comments_count": 1,
-      "activity_7d": 1,
+      "activity_7d": 0,
       "comments": [
         {
           "text": "not a bug but a suggestion \nhttps://discord.com/channels/1490347491151970366/1558911198072807577",
@@ -2515,7 +2552,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 0.000094003499031364,
+      "score": 0.0000934231371387753,
       "reactions": [
         {
           "emoji": "👆",
@@ -2751,7 +2788,7 @@
         }
       ],
       "reactors_unique": 1,
-      "score": 0.1549631026694641,
+      "score": 0.15400638637194997,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3083,7 +3120,7 @@
         }
       ],
       "reactors_unique": 6,
-      "score": 0.10011554938089907,
+      "score": 0.099497452710935,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3201,7 +3238,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.045097428656627234,
+      "score": 0.04481900466905512,
       "reactions": [
         {
           "emoji": "👍",
@@ -4071,7 +4108,7 @@
         }
       ],
       "reactors_unique": 4,
-      "score": 0.020134386710317913,
+      "score": 0.02001008037174841,
       "reactions": [
         {
           "emoji": "😂",
@@ -4190,7 +4227,7 @@
         }
       ],
       "reactors_unique": 0,
-      "score": 0.013089479813624821,
+      "score": 0.013008667552848206,
       "reactions": [],
       "comments_count": 19,
       "activity_7d": 0,
@@ -4505,7 +4542,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 3.5237887183588527e-7,
+      "score": 3.5020334357284907e-7,
       "reactions": [
         {
           "emoji": "‼️",
@@ -4723,7 +4760,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 9,
-      "score": 6.326206179761536e-7,
+      "score": 6.287149240081353e-7,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4771,7 +4808,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 9.329073727584921e-8,
+      "score": 9.271477585521802e-8,
       "reactions": [],
       "comments_count": 9,
       "activity_7d": 0,
@@ -4887,7 +4924,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000014165725388604864,
+      "score": 0.000014078268567517,
       "reactions": [],
       "comments_count": 229,
       "activity_7d": 0,
@@ -7018,7 +7055,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 3.58819680292487e-7,
+      "score": 3.566043875544674e-7,
       "reactions": [
         {
           "emoji": "👆",
@@ -7182,7 +7219,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 7.099536193248346e-7,
+      "score": 7.055704843308462e-7,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
