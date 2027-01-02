@@ -110,3 +110,9 @@ test('rendering starts at 50 while filtering and sorting still use the complete 
   assert.match(app, /state\.renderLimit \+ RENDER_BATCH_COUNT/u);
   assert.ok(app.indexOf('const selected = selectedBugs();') < app.indexOf('selected.slice(0, state.renderLimit)'));
 });
+
+test('a long closed pill wraps inside its border on a phone', () => {
+  const phone = styles.match(/^  \.terminal-pill \{ max-width: 45%;[^}]*\}/mu)?.[0] ?? '';
+  assert.match(phone, /white-space: normal;/u);
+  assert.match(phone, /overflow-wrap: anywhere;/u);
+});
